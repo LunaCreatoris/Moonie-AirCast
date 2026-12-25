@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings shared by the UI components. Each screen adds its own strings in its own file. -->
+<resources>
+    <string name="aircast_on">Ativado</string>
+    <string name="aircast_off">Desativado</string>
+    <string name="aircast_back">Voltar</string>
+    <string name="aircast_step_down">Diminuir</string>
+    <string name="aircast_step_up">Aumentar</string>
+    <!-- Shown at the bottom right while a selector is in edit mode. -->
+    <string name="aircast_edit_hint">Prima Voltar para sair</string>
+
+    <!-- In-stream controls: the nerd strip and the quick menu. -->
+    <string name="controls_fps">%1$s fps</string>
+    <string name="controls_video_format">%1$dp %2$s hw</string>
+    <string name="controls_codec_h264">H.264</string>
+    <string name="controls_codec_h265">H.265</string>
+    <string name="controls_bitrate">%1$s Mb/s</string>
+    <plurals name="controls_drops">
+        <item quantity="one">%1$d perda</item>
+        <item quantity="many">%1$d perdas</item>
+        <item quantity="other">%1$d perdas</item>
+    </plurals>
+    <string name="controls_decode">desc %1$s ms</string>
+    <string name="controls_av_short">A/V %1$s</string>
+    <string name="controls_disconnect">Desligar</string>
+    <string name="controls_restart">Reiniciar</string>
+    <string name="controls_nerd">Modo nerd</string>
+    <string name="controls_mute">Silenciar</string>
+    <string name="controls_unmute">Ativar som</string>
+    <string name="controls_av">A/V</string>
+    <string name="controls_av_value">%1$s ms</string>
+    <string name="controls_sound_later">Atrasar som</string>
+    <string name="controls_picture_later">Atrasar imagem</string>
+    <string name="controls_in_sync">Sincronizado</string>
+    <string name="controls_hint">%1$s · OK e depois esquerda / direita aplica em direto · fecha com Voltar ou após 5 s</string>
+    <string name="controls_sync_error">sinc %1$s ms</string>
+    <plurals name="controls_underruns">
+        <item quantity="one">%1$d falha de buffer</item>
+        <item quantity="many">%1$d falhas de buffer</item>
+        <item quantity="other">%1$d falhas de buffer</item>
+    </plurals>
+</resources>

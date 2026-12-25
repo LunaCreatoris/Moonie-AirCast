@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Mga Setting</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Receiver</string>
+    <string name="settings_section_devices">Mga Device</string>
+    <string name="settings_section_playback">Video at audio</string>
+    <string name="settings_section_system">System</string>
+    <string name="settings_section_about">Tungkol dito</string>
+    <string name="settings_intro_receiver">Paano lumalabas ang TV na ito, at sino ang puwedeng mag-mirror dito.</string>
+    <string name="settings_intro_devices">Mga device na minsang naglagay ng PIN. Device na naka-pair lang ang puwedeng i-block.</string>
+    <string name="settings_intro_playback">Ano ang inaalok ng TV na ito sa device, at paano isinasabay ang tunog sa larawan.</string>
+    <string name="settings_intro_system">Ang box kung saan tumatakbo ang receiver na ito.</string>
+    <string name="settings_intro_about">Libreng software ang Moonie AirCast.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Pangalan sa AirPlay</string>
+    <string name="settings_name_hint">Default ang pangalan ng TV na ito</string>
+    <string name="settings_access_label">Access</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Magtanong</string>
+    <string name="settings_access_open">Bukas</string>
+    <string name="settings_access_pin_hint">Ita-type ng bagong device ang code na nasa TV</string>
+    <string name="settings_access_ask_hint">Tatanungin ka ng TV kung papayagan ang bawat bagong device</string>
+    <string name="settings_access_open_hint">Puwedeng mag-mirror ang kahit sino sa network na ito</string>
+    <string name="settings_boot_label">Simulan sa boot</string>
+    <string name="settings_boot_hint">Simulan ang receiver pag-on ng box</string>
+    <string name="settings_show_label">Ipakita pag kumonekta</string>
+    <string name="settings_show_hint">Ilabas ang stream sa harap kapag may device na kumonekta</string>
+    <string name="settings_takeover_label">Papalit ang bagong koneksyon</string>
+    <string name="settings_takeover_on_hint">Papalitan ng bagong device ang kasalukuyang nag-i-stream</string>
+    <string name="settings_takeover_off_hint">Maghihintay ang bagong device hanggang tumigil ang kasalukuyan</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Mga naka-pair na device</string>
+    <string name="settings_paired_hint">Mag-alis o mag-block ng device</string>
+    <string name="settings_pairing_label">Tagal ng pairing</string>
+    <string name="settings_pairing_hint">Ang device na hindi nagamit nang ganito katagal ay maglalagay ulit ng PIN</string>
+    <string name="settings_pairing_1">1 araw</string>
+    <string name="settings_pairing_7">7 araw</string>
+    <string name="settings_pairing_14">14 araw</string>
+    <string name="settings_pairing_30">30 araw</string>
+    <string name="settings_pairing_90">90 araw</string>
+    <string name="settings_pairing_forever">Habambuhay</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Resolution</string>
+    <string name="settings_resolution_hint">Hanggang ganitong laki lang ang ipapadala ng device</string>
+    <string name="settings_resolution_match">Tugma sa screen</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Frame rate</string>
+    <string name="settings_fps_hint">Ilang frame bawat segundo ang puwedeng ipadala ng device</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Mas magandang larawan sa parehong bitrate, kung kaya itong i-decode ng box</string>
+    <string name="settings_border_label">Border ng screen</string>
+    <string name="settings_border_hint">Paliliitin ang larawan kapag napuputol ng TV ang mga gilid nito</string>
+    <string name="settings_border_value">%1$s%%</string>
+    <string name="settings_sync_label">A/V sync</string>
+    <string name="settings_sync_later_hint">Tutunog %1$d ms pagkatapos ng larawan</string>
+    <string name="settings_sync_earlier_hint">Lalabas ang larawan %1$d ms pagkatapos ng tunog</string>
+    <string name="settings_sync_zero_hint">Sabay ang larawan at tunog</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Ipakita ang cover art</string>
+    <string name="settings_cover_hint">Ipakita ang album cover habang audio lang ang pine-play ng device</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Network</string>
+    <string name="settings_network_hint">Ang address na naaabot ng mga device mo</string>
+    <string name="settings_network_none">Walang network</string>
+    <string name="settings_nerd_label">Nerd mode</string>
+    <string name="settings_nerd_hint">Ipakita ang live na stats ng stream sa ibabaw ng larawan: FPS, bitrate, codec, drop</string>
+    <string name="settings_diagnostics_label">Diagnostics</string>
+    <string name="settings_diagnostics_hint">Box, codec at mga bagong log, para mag-report ng problema</string>
+    <string name="settings_reset_label">I-reset</string>
+    <string name="settings_reset_hint">Burahin ang lahat ng setting at lahat ng naka-pair na device</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Bersyon</string>
+    <string name="settings_version_hint">Ang build na naka-install sa box na ito</string>
+    <string name="settings_source_label">Source code</string>
+    <string name="settings_source_hint">Nagbubukas ng QR code papunta sa repository</string>
+    <string name="settings_licence_label">Lisensya</string>
+    <string name="settings_licence_hint">At ang mga lisensya ng kasamang software</string>
+    <string name="settings_credits_label">Credits</string>
+    <string name="settings_credits_hint">Ang mga proyektong pinagbatayan ng app na ito</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Mga Setting</string>
+    <string name="settings_rename_title">Pangalan sa AirPlay</string>
+    <string name="settings_rename_body">Ito ang pangalang ipinapakita ng iPhone, iPad at Mac mo sa Screen Mirroring. Sa default, sinusunod nito ang pangalan ng TV na ito.</string>
+    <string name="settings_rename_field">Pangalan ng receiver</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Pangalan ng TV: %1$s · hanggang %2$d character · bubukas ang keyboard ng system</string>
+    <string name="settings_rename_empty">Mag-type ng pangalan: kailangan ito ng receiver para lumabas sa AirPlay</string>
+    <string name="settings_rename_too_long">Masyadong mahaba: hanggang %1$d character lang ang tinatanggap ng AirPlay</string>
+    <string name="settings_rename_invalid">Alisin ang mga nakatago o control character: hindi ito maipapakita ng AirPlay</string>
+    <string name="settings_rename_save">I-save</string>
+    <string name="settings_rename_use_tv">Gamitin ang pangalan ng TV</string>
+    <string name="settings_rename_cancel">Kanselahin</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Mga Setting</string>
+    <string name="settings_devices_title">Mga naka-pair na device</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">Ang device na hindi nagamit nang %1$d araw ay maglalagay ulit ng PIN. Alisin ito para magtanong ngayon; i-block ito para tanggihan nang tuluyan.</item>
+        <item quantity="other">Ang device na hindi nagamit nang %1$d araw ay maglalagay ulit ng PIN. Alisin ito para magtanong ngayon; i-block ito para tanggihan nang tuluyan.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Hindi na kailangang maglagay ulit ng PIN ang device na naka-pair. Alisin ito para magtanong ngayon; i-block ito para tanggihan nang tuluyan.</string>
+    <string name="settings_devices_empty">Walang naka-pair na device. Lalabas dito ang device na maglalagay ng PIN.</string>
+    <string name="settings_device_remove">Alisin</string>
+    <string name="settings_device_unnamed">Device na walang pangalan</string>
+    <string name="settings_device_block">I-block</string>
+    <string name="settings_device_unblock">I-unblock</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Huling nagamit ngayong araw</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Huling nagamit %1$d araw na ang nakalipas</item>
+        <item quantity="other">Huling nagamit %1$d araw na ang nakalipas</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN ulit sa loob ng %1$d araw</item>
+        <item quantity="other">PIN ulit sa loob ng %1$d araw</item>
+    </plurals>
+    <string name="settings_device_never_expires">Hindi na hihingi ulit ng PIN</string>
+    <string name="settings_device_expired">Expired · kailangang maglagay ulit ng PIN</string>
+    <string name="settings_device_blocked">Naka-block · tinatanggihan nang hindi nagtatanong</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">I-reset ang Moonie AirCast?</string>
+    <string name="settings_reset_body">Buburahin nito ang lahat ng setting at kakalimutan ang lahat ng naka-pair at naka-block na device. Kakailanganin ulit ng PIN ng bawat device.</string>
+    <string name="settings_reset_cancel">Kanselahin</string>
+    <string name="settings_reset_confirm">I-reset</string>
+</resources>

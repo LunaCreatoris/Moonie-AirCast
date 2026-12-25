@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Klaar om te ontvangen</string>
+    <string name="stream_home_failed">Kan niet ontvangen · fout %1$d</string>
+    <string name="stream_home_hint">Open op uw iPhone, iPad of Mac %1$s en kies %2$s.</string>
+    <string name="stream_home_screen_mirroring">Synchrone weergave</string>
+    <string name="stream_home_settings">Instellingen</string>
+    <string name="stream_access_pin">Privé · pincode vereist</string>
+    <string name="stream_access_ask">Privé · elk nieuw apparaat vragen</string>
+    <string name="stream_access_open">Open · iedereen kan spiegelen</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">Een apparaat wil verbinden</string>
+    <string name="stream_pin_body">Voer deze code in op uw iPhone, iPad of Mac.</string>
+    <string name="stream_pin_countdown">Nieuwe code over %1$d s als deze niet is ingevoerd</string>
+    <string name="stream_pin_wrong">Verkeerde code. Voer deze nieuwe in.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Eenmaal per apparaat gevraagd, en opnieuw na %1$d dag ongebruikt. Beheer apparaten in Instellingen, Apparaten.</item>
+        <item quantity="other">Eenmaal per apparaat gevraagd, en opnieuw na %1$d dagen ongebruikt. Beheer apparaten in Instellingen, Apparaten.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Eenmaal per apparaat gevraagd. Beheer apparaten in Instellingen, Apparaten.</string>
+    <string name="stream_pin_cancel">Annuleren</string>
+    <string name="stream_pin_braked_title">Te veel verkeerde codes</string>
+    <string name="stream_pin_braked_body">Koppelen is even gepauzeerd. Probeer het straks opnieuw vanaf uw iPhone, iPad of Mac.</string>
+    <string name="stream_pin_close">Sluiten</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">%1$s toestaan?</string>
+    <string name="stream_ask_title_unnamed">Dit apparaat toestaan?</string>
+    <string name="stream_ask_body">Het wil naar deze tv spiegelen. Toegestane apparaten worden onthouden.</string>
+    <string name="stream_ask_allow">Toestaan</string>
+    <string name="stream_ask_deny">Weigeren</string>
+    <string name="stream_ask_countdown">Automatisch geweigerd over %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Verbinding verbroken</string>
+    <string name="stream_lost_body">%1$s stuurt niets meer. Spiegel opnieuw vanaf het apparaat om verder te gaan waar u was.</string>
+    <string name="stream_lost_body_unnamed">Het apparaat stuurt niets meer. Spiegel opnieuw vanaf het apparaat om verder te gaan waar u was.</string>
+    <string name="stream_lost_countdown">Terug naar start over %1$d s</string>
+    <string name="stream_lost_home">Terug naar start</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Nog geen beeld</string>
+    <string name="stream_no_picture_body">%1$s is verbonden, maar er is nog geen beeld binnengekomen. Herstart de ontvanger: het apparaat maakt opnieuw verbinding en stuurt een nieuw beeld.</string>
+    <string name="stream_no_picture_body_unnamed">Er is een apparaat verbonden, maar er is nog geen beeld binnengekomen. Herstart de ontvanger: het apparaat maakt opnieuw verbinding en stuurt een nieuw beeld.</string>
+    <string name="stream_no_picture_restart">Herstarten</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">AirPlay-audio · van %1$s</string>
+    <string name="stream_audio_source_unnamed">AirPlay-audio</string>
+    <string name="stream_audio_unknown_title">Onbekend nummer</string>
+    <string name="stream_audio_cover_description">Albumhoes</string>
+    <string name="stream_audio_no_cover_description">Geen albumhoes</string>
+    <string name="stream_audio_remote_note">Afspelen wordt bediend vanaf het apparaat</string>
+    <string name="stream_audio_paused">Gepauzeerd</string>
+</resources>

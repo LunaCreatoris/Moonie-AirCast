@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Instellings</string>
+    <string name="info_back_licence">Lisensie</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Diagnostiek</string>
+    <string name="info_diagnostics_app">Toep</string>
+    <string name="info_diagnostics_box">Kassie</string>
+    <string name="info_diagnostics_network">Netwerk</string>
+    <string name="info_diagnostics_discovery">Ontdekking</string>
+    <string name="info_diagnostics_overlay">Oorleg</string>
+    <string name="info_diagnostics_pair">%1$s · %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">Onbekend</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">Wi-Fi</string>
+    <string name="info_diagnostics_no_network">Geen netwerk</string>
+    <string name="info_diagnostics_announced">Op die netwerk aangekondig</string>
+    <string name="info_diagnostics_no_multicast">Aangekondig, multicast-slot ontbreek</string>
+    <string name="info_diagnostics_not_announced">Nie aangekondig nie</string>
+    <string name="info_diagnostics_overlay_granted">Toegestaan</string>
+    <string name="info_diagnostics_overlay_missing">Nie toegestaan nie</string>
+    <string name="info_diagnostics_decoders">Dekodeerders op hierdie kassie</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">hw</string>
+    <string name="info_diagnostics_sw">sw</string>
+    <string name="info_diagnostics_bundled">ingebou</string>
+    <string name="info_diagnostics_no_decoder">Geen dekodeerder gevind nie</string>
+    <string name="info_diagnostics_logs">Onlangse logs</string>
+    <string name="info_diagnostics_logs_hint">Nuutste onderaan · op/af om te rol</string>
+    <string name="info_diagnostics_no_logs">Nog niks gelog nie.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Bronkode</string>
+    <string name="info_source_body">Skandeer met u foon om die bewaarplek oop te maak. Alles wat hierdie toep laat loop, is daarin.</string>
+    <string name="info_source_qr">QR-kode na %1$s</string>
+    <string name="info_source_done">Klaar</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Lisensie</string>
+    <string name="info_licence_free">Moonie AirCast is vrye sagteware. U mag dit gebruik, bestudeer, deel en verander. As u \'n veranderde weergawe deel, moet dit onder dieselfde lisensie bly, saam met sy bronkode.</string>
+    <string name="info_licence_warranty">Dit kom sonder enige waarborg.</string>
+    <string name="info_licence_read_full">Lees die volle teks</string>
+    <string name="info_licence_bundled">Ingeboude sagteware</string>
+    <string name="info_licence_component">Komponent</string>
+    <string name="info_licence_licence">Lisensie</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Erkennings</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Gemaak deur Luna Creatoris</string>
+    <string name="info_credits_intro">\'n Oop AirPlay-ontvanger vir Android TV, gebou op die werk van die mense wat hier gelys is.</string>
+    <string name="info_credits_built_on">Gebou op</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">Die AirPlay-protokol, koppeling en PIN. FDH2 en bydraers; begin deur antimof.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">Die projekte waaruit UxPlay gegroei het.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Kriptografie, Apple-eienskaplyste, Apple Lossless-klank en HTTP-ontleding.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Die app se ikone.</string>
+    <string name="info_credits_fonts_body">Lettertipes, onder die SIL Open Font License.</string>
+    <string name="info_credits_moon_body">Die foto van die Maan agter die tuisskerm.</string>
+</resources>

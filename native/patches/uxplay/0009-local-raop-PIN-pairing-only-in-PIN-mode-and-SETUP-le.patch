@@ -1,0 +1,141 @@
+From bc2d7c2d5cd1e0aad65f5f2c54ffba09c48fcf95 Mon Sep 17 00:00:00 2001
+From: CestMoiRoma <80180703+CestMoiRoma@users.noreply.github.com>
+Date: Wed, 16 Dec 2026 04:03:20 +0100
+Subject: [PATCH] local: raop: PIN pairing only in PIN mode, and SETUP learns
+ the proven key
+
+pair-pin-start and pair-setup-pin were answered in every mode. Outside PIN mode lib/ drew its own random PIN,
+which nobody sees and which no brake counts (the engine ignores PIN callbacks outside PIN mode), so a client
+could guess it without end; a hit paired its key, which pair-verify then took as paired, and the device id it
+claimed at SETUP was trusted. Both endpoints now answer 403 unless the receiver is in PIN mode.
+
+SETUP told report_client_request only whether the connection proved a paired key, not which key: the claimed
+device id was all the engine could match against its store. report_client_request now also gets the key that
+pair-verify proved on this connection (base64, NULL when none), so the engine looks the client up by that key
+and checks that the claimed device id is the one stored with it. A key paired with the PIN on this connection
+may only set up a session as the device id of that pairing (401 otherwise).
+---
+ lib/raop.c          |  3 +++
+ lib/raop.h          |  3 ++-
+ lib/raop_handlers.h | 43 ++++++++++++++++++++++++++++++++++++++++++-
+ 3 files changed, 47 insertions(+), 2 deletions(-)
+
+diff --git a/lib/raop.c b/lib/raop.c
+index 488079e..27619ad 100644
+--- a/lib/raop.c
++++ b/lib/raop.c
+@@ -120,6 +120,8 @@ struct raop_conn_s {
+     bool authenticated;
+     bool key_paired;    /* the key of pair-verify step 1 is paired: pair-setup-pin on this connection, or check_register */
+     bool pair_verified; /* pair-verify step 2 checked the client's signature with that key */
++    unsigned char verify_pk[ED25519_KEY_SIZE]; /* the client's key of the last pair-verify step 1 */
++    bool verify_pk_set;
+     bool have_active_remote;
+ };
+ typedef struct raop_conn_s raop_conn_t;
+@@ -180,6 +182,7 @@ conn_init(void *opaque, unsigned char *local, int locallen, unsigned char *remot
+     conn->authenticated = false;
+     conn->key_paired = false;
+     conn->pair_verified = false;
++    conn->verify_pk_set = false;
+ 
+     conn->have_active_remote = false;
+     
+diff --git a/lib/raop.h b/lib/raop.h
+index 87aaa11..17bc8ad 100644
+--- a/lib/raop.h
++++ b/lib/raop.h
+@@ -96,7 +96,8 @@ struct raop_callbacks_s {
+     void  (*audio_get_format)(void *cls, unsigned char *ct, unsigned short *spf, bool *usingScreen, bool *isMedia, uint64_t *audioFormat);
+     void  (*video_report_size)(void *cls, float *width_source, float *height_source, float *width, float *height);
+     void  (*mirror_video_running)(void *cls, bool is_running);
+-    void  (*report_client_request) (void *cls, char *deviceid, char *model, char *name, bool *admit);
++    /* pk_str: the client's key that pair-verify proved on this connection (base64), NULL when none */
++    void  (*report_client_request) (void *cls, char *deviceid, char *model, char *name, const char *pk_str, bool *admit);
+     void  (*display_pin) (void *cls, char * pin);
+     void  (*register_client) (void *cls, const char *device_id, const char *pk_str, const char *name);
+     bool  (*check_register) (void *cls, const char *pk_str);
+diff --git a/lib/raop_handlers.h b/lib/raop_handlers.h
+index b55bce5..0ec592a 100644
+--- a/lib/raop_handlers.h
++++ b/lib/raop_handlers.h
+@@ -254,6 +254,12 @@ raop_handler_pairpinstart(raop_conn_t *conn,
+                           char **response_data, int *response_datalen) {
+     raop_t *raop = conn->raop;
+     logger_log(raop->logger, LOGGER_INFO, "client sent PAIR-PIN-START request");
++    if (!raop->use_pin) {
++        /* no PIN pairing outside PIN mode: a PIN nobody sees could be guessed without end */
++        logger_log(raop->logger, LOGGER_ERR, "pair-pin-start refused: the receiver is not in PIN mode");
++        http_response_init(response, "RTSP/1.0", 403, "Forbidden");
++        return;
++    }
+     int pin_4 = 0;
+     if (raop->pin > 9999) {
+         pin_4 = raop->pin % 10000;
+@@ -284,6 +290,11 @@ raop_handler_pairsetup_pin(raop_conn_t *conn,
+     bool logger_debug = (logger_get_level(raop->logger) >= LOGGER_DEBUG);
+     request_data = http_request_get_data(request, &request_datalen);
+     logger_log(raop->logger, LOGGER_INFO, "client requested pair-setup-pin, datalen = %d", request_datalen);
++    if (!raop->use_pin) {
++        logger_log(raop->logger, LOGGER_ERR, "pair-setup-pin refused: the receiver is not in PIN mode");
++        http_response_init(response, "RTSP/1.0", 403, "Forbidden");
++        return;
++    }
+     if (request_datalen > 0) {
+         char *header_str= NULL; 
+         http_request_get_header_string(request, &header_str);
+@@ -508,6 +519,7 @@ raop_handler_pairverify(raop_conn_t *conn,
+         /* a new step 1 starts over: nothing is verified on this connection until its step 2 */
+         conn->key_paired = false;
+         conn->pair_verified = false;
++        conn->verify_pk_set = false;
+         pairing_session_reset_keys(conn->session);
+         if (datalen != 4 + X25519_KEY_SIZE + ED25519_KEY_SIZE) {
+             logger_log(raop->logger, LOGGER_ERR, "Invalid pair-verify data");
+@@ -540,6 +552,8 @@ raop_handler_pairverify(raop_conn_t *conn,
+                 return;
+             }
+             conn->key_paired = paired;
++            memcpy(conn->verify_pk, pk, ED25519_KEY_SIZE);
++            conn->verify_pk_set = true;
+         }
+         *response_data = calloc(1, sizeof(public_key) + sizeof(signature));
+         if (*response_data) {
+@@ -791,9 +805,36 @@ raop_handler_setup(raop_conn_t *conn,
+         plist_get_string_val(req_model_node, &model);  
+         plist_t req_name_node = plist_dict_get_item(req_root_node, "name");
+         plist_get_string_val(req_name_node, &name);  
++        /* The key pair-verify proved on this connection (signature checked), so the engine ties the claimed device
++         * id to a key, not to what the client says. */
++        char *verified_pk64 = NULL;
++        if (conn->pair_verified && conn->verify_pk_set) {
++            ed25519_pk_to_base64(conn->verify_pk, &verified_pk64);
++        }
++        /* A key paired with the PIN on this connection was paired for the device id of that pairing only. */
++        if (conn->pair_verified && conn->verify_pk_set &&
++            pairing_session_check_pin_paired_key(conn->session, conn->verify_pk)) {
++            char *paired_device_id = NULL;
++            char *paired_pk = NULL;
++            get_pairing_session_client_data(conn->session, &paired_device_id, &paired_pk);
++            free(paired_pk);
++            if (!deviceID || !paired_device_id || strcmp(deviceID, paired_device_id)) {
++                logger_log(raop->logger, LOGGER_ERR, "SETUP refused: the device id is not the one paired with the PIN");
++                free(verified_pk64);
++                plist_mem_free(deviceID);
++                plist_mem_free(model);
++                plist_mem_free(name);
++                plist_free(res_root_node);
++                plist_free(req_root_node);
++                http_response_init(response, "RTSP/1.0", 401, "Unauthorized");
++                return;
++            }
++        }
+         if (raop->callbacks.report_client_request) {
+-            raop->callbacks.report_client_request(raop->callbacks.cls, deviceID, model, name, &admit_client);
++            raop->callbacks.report_client_request(raop->callbacks.cls, deviceID, model, name, verified_pk64,
++                                                  &admit_client);
+         }
++        free(verified_pk64);
+         if (admit_client && deviceID && name && raop->callbacks.register_client) {
+             char *client_device_id = NULL;
+             char *client_pk = NULL;   /* encoded as null-terminated  base64 string, must be freed*/

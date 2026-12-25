@@ -1,0 +1,7 @@
+/* Symbols libaircast.so exports: JNI_OnLoad only, which registers every native method of AircastNative. */
+{
+    global:
+        JNI_OnLoad;
+    local:
+        *;
+};

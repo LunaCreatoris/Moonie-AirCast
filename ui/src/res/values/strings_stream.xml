@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Ready to receive</string>
+    <string name="stream_home_failed">Cannot receive · error %1$d</string>
+    <string name="stream_home_hint">On your iPhone, iPad or Mac, open %1$s and pick %2$s.</string>
+    <string name="stream_home_screen_mirroring">Screen Mirroring</string>
+    <string name="stream_home_settings">Settings</string>
+    <string name="stream_access_pin">Private · PIN required</string>
+    <string name="stream_access_ask">Private · Ask each new device</string>
+    <string name="stream_access_open">Open · anyone can mirror</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">A device wants to connect</string>
+    <string name="stream_pin_body">Enter this code on your iPhone, iPad or Mac.</string>
+    <string name="stream_pin_countdown">New code in %1$d s if not entered</string>
+    <string name="stream_pin_wrong">Wrong code. Enter this new one.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Asked once per device, then again after %1$d day unused. Manage devices in Settings, Devices.</item>
+        <item quantity="other">Asked once per device, then again after %1$d days unused. Manage devices in Settings, Devices.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Asked once per device. Manage devices in Settings, Devices.</string>
+    <string name="stream_pin_cancel">Cancel</string>
+    <string name="stream_pin_braked_title">Too many wrong codes</string>
+    <string name="stream_pin_braked_body">Pairing is paused for a moment. Try again from your iPhone, iPad or Mac in a little while.</string>
+    <string name="stream_pin_close">Close</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Allow %1$s?</string>
+    <string name="stream_ask_title_unnamed">Allow this device?</string>
+    <string name="stream_ask_body">It wants to mirror to this TV. Allowed devices are remembered.</string>
+    <string name="stream_ask_allow">Allow</string>
+    <string name="stream_ask_deny">Deny</string>
+    <string name="stream_ask_countdown">Denied automatically in %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Connection lost</string>
+    <string name="stream_lost_body">%1$s stopped sending. Mirror again from the device to pick up where you left off.</string>
+    <string name="stream_lost_body_unnamed">The device stopped sending. Mirror again from the device to pick up where you left off.</string>
+    <string name="stream_lost_countdown">Back to home in %1$d s</string>
+    <string name="stream_lost_home">Back to home</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">No picture yet</string>
+    <string name="stream_no_picture_body">%1$s is connected, but no picture has come through. Restart the receiver: the device reconnects and sends a fresh picture.</string>
+    <string name="stream_no_picture_body_unnamed">A device is connected, but no picture has come through. Restart the receiver: the device reconnects and sends a fresh picture.</string>
+    <string name="stream_no_picture_restart">Restart</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">AirPlay audio · from %1$s</string>
+    <string name="stream_audio_source_unnamed">AirPlay audio</string>
+    <string name="stream_audio_unknown_title">Unknown track</string>
+    <string name="stream_audio_cover_description">Cover art</string>
+    <string name="stream_audio_no_cover_description">No cover art</string>
+    <string name="stream_audio_remote_note">Playback is controlled from the device</string>
+    <string name="stream_audio_paused">Paused</string>
+</resources>

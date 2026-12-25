@@ -1,0 +1,31 @@
+From 7d6624aeaa507b8ae9e2bc729fc6ad3c5891ee74 Mon Sep 17 00:00:00 2001
+From: CestMoiRoma <80180703+CestMoiRoma@users.noreply.github.com>
+Date: Tue, 22 Dec 2026 23:05:00 +0100
+Subject: [PATCH] local: playfair: build the md5 input words without signed
+ overflow
+
+modified_md5 built each 32-bit input word with blockIn[4*j] << 24 on an
+int: a byte over 127, which comes from the client's FairPlay message
+before any pairing, shifted into the sign bit, which is undefined
+behaviour in C. Each byte is now widened to uint32_t first; the words are
+the same on every compiler that did what was meant.
+---
+ lib/playfair/modified_md5.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/lib/playfair/modified_md5.c b/lib/playfair/modified_md5.c
+index 3758a33..e805efc 100644
+--- a/lib/playfair/modified_md5.c
++++ b/lib/playfair/modified_md5.c
+@@ -74,7 +74,7 @@ void modified_md5(unsigned char* originalblockIn, unsigned char* keyIn, unsigned
+       else if (i < 64)
+          j = 7*i % 16;
+ 
+-      input = blockIn[4*j] << 24 | blockIn[4*j+1] << 16 | blockIn[4*j+2] << 8 | blockIn[4*j+3];
++      input = (uint32_t) blockIn[4*j] << 24 | (uint32_t) blockIn[4*j+1] << 16 | (uint32_t) blockIn[4*j+2] << 8 | blockIn[4*j+3];
+       printf("Key = %08x\n", A);
+       Z = A + input + (int)(long long)((1LL << 32) * fabs(sin(i + 1)));
+       if (i < 16)
+-- 
+2.54.0
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moonie AirCast</string>
+    <string name="notification_channel">Kipokezi</string>
+    <string name="notification_title">Kipokezi cha AirPlay kimewashwa</string>
+    <string name="notification_text">Inasubiri kifaa kwenye mtandao</string>
+</resources>

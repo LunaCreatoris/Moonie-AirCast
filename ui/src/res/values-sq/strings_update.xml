@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the optional update check: the first-start question, its settings rows, the Home sign and the new version's screen. -->
+<resources>
+    <!-- The question asked once, over Home, before any check. -->
+    <string name="update_question_title">Të kontrollohen automatikisht përditësimet?</string>
+    <string name="update_question_body">Moonie AirCast mund ta pyesë GitHub një herë në ditë nëse është publikuar një version më i ri. Dërgon vetëm numrin e versionit të tij dhe nuk shkarkon e as nuk instalon kurrë asgjë. Këtë zgjedhje mund ta ndryshoni në cilësimet në çdo kohë.</string>
+    <string name="update_question_yes">Kontrollo automatikisht</string>
+    <string name="update_question_no">Mos kontrollo</string>
+
+    <!-- Settings, About section. -->
+    <string name="settings_update_label">Kontrollo automatikisht për përditësime</string>
+    <string name="settings_update_on_hint">Pyet GitHub një herë në ditë, duke dërguar vetëm numrin e versionit</string>
+    <string name="settings_update_off_hint">Aplikacioni nuk kontakton GitHub vetvetiu</string>
+    <string name="settings_check_label">Kontrollo tani</string>
+    <string name="settings_check_hint">Pyet GitHub tani nëse është publikuar një version më i ri</string>
+    <string name="settings_check_checking">Po kontrollohet për një version më të ri…</string>
+    <string name="settings_check_newer">Versioni %1$s është i disponueshëm</string>
+    <string name="settings_check_latest">Ky është versioni më i fundit</string>
+    <string name="settings_check_failed">Kontrolli dështoi; provoni përsëri më vonë</string>
+    <string name="settings_new_version_label">Version i ri</string>
+    <string name="settings_new_version_hint">Shihni ku mund ta merrni</string>
+
+    <!-- The Home sign and the new version's screen. -->
+    <string name="update_available">Versioni %1$s është i disponueshëm</string>
+    <string name="update_release_body">Skanoni kodin me një telefon ose shkruani adresën në një pajisje tjetër, për të parë çfarë sjell dhe si instalohet. Aplikacioni nuk shkarkon e as nuk instalon kurrë asgjë.</string>
+    <string name="update_release_qr">Kodi QR i %1$s</string>
+    <string name="update_release_done">U krye</string>
+</resources>

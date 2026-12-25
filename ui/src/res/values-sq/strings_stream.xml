@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Gati për të marrë</string>
+    <string name="stream_home_failed">Nuk mund të marrë · gabim %1$d</string>
+    <string name="stream_home_hint">Në iPhone, iPad ose Mac, hapni menynë %1$s dhe zgjidhni %2$s.</string>
+    <string name="stream_home_screen_mirroring">Screen Mirroring</string>
+    <string name="stream_home_settings">Cilësimet</string>
+    <string name="stream_access_pin">Privat · kërkohet PIN</string>
+    <string name="stream_access_ask">Privat · pyet çdo pajisje të re</string>
+    <string name="stream_access_open">E hapur · kushdo mund të pasqyrojë</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">Një pajisje kërkon të lidhet</string>
+    <string name="stream_pin_body">Fusni këtë kod në iPhone, iPad ose Mac.</string>
+    <string name="stream_pin_countdown">Kod i ri pas %1$d s nëse nuk futet</string>
+    <string name="stream_pin_wrong">Kod i gabuar. Fusni këtë kod të ri.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Kërkohet një herë për çdo pajisje, pastaj sërish pas %1$d dite pa përdorim. Menaxhoni pajisjet te Cilësimet, Pajisjet.</item>
+        <item quantity="other">Kërkohet një herë për çdo pajisje, pastaj sërish pas %1$d ditësh pa përdorim. Menaxhoni pajisjet te Cilësimet, Pajisjet.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Kërkohet një herë për çdo pajisje. Menaxhoni pajisjet te Cilësimet, Pajisjet.</string>
+    <string name="stream_pin_cancel">Anulo</string>
+    <string name="stream_pin_braked_title">Shumë kode të gabuara</string>
+    <string name="stream_pin_braked_body">Çiftimi është ndalur për një çast. Provoni sërish nga iPhone, iPad ose Mac pas pak.</string>
+    <string name="stream_pin_close">Mbyll</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Të lejohet %1$s?</string>
+    <string name="stream_ask_title_unnamed">Të lejohet kjo pajisje?</string>
+    <string name="stream_ask_body">Kërkon të pasqyrojë në këtë televizor. Pajisjet e lejuara mbahen mend.</string>
+    <string name="stream_ask_allow">Lejo</string>
+    <string name="stream_ask_deny">Refuzo</string>
+    <string name="stream_ask_countdown">Refuzohet automatikisht pas %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Lidhja humbi</string>
+    <string name="stream_lost_body">%1$s ndaloi dërgimin. Pasqyroni sërish nga pajisja për të vazhduar aty ku e latë.</string>
+    <string name="stream_lost_body_unnamed">Pajisja ndaloi dërgimin. Pasqyroni sërish nga pajisja për të vazhduar aty ku e latë.</string>
+    <string name="stream_lost_countdown">Kthim në fillim pas %1$d s</string>
+    <string name="stream_lost_home">Kthehu në fillim</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Ende pa figurë</string>
+    <string name="stream_no_picture_body">%1$s është lidhur, por nuk ka ardhur asnjë figurë. Rinisni marrësin: pajisja rilidhet dhe dërgon një figurë të re.</string>
+    <string name="stream_no_picture_body_unnamed">Një pajisje është lidhur, por nuk ka ardhur asnjë figurë. Rinisni marrësin: pajisja rilidhet dhe dërgon një figurë të re.</string>
+    <string name="stream_no_picture_restart">Rinis</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">Audio AirPlay · nga %1$s</string>
+    <string name="stream_audio_source_unnamed">Audio AirPlay</string>
+    <string name="stream_audio_unknown_title">Pjesë e panjohur</string>
+    <string name="stream_audio_cover_description">Kopertina</string>
+    <string name="stream_audio_no_cover_description">Pa kopertinë</string>
+    <string name="stream_audio_remote_note">Luajtja kontrollohet nga pajisja</string>
+    <string name="stream_audio_paused">Në pauzë</string>
+</resources>

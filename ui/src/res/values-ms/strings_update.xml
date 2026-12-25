@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the optional update check: the first-start question, its settings rows, the Home sign and the new version's screen. -->
+<resources>
+    <!-- The question asked once, over Home, before any check. -->
+    <string name="update_question_title">Semak kemas kini secara automatik?</string>
+    <string name="update_question_body">Moonie AirCast boleh bertanya kepada GitHub sekali sehari sama ada versi yang lebih baharu telah diterbitkan. Ia hanya menghantar nombor versinya dan tidak sekali-kali memuat turun atau memasang apa-apa. Anda boleh mengubah pilihan ini dalam tetapan pada bila-bila masa.</string>
+    <string name="update_question_yes">Semak secara automatik</string>
+    <string name="update_question_no">Jangan semak</string>
+
+    <!-- Settings, About section. -->
+    <string name="settings_update_label">Semak kemas kini secara automatik</string>
+    <string name="settings_update_on_hint">Bertanya kepada GitHub sekali sehari, hanya menghantar nombor versi</string>
+    <string name="settings_update_off_hint">Apl ini tidak menghubungi GitHub dengan sendirinya</string>
+    <string name="settings_check_label">Semak sekarang</string>
+    <string name="settings_check_hint">Tanya GitHub sekarang sama ada versi yang lebih baharu telah diterbitkan</string>
+    <string name="settings_check_checking">Menyemak versi yang lebih baharu…</string>
+    <string name="settings_check_newer">Versi %1$s tersedia</string>
+    <string name="settings_check_latest">Ini ialah versi terkini</string>
+    <string name="settings_check_failed">Semakan gagal; cuba lagi kemudian</string>
+    <string name="settings_new_version_label">Versi baharu</string>
+    <string name="settings_new_version_hint">Lihat tempat untuk mendapatkannya</string>
+
+    <!-- The Home sign and the new version's screen. -->
+    <string name="update_available">Versi %1$s tersedia</string>
+    <string name="update_release_body">Imbas kod dengan telefon, atau taip alamat pada peranti lain, untuk melihat apa yang dibawanya dan cara memasangnya. Apl ini tidak sekali-kali memuat turun atau memasang apa-apa.</string>
+    <string name="update_release_qr">Kod QR ke %1$s</string>
+    <string name="update_release_done">Selesai</string>
+</resources>

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Cilësimet</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Marrësi</string>
+    <string name="settings_section_devices">Pajisjet</string>
+    <string name="settings_section_playback">Video dhe audio</string>
+    <string name="settings_section_system">Sistemi</string>
+    <string name="settings_section_about">Rreth</string>
+    <string name="settings_intro_receiver">Si shfaqet ky televizor dhe kush mund të pasqyrojë në të.</string>
+    <string name="settings_intro_devices">Pajisjet që e kanë futur PIN-in një herë. Vetëm një pajisje e çiftuar mund të bllokohet.</string>
+    <string name="settings_intro_playback">Çfarë i ofron ky televizor pajisjes dhe si përputhet zëri me figurën.</string>
+    <string name="settings_intro_system">Kutia ku punon ky marrës.</string>
+    <string name="settings_intro_about">Moonie AirCast është softuer i lirë.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Emri në AirPlay</string>
+    <string name="settings_name_hint">Si parazgjedhje, emri i këtij televizori</string>
+    <string name="settings_access_label">Qasja</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Pyet</string>
+    <string name="settings_access_open">E hapur</string>
+    <string name="settings_access_pin_hint">Një pajisje e re fut kodin që shfaqet në televizor</string>
+    <string name="settings_access_ask_hint">Televizori ju kërkon leje për çdo pajisje të re</string>
+    <string name="settings_access_open_hint">Kushdo në këtë rrjet mund të pasqyrojë</string>
+    <string name="settings_boot_label">Nis në ndezje</string>
+    <string name="settings_boot_hint">Nis marrësin kur ndizet kutia</string>
+    <string name="settings_show_label">Shfaq kur lidhet</string>
+    <string name="settings_show_hint">Sill transmetimin përpara kur lidhet një pajisje</string>
+    <string name="settings_takeover_label">Lidhja e re merr përparësi</string>
+    <string name="settings_takeover_on_hint">Një pajisje e re zëvendëson atë që po transmeton</string>
+    <string name="settings_takeover_off_hint">Një pajisje e re pret derisa të ndalojë ajo aktuale</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Pajisjet e çiftuara</string>
+    <string name="settings_paired_hint">Hiqni ose bllokoni një pajisje</string>
+    <string name="settings_pairing_label">Çiftimi zgjat</string>
+    <string name="settings_pairing_hint">Një pajisje e papërdorur kaq gjatë duhet ta fusë sërish PIN-in</string>
+    <string name="settings_pairing_1">1 ditë</string>
+    <string name="settings_pairing_7">7 ditë</string>
+    <string name="settings_pairing_14">14 ditë</string>
+    <string name="settings_pairing_30">30 ditë</string>
+    <string name="settings_pairing_90">90 ditë</string>
+    <string name="settings_pairing_forever">Përgjithmonë</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Rezolucioni</string>
+    <string name="settings_resolution_hint">Pajisja dërgon deri në këtë madhësi</string>
+    <string name="settings_resolution_match">Si ekrani</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Kuadro në sekondë</string>
+    <string name="settings_fps_hint">Sa kuadro në sekondë mund të dërgojë pajisja</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Figurë më e mirë me të njëjtin bitrate, kur kutia e dekodon</string>
+    <string name="settings_border_label">Korniza e ekranit</string>
+    <string name="settings_border_hint">E zvogëlon figurën kur televizori ia pret anët</string>
+    <string name="settings_border_value">%1$s%%</string>
+    <string name="settings_sync_label">Sinkronizimi A/V</string>
+    <string name="settings_sync_later_hint">Zëri luhet %1$d ms pas figurës</string>
+    <string name="settings_sync_earlier_hint">Figura shfaqet %1$d ms pas zërit</string>
+    <string name="settings_sync_zero_hint">Figura dhe zëri luhen njëkohësisht</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Shfaq kopertinën</string>
+    <string name="settings_cover_hint">Shfaq kopertinën e albumit kur një pajisje luan vetëm audio</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Rrjeti</string>
+    <string name="settings_network_hint">Adresa që arrijnë pajisjet tuaja</string>
+    <string name="settings_network_none">Pa rrjet</string>
+    <string name="settings_nerd_label">Modaliteti teknik</string>
+    <string name="settings_nerd_hint">Shfaq statistikat e transmetimit mbi figurë: FPS, bitrate, kodeku, kuadro të humbura</string>
+    <string name="settings_diagnostics_label">Diagnostikimi</string>
+    <string name="settings_diagnostics_hint">Kutia, kodekët dhe regjistrat e fundit, për të raportuar një problem</string>
+    <string name="settings_reset_label">Rivendos</string>
+    <string name="settings_reset_hint">Fshin çdo cilësim dhe çdo pajisje të çiftuar</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Versioni</string>
+    <string name="settings_version_hint">Versioni i instaluar në këtë kuti</string>
+    <string name="settings_source_label">Kodi burimor</string>
+    <string name="settings_source_hint">Hap një kod QR drejt depos</string>
+    <string name="settings_licence_label">Licenca</string>
+    <string name="settings_licence_hint">Dhe licencat e softuerit të përfshirë</string>
+    <string name="settings_credits_label">Kreditë</string>
+    <string name="settings_credits_hint">Projektet mbi të cilat është ndërtuar ky aplikacion</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Cilësimet</string>
+    <string name="settings_rename_title">Emri në AirPlay</string>
+    <string name="settings_rename_body">Ky është emri që iPhone, iPad dhe Mac-u juaj shfaqin te menyja Screen Mirroring. Si parazgjedhje ndjek emrin e këtij televizori.</string>
+    <string name="settings_rename_field">Emri i marrësit</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Emri i televizorit: %1$s · deri në %2$d karaktere · hapet tastiera e sistemit</string>
+    <string name="settings_rename_empty">Shkruani një emër: marrësit i duhet një për t’u shfaqur në AirPlay</string>
+    <string name="settings_rename_too_long">Shumë i gjatë: AirPlay pranon deri në %1$d karaktere</string>
+    <string name="settings_rename_invalid">Hiqni karakteret e fshehura ose të kontrollit: AirPlay nuk mund t’i shfaqë</string>
+    <string name="settings_rename_save">Ruaj</string>
+    <string name="settings_rename_use_tv">Përdor emrin e televizorit</string>
+    <string name="settings_rename_cancel">Anulo</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Cilësimet</string>
+    <string name="settings_devices_title">Pajisjet e çiftuara</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">Një pajisje e papërdorur për %1$d ditë duhet ta fusë sërish PIN-in. Hiqeni për ta pyetur tani; bllokojeni për ta refuzuar përgjithmonë.</item>
+        <item quantity="other">Një pajisje e papërdorur për %1$d ditë duhet ta fusë sërish PIN-in. Hiqeni për ta pyetur tani; bllokojeni për ta refuzuar përgjithmonë.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Një pajisje e çiftuar nuk ka nevojë ta fusë më kurrë PIN-in. Hiqeni për ta pyetur tani; bllokojeni për ta refuzuar përgjithmonë.</string>
+    <string name="settings_devices_empty">Asnjë pajisje e çiftuar. Një pajisje që fut PIN-in shfaqet këtu.</string>
+    <string name="settings_device_remove">Hiq</string>
+    <string name="settings_device_unnamed">Pajisje pa emër</string>
+    <string name="settings_device_block">Blloko</string>
+    <string name="settings_device_unblock">Zhblloko</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Përdorur për herë të fundit sot</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Përdorur %1$d ditë më parë</item>
+        <item quantity="other">Përdorur %1$d ditë më parë</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN-i sërish pas %1$d dite</item>
+        <item quantity="other">PIN-i sërish pas %1$d ditësh</item>
+    </plurals>
+    <string name="settings_device_never_expires">Nuk e kërkon më kurrë PIN-in</string>
+    <string name="settings_device_expired">Skaduar · duhet ta fusë sërish PIN-in</string>
+    <string name="settings_device_blocked">Bllokuar · refuzohet pa pyetur</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Të rivendoset Moonie AirCast?</string>
+    <string name="settings_reset_body">Kjo fshin çdo cilësim dhe harron çdo pajisje të çiftuar dhe të bllokuar. Çdo pajisje do të ketë sërish nevojë për PIN-in.</string>
+    <string name="settings_reset_cancel">Anulo</string>
+    <string name="settings_reset_confirm">Rivendos</string>
+</resources>

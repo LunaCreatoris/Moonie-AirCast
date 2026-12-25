@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the optional update check: the first-start question, its settings rows, the Home sign and the new version's screen. -->
+<resources>
+    <!-- The question asked once, over Home, before any check. -->
+    <string name="update_question_title">Nuashonruithe a lorg go huathoibríoch?</string>
+    <string name="update_question_body">Is féidir le Moonie AirCast fiafraí de GitHub uair sa lá an bhfuil leagan níos nuaí foilsithe. Ní sheolann sé ach uimhir a leagain, agus ní íoslódálann ná ní shuiteálann sé aon rud riamh. Is féidir leat an rogha seo a athrú sna socruithe am ar bith.</string>
+    <string name="update_question_yes">Lorg go huathoibríoch</string>
+    <string name="update_question_no">Ná lorg</string>
+
+    <!-- Settings, About section. -->
+    <string name="settings_update_label">Lorg nuashonruithe go huathoibríoch</string>
+    <string name="settings_update_on_hint">Fiafraíonn sé de GitHub uair sa lá, gan ach uimhir an leagain a sheoladh</string>
+    <string name="settings_update_off_hint">Ní dhéanann an aip teagmháil le GitHub as a stuaim féin</string>
+    <string name="settings_check_label">Lorg anois</string>
+    <string name="settings_check_hint">Fiafraigh de GitHub anois an bhfuil leagan níos nuaí foilsithe</string>
+    <string name="settings_check_checking">Leagan níos nuaí á lorg…</string>
+    <string name="settings_check_newer">Tá leagan %1$s ar fáil</string>
+    <string name="settings_check_latest">Is é seo an leagan is déanaí</string>
+    <string name="settings_check_failed">Theip ar an seiceáil; bain triail eile as ar ball</string>
+    <string name="settings_new_version_label">Leagan nua</string>
+    <string name="settings_new_version_hint">Féach cá bhfaighidh tú é</string>
+
+    <!-- The Home sign and the new version's screen. -->
+    <string name="update_available">Tá leagan %1$s ar fáil</string>
+    <string name="update_release_body">Scan an cód le guthán, nó clóscríobh an seoladh ar ghléas eile, chun a fheiceáil cad atá nua ann agus conas é a shuiteáil. Ní íoslódálann ná ní shuiteálann an aip aon rud riamh.</string>
+    <string name="update_release_qr">Cód QR chuig %1$s</string>
+    <string name="update_release_done">Déanta</string>
+</resources>

@@ -1,0 +1,75 @@
+From 1ca72efee11868324a8a7370ff684b1c02eea963 Mon Sep 17 00:00:00 2001
+From: CestMoiRoma <80180703+CestMoiRoma@users.noreply.github.com>
+Date: Wed, 16 Dec 2026 05:24:20 +0100
+Subject: [PATCH] local: http_request: cap each request body at 8 MiB
+
+http_request accepted a request body of any size, growing it without bound (int length, assert on a
+failed realloc), before any pairing: a body over 8 MiB is now a parse error and the connection is closed.
+The cap counts each message's own body, so a second request pipelined in the same read does not count
+toward the first one's cap.
+---
+ lib/http_request.c | 26 ++++++++++++++++++++++++--
+ 1 file changed, 24 insertions(+), 2 deletions(-)
+
+diff --git a/lib/http_request.c b/lib/http_request.c
+index ec030c4..afd5fce 100644
+--- a/lib/http_request.c
++++ b/lib/http_request.c
+@@ -38,6 +38,7 @@ struct http_request_s {
+ 
+     char *data;
+     int datalen;
++    int bodylen; /* the body of the message being parsed, for the cap (a pipelined one starts again at 0) */
+ 
+     int complete;
+ };
+@@ -119,16 +120,36 @@ on_header_value(llhttp_t *parser, const char *at, size_t length)
+     return 0;
+ }
+ 
++/* The largest request body accepted (cover art...); a longer one is a parse
++   error and the connection is closed. Requests are read before any pairing, so their size is the client's. */
++#define HTTP_REQUEST_MAX_BODY (8 * 1024 * 1024)
++
+ static int
+ on_body(llhttp_t *parser, const char *at, size_t length)
+ {
+     http_request_t *request = parser->data;
+ 
+-    request->data = realloc(request->data, request->datalen + length);
+-    assert(request->data);
++    if (length > (size_t) (HTTP_REQUEST_MAX_BODY - request->bodylen)) {
++        return -1;
++    }
++    char *data = realloc(request->data, request->datalen + length);
++    if (!data) {
++        return -1;
++    }
++    request->data = data;
+ 
+     memcpy(request->data+request->datalen, at, length);
+     request->datalen += length;
++    request->bodylen += length;
++    return 0;
++}
++
++static int
++on_message_begin(llhttp_t *parser)
++{
++    http_request_t *request = parser->data;
++
++    request->bodylen = 0; /* the cap bounds each message's body, not the sum of the pipelined ones */
+     return 0;
+ }
+ 
+@@ -151,6 +172,7 @@ http_request_init(void)
+     }
+ 
+     llhttp_settings_init(&request->parser_settings);
++    request->parser_settings.on_message_begin = &on_message_begin;
+     request->parser_settings.on_url = &on_url;
+     request->parser_settings.on_header_field = &on_header_field;
+     request->parser_settings.on_header_value = &on_header_value;
+-- 
+2.54.0
+

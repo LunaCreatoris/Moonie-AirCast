@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">A punt per rebre</string>
+    <string name="stream_home_failed">No es pot rebre · error %1$d</string>
+    <string name="stream_home_hint">A l\'iPhone, l\'iPad o el Mac, obri %1$s i triï %2$s.</string>
+    <string name="stream_home_screen_mirroring">Duplicació de pantalla</string>
+    <string name="stream_home_settings">Configuració</string>
+    <string name="stream_access_pin">Privat · cal el PIN</string>
+    <string name="stream_access_ask">Privat · es pregunta a cada dispositiu nou</string>
+    <string name="stream_access_open">Obert · tothom pot duplicar la pantalla</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">Un dispositiu es vol connectar</string>
+    <string name="stream_pin_body">Introdueixi aquest codi a l\'iPhone, l\'iPad o el Mac.</string>
+    <string name="stream_pin_countdown">Codi nou d\'aquí a %1$d s si no s\'introdueix</string>
+    <string name="stream_pin_wrong">Codi incorrecte. Introdueixi aquest codi nou.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Es demana un cop per dispositiu, i de nou després de %1$d dia sense ús. Gestioni els dispositius a Configuració, Dispositius.</item>
+        <item quantity="many">Es demana un cop per dispositiu, i de nou després de %1$d dies sense ús. Gestioni els dispositius a Configuració, Dispositius.</item>
+        <item quantity="other">Es demana un cop per dispositiu, i de nou després de %1$d dies sense ús. Gestioni els dispositius a Configuració, Dispositius.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Es demana un cop per dispositiu. Gestioni els dispositius a Configuració, Dispositius.</string>
+    <string name="stream_pin_cancel">Cancel·lar</string>
+    <string name="stream_pin_braked_title">Massa codis incorrectes</string>
+    <string name="stream_pin_braked_body">L\'emparellament està en pausa una estona. Torni-ho a provar des de l\'iPhone, l\'iPad o el Mac d\'aquí a una mica.</string>
+    <string name="stream_pin_close">Tancar</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Vol permetre %1$s?</string>
+    <string name="stream_ask_title_unnamed">Vol permetre aquest dispositiu?</string>
+    <string name="stream_ask_body">Vol duplicar la pantalla en aquest televisor. Els dispositius permesos es recorden.</string>
+    <string name="stream_ask_allow">Permetre</string>
+    <string name="stream_ask_deny">Denegar</string>
+    <string name="stream_ask_countdown">Es denegarà automàticament d\'aquí a %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">S\'ha perdut la connexió</string>
+    <string name="stream_lost_body">%1$s ha deixat d\'enviar. Torni a duplicar la pantalla des del dispositiu per continuar on ho havia deixat.</string>
+    <string name="stream_lost_body_unnamed">El dispositiu ha deixat d\'enviar. Torni a duplicar la pantalla des del dispositiu per continuar on ho havia deixat.</string>
+    <string name="stream_lost_countdown">Tornada a l\'inici d\'aquí a %1$d s</string>
+    <string name="stream_lost_home">Tornar a l\'inici</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Encara no hi ha imatge</string>
+    <string name="stream_no_picture_body">%1$s està connectat, però no ha arribat cap imatge. Reiniciï el receptor: el dispositiu es tornarà a connectar i enviarà una imatge nova.</string>
+    <string name="stream_no_picture_body_unnamed">Hi ha un dispositiu connectat, però no ha arribat cap imatge. Reiniciï el receptor: el dispositiu es tornarà a connectar i enviarà una imatge nova.</string>
+    <string name="stream_no_picture_restart">Reiniciar</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">Àudio AirPlay · des de %1$s</string>
+    <string name="stream_audio_source_unnamed">Àudio AirPlay</string>
+    <string name="stream_audio_unknown_title">Pista desconeguda</string>
+    <string name="stream_audio_cover_description">Caràtula</string>
+    <string name="stream_audio_no_cover_description">Sense caràtula</string>
+    <string name="stream_audio_remote_note">La reproducció es controla des del dispositiu</string>
+    <string name="stream_audio_paused">En pausa</string>
+</resources>

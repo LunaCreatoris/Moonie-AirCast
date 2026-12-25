@@ -1,0 +1,29 @@
+From 90adc43ffe041434cc14a4591c9758771b1c2da1 Mon Sep 17 00:00:00 2001
+From: "F. Duncanh" <fduncanh@gmail.com>
+Date: Tue, 15 Dec 2026 14:45:45 -0500
+Subject: [PATCH] raop handler_pair_setup_pin: check random pin is set
+
+if random-pin pin-pairing is used, pair_pin-start muat have been
+requested before pair_setup_pin, to set pin.
+---
+ lib/raop_handlers.h | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+diff --git a/lib/raop_handlers.h b/lib/raop_handlers.h
+index 5d1f716..c9a8d5e 100644
+--- a/lib/raop_handlers.h
++++ b/lib/raop_handlers.h
+@@ -325,6 +325,13 @@ raop_handler_pairsetup_pin(raop_conn_t *conn,
+         }
+         plist_mem_free(method);
+         method = NULL;
++        if (!raop->pin) {
++            logger_log(raop->logger, LOGGER_ERR, "no random pin available: client did not request PAIR-PIN-START before PAIR-SETUP-PIN");
++            http_response_init(response, "RTSP/1.0", 403, "Forbidden");
++            http_response_set_disconnect(response, 1);
++            plist_free(req_root_node);
++            return;
++        }
+         plist_get_string_val(req_user_node, &user);
+         logger_log(raop->logger, LOGGER_INFO, "pair-setup-pin:  device_id = %s", user);
+         snprintf(pin, 6, "%04u", raop->pin % 10000);

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Tayari kupokea</string>
+    <string name="stream_home_failed">Haiwezi kupokea · hitilafu %1$d</string>
+    <string name="stream_home_hint">Kwenye iPhone, iPad au Mac yako, fungua %1$s na uchague %2$s.</string>
+    <string name="stream_home_screen_mirroring">Screen Mirroring</string>
+    <string name="stream_home_settings">Mipangilio</string>
+    <string name="stream_access_pin">Faragha · PIN inahitajika</string>
+    <string name="stream_access_ask">Faragha · Uliza kila kifaa kipya</string>
+    <string name="stream_access_open">Wazi · yeyote anaweza kuakisi</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">Kifaa kinataka kuunganisha</string>
+    <string name="stream_pin_body">Weka msimbo huu kwenye iPhone, iPad au Mac yako.</string>
+    <string name="stream_pin_countdown">Msimbo mpya baada ya sekunde %1$d usipowekwa</string>
+    <string name="stream_pin_wrong">Msimbo si sahihi. Weka huu mpya.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Huulizwa mara moja kwa kila kifaa, kisha tena baada ya siku %1$d bila kutumika. Dhibiti vifaa katika Mipangilio, Vifaa.</item>
+        <item quantity="other">Huulizwa mara moja kwa kila kifaa, kisha tena baada ya siku %1$d bila kutumika. Dhibiti vifaa katika Mipangilio, Vifaa.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Huulizwa mara moja kwa kila kifaa. Dhibiti vifaa katika Mipangilio, Vifaa.</string>
+    <string name="stream_pin_cancel">Ghairi</string>
+    <string name="stream_pin_braked_title">Misimbo mingi mno isiyo sahihi</string>
+    <string name="stream_pin_braked_body">Uoanishaji umesitishwa kwa muda mfupi. Jaribu tena kutoka kwenye iPhone, iPad au Mac yako baada ya muda kidogo.</string>
+    <string name="stream_pin_close">Funga</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Ruhusu %1$s?</string>
+    <string name="stream_ask_title_unnamed">Ruhusu kifaa hiki?</string>
+    <string name="stream_ask_body">Kinataka kuakisi kwenye TV hii. Vifaa vilivyoruhusiwa vinakumbukwa.</string>
+    <string name="stream_ask_allow">Ruhusu</string>
+    <string name="stream_ask_deny">Kataa</string>
+    <string name="stream_ask_countdown">Kitakataliwa kiotomatiki baada ya sekunde %1$d</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Muunganisho umekatika</string>
+    <string name="stream_lost_body">%1$s kimeacha kutuma. Akisi tena kutoka kwenye kifaa ili kuendelea ulipoishia.</string>
+    <string name="stream_lost_body_unnamed">Kifaa kimeacha kutuma. Akisi tena kutoka kwenye kifaa ili kuendelea ulipoishia.</string>
+    <string name="stream_lost_countdown">Kurudi mwanzo baada ya sekunde %1$d</string>
+    <string name="stream_lost_home">Rudi mwanzo</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Bado hakuna picha</string>
+    <string name="stream_no_picture_body">%1$s kimeunganishwa, lakini hakuna picha iliyofika. Anzisha upya kipokezi: kifaa kinaunganisha tena na kutuma picha mpya.</string>
+    <string name="stream_no_picture_body_unnamed">Kifaa kimeunganishwa, lakini hakuna picha iliyofika. Anzisha upya kipokezi: kifaa kinaunganisha tena na kutuma picha mpya.</string>
+    <string name="stream_no_picture_restart">Anzisha upya</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">Sauti ya AirPlay · kutoka %1$s</string>
+    <string name="stream_audio_source_unnamed">Sauti ya AirPlay</string>
+    <string name="stream_audio_unknown_title">Wimbo usiojulikana</string>
+    <string name="stream_audio_cover_description">Jalada la albamu</string>
+    <string name="stream_audio_no_cover_description">Hakuna jalada la albamu</string>
+    <string name="stream_audio_remote_note">Uchezaji unadhibitiwa kutoka kwenye kifaa</string>
+    <string name="stream_audio_paused">Imesitishwa</string>
+</resources>

@@ -1,0 +1,28 @@
+# The app's translations, one per line: the BCP 47 tag, then the Android resource qualifier of its values-<qualifier>
+# folders. English is the default (values/) and is never listed. This is the only list: Gradle (localeFilters, the
+# generated locales_config.xml), the translation check (scripts/strings_check.py, `just lint-scripts`), the font
+# coverage test (`just test-assets`) and the goldens (one folder per tag under ui/tests/goldens) all read it.
+# Every listed locale must have every string; every values-<qualifier> folder must be listed. The README
+# (Adding a language) says how to add one. Lines starting with # and blank lines are ignored.
+fr fr
+es es
+pt-BR pt-rBR
+de de
+it it
+id in
+nl nl
+pt-PT pt-rPT
+ca ca
+gl gl
+eu eu
+da da
+nb nb
+sv sv
+fi fi
+is is
+ga ga
+af af
+sw sw
+ms ms
+fil fil
+sq sq

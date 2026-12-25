@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings shared by the UI components. Each screen adds its own strings in its own file. -->
+<resources>
+    <string name="aircast_on">Aktiv</string>
+    <string name="aircast_off">Joaktiv</string>
+    <string name="aircast_back">Prapa</string>
+    <string name="aircast_step_down">Ul</string>
+    <string name="aircast_step_up">Rrit</string>
+    <!-- Shown at the bottom right while a selector is in edit mode. -->
+    <string name="aircast_edit_hint">Shtypni Prapa për të dalë</string>
+
+    <!-- In-stream controls: the nerd strip and the quick menu. -->
+    <string name="controls_fps">%1$s fps</string>
+    <string name="controls_video_format">%1$dp %2$s hw</string>
+    <string name="controls_codec_h264">H.264</string>
+    <string name="controls_codec_h265">H.265</string>
+    <string name="controls_bitrate">%1$s Mb/s</string>
+    <plurals name="controls_drops">
+        <item quantity="one">%1$d kuadër i humbur</item>
+        <item quantity="other">%1$d kuadro të humbura</item>
+    </plurals>
+    <string name="controls_decode">dek %1$s ms</string>
+    <string name="controls_av_short">A/V %1$s</string>
+    <string name="controls_disconnect">Shkëput</string>
+    <string name="controls_restart">Rinis</string>
+    <string name="controls_nerd">Modaliteti teknik</string>
+    <string name="controls_mute">Hiq zërin</string>
+    <string name="controls_unmute">Aktivizo zërin</string>
+    <string name="controls_av">Sinkronizimi A/V</string>
+    <string name="controls_av_value">%1$s ms</string>
+    <string name="controls_sound_later">Zëri më vonë</string>
+    <string name="controls_picture_later">Figura më vonë</string>
+    <string name="controls_in_sync">Në sinkron</string>
+    <string name="controls_hint">%1$s · OK, pastaj majtas / djathtas zbatohet menjëherë · Prapa ose 5 s pa veprim e mbyll</string>
+    <string name="controls_sync_error">sinkr. %1$s ms</string>
+    <plurals name="controls_underruns">
+        <item quantity="one">%1$d bufer bosh</item>
+        <item quantity="other">%1$d bufera bosh</item>
+    </plurals>
+</resources>

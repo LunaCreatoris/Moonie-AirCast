@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Redo att ta emot</string>
+    <string name="stream_home_failed">Kan inte ta emot · fel %1$d</string>
+    <string name="stream_home_hint">Öppna %1$s på din iPhone, iPad eller Mac och välj %2$s.</string>
+    <string name="stream_home_screen_mirroring">Skärmdubblering</string>
+    <string name="stream_home_settings">Inställningar</string>
+    <string name="stream_access_pin">Privat · PIN krävs</string>
+    <string name="stream_access_ask">Privat · Fråga varje ny enhet</string>
+    <string name="stream_access_open">Öppen · alla kan dubblera</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">En enhet vill ansluta</string>
+    <string name="stream_pin_body">Ange den här koden på din iPhone, iPad eller Mac.</string>
+    <string name="stream_pin_countdown">Ny kod efter %1$d s om den inte anges</string>
+    <string name="stream_pin_wrong">Fel kod. Ange den här nya.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Frågas en gång per enhet, sedan igen efter %1$d dag utan användning. Hantera enheter i Inställningar, Enheter.</item>
+        <item quantity="other">Frågas en gång per enhet, sedan igen efter %1$d dagar utan användning. Hantera enheter i Inställningar, Enheter.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Frågas en gång per enhet. Hantera enheter i Inställningar, Enheter.</string>
+    <string name="stream_pin_cancel">Avbryt</string>
+    <string name="stream_pin_braked_title">För många felaktiga koder</string>
+    <string name="stream_pin_braked_body">Parkopplingen är pausad en stund. Försök igen från din iPhone, iPad eller Mac om en liten stund.</string>
+    <string name="stream_pin_close">Stäng</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Tillåta %1$s?</string>
+    <string name="stream_ask_title_unnamed">Tillåta den här enheten?</string>
+    <string name="stream_ask_body">Den vill dubblera till den här tv:n. Tillåtna enheter sparas.</string>
+    <string name="stream_ask_allow">Tillåt</string>
+    <string name="stream_ask_deny">Neka</string>
+    <string name="stream_ask_countdown">Nekas automatiskt om %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Anslutningen bröts</string>
+    <string name="stream_lost_body">%1$s slutade skicka. Dubblera igen från enheten för att fortsätta där du slutade.</string>
+    <string name="stream_lost_body_unnamed">Enheten slutade skicka. Dubblera igen från enheten för att fortsätta där du slutade.</string>
+    <string name="stream_lost_countdown">Tillbaka till start om %1$d s</string>
+    <string name="stream_lost_home">Tillbaka till start</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Ingen bild än</string>
+    <string name="stream_no_picture_body">%1$s är ansluten, men ingen bild har kommit fram. Starta om mottagaren: enheten ansluter igen och skickar en ny bild.</string>
+    <string name="stream_no_picture_body_unnamed">En enhet är ansluten, men ingen bild har kommit fram. Starta om mottagaren: enheten ansluter igen och skickar en ny bild.</string>
+    <string name="stream_no_picture_restart">Starta om</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">AirPlay-ljud · från %1$s</string>
+    <string name="stream_audio_source_unnamed">AirPlay-ljud</string>
+    <string name="stream_audio_unknown_title">Okänt spår</string>
+    <string name="stream_audio_cover_description">Skivomslag</string>
+    <string name="stream_audio_no_cover_description">Inget skivomslag</string>
+    <string name="stream_audio_remote_note">Uppspelningen styrs från enheten</string>
+    <string name="stream_audio_paused">Pausad</string>
+</resources>

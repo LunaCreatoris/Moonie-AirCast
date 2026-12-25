@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Listo para recibir</string>
+    <string name="stream_home_failed">No se puede recibir · error %1$d</string>
+    <string name="stream_home_hint">En su iPhone, iPad o Mac, abra %1$s y elija %2$s.</string>
+    <string name="stream_home_screen_mirroring">Duplicar pantalla</string>
+    <string name="stream_home_settings">Ajustes</string>
+    <string name="stream_access_pin">Privado · PIN obligatorio</string>
+    <string name="stream_access_ask">Privado · Preguntar a cada dispositivo nuevo</string>
+    <string name="stream_access_open">Abierto · cualquiera puede duplicar</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">Un dispositivo quiere conectarse</string>
+    <string name="stream_pin_body">Introduzca este código en su iPhone, iPad o Mac.</string>
+    <string name="stream_pin_countdown">Nuevo código en %1$d s si no se introduce</string>
+    <string name="stream_pin_wrong">Código incorrecto. Introduzca este nuevo.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Se pide una vez por dispositivo y de nuevo tras %1$d día sin uso. Gestione los dispositivos en Ajustes, Dispositivos.</item>
+        <item quantity="many">Se pide una vez por dispositivo y de nuevo tras %1$d días sin uso. Gestione los dispositivos en Ajustes, Dispositivos.</item>
+        <item quantity="other">Se pide una vez por dispositivo y de nuevo tras %1$d días sin uso. Gestione los dispositivos en Ajustes, Dispositivos.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Se pide una vez por dispositivo. Gestione los dispositivos en Ajustes, Dispositivos.</string>
+    <string name="stream_pin_cancel">Cancelar</string>
+    <string name="stream_pin_braked_title">Demasiados códigos incorrectos</string>
+    <string name="stream_pin_braked_body">El emparejamiento está en pausa un momento. Vuelva a intentarlo desde su iPhone, iPad o Mac dentro de un rato.</string>
+    <string name="stream_pin_close">Cerrar</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">¿Permitir %1$s?</string>
+    <string name="stream_ask_title_unnamed">¿Permitir este dispositivo?</string>
+    <string name="stream_ask_body">Quiere duplicar su pantalla en esta TV. Los dispositivos permitidos se recuerdan.</string>
+    <string name="stream_ask_allow">Permitir</string>
+    <string name="stream_ask_deny">Rechazar</string>
+    <string name="stream_ask_countdown">Se rechaza automáticamente en %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Conexión perdida</string>
+    <string name="stream_lost_body">%1$s ha dejado de enviar. Vuelva a duplicar desde el dispositivo para seguir donde lo dejó.</string>
+    <string name="stream_lost_body_unnamed">El dispositivo ha dejado de enviar. Vuelva a duplicar desde el dispositivo para seguir donde lo dejó.</string>
+    <string name="stream_lost_countdown">Volviendo al inicio en %1$d s</string>
+    <string name="stream_lost_home">Volver al inicio</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Aún no hay imagen</string>
+    <string name="stream_no_picture_body">%1$s está conectado, pero no ha llegado ninguna imagen. Reinicie el receptor: el dispositivo se vuelve a conectar y envía una imagen nueva.</string>
+    <string name="stream_no_picture_body_unnamed">Hay un dispositivo conectado, pero no ha llegado ninguna imagen. Reinicie el receptor: el dispositivo se vuelve a conectar y envía una imagen nueva.</string>
+    <string name="stream_no_picture_restart">Reiniciar</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">Audio AirPlay · desde %1$s</string>
+    <string name="stream_audio_source_unnamed">Audio AirPlay</string>
+    <string name="stream_audio_unknown_title">Pista desconocida</string>
+    <string name="stream_audio_cover_description">Portada</string>
+    <string name="stream_audio_no_cover_description">Sin portada</string>
+    <string name="stream_audio_remote_note">La reproducción se controla desde el dispositivo</string>
+    <string name="stream_audio_paused">En pausa</string>
+</resources>

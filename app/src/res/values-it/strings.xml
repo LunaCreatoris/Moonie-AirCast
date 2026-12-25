@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moonie AirCast</string>
+    <string name="notification_channel">Ricevitore</string>
+    <string name="notification_title">Ricevitore AirPlay attivo</string>
+    <string name="notification_text">In attesa di un dispositivo sulla rete</string>
+</resources>

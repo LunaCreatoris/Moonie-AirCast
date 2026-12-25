@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Tilbúið að taka á móti</string>
+    <string name="stream_home_failed">Móttaka ekki möguleg · villa %1$d</string>
+    <string name="stream_home_hint">Opnaðu %1$s á iPhone, iPad eða Mac og veldu %2$s.</string>
+    <string name="stream_home_screen_mirroring">Screen Mirroring</string>
+    <string name="stream_home_settings">Stillingar</string>
+    <string name="stream_access_pin">Lokað · PIN krafist</string>
+    <string name="stream_access_ask">Lokað · spyr hvert nýtt tæki</string>
+    <string name="stream_access_open">Opið · allir geta speglað</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">Tæki vill tengjast</string>
+    <string name="stream_pin_body">Sláðu inn þennan kóða á iPhone, iPad eða Mac.</string>
+    <string name="stream_pin_countdown">Nýr kóði eftir %1$d s ef hann er ekki sleginn inn</string>
+    <string name="stream_pin_wrong">Rangur kóði. Sláðu inn þennan nýja.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Spurt einu sinni fyrir hvert tæki, síðan aftur eftir %1$d dag án notkunar. Tækjum er stýrt í Stillingar, Tæki.</item>
+        <item quantity="other">Spurt einu sinni fyrir hvert tæki, síðan aftur eftir %1$d daga án notkunar. Tækjum er stýrt í Stillingar, Tæki.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Spurt einu sinni fyrir hvert tæki. Tækjum er stýrt í Stillingar, Tæki.</string>
+    <string name="stream_pin_cancel">Hætta við</string>
+    <string name="stream_pin_braked_title">Of margir rangir kóðar</string>
+    <string name="stream_pin_braked_body">Pörun er í hléi um stund. Reyndu aftur frá iPhone, iPad eða Mac eftir smástund.</string>
+    <string name="stream_pin_close">Loka</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Leyfa %1$s?</string>
+    <string name="stream_ask_title_unnamed">Leyfa þetta tæki?</string>
+    <string name="stream_ask_body">Tækið vill spegla á þetta sjónvarp. Leyfð tæki eru munuð.</string>
+    <string name="stream_ask_allow">Leyfa</string>
+    <string name="stream_ask_deny">Hafna</string>
+    <string name="stream_ask_countdown">Hafnað sjálfkrafa eftir %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Tenging rofnaði</string>
+    <string name="stream_lost_body">%1$s hætti að senda. Speglaðu aftur úr tækinu til að halda áfram þar sem frá var horfið.</string>
+    <string name="stream_lost_body_unnamed">Tækið hætti að senda. Speglaðu aftur úr tækinu til að halda áfram þar sem frá var horfið.</string>
+    <string name="stream_lost_countdown">Aftur á heimaskjá eftir %1$d s</string>
+    <string name="stream_lost_home">Á heimaskjá</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Engin mynd enn</string>
+    <string name="stream_no_picture_body">%1$s er tengt en engin mynd hefur borist. Endurræstu móttakarann: tækið tengist aftur og sendir nýja mynd.</string>
+    <string name="stream_no_picture_body_unnamed">Tæki er tengt en engin mynd hefur borist. Endurræstu móttakarann: tækið tengist aftur og sendir nýja mynd.</string>
+    <string name="stream_no_picture_restart">Endurræsa</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">AirPlay-hljóð · frá %1$s</string>
+    <string name="stream_audio_source_unnamed">AirPlay-hljóð</string>
+    <string name="stream_audio_unknown_title">Óþekkt lag</string>
+    <string name="stream_audio_cover_description">Plötuumslag</string>
+    <string name="stream_audio_no_cover_description">Ekkert plötuumslag</string>
+    <string name="stream_audio_remote_note">Spiluninni er stýrt úr tækinu</string>
+    <string name="stream_audio_paused">Hlé</string>
+</resources>

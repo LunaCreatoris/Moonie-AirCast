@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Gereed om te ontvang</string>
+    <string name="stream_home_failed">Kan nie ontvang nie · fout %1$d</string>
+    <string name="stream_home_hint">Maak op u iPhone, iPad of Mac %1$s oop en kies %2$s.</string>
+    <string name="stream_home_screen_mirroring">Screen Mirroring</string>
+    <string name="stream_home_settings">Instellings</string>
+    <string name="stream_access_pin">Privaat · PIN nodig</string>
+    <string name="stream_access_ask">Privaat · Vra elke nuwe toestel</string>
+    <string name="stream_access_open">Oop · enigiemand kan weerspieël</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">\'n Toestel wil koppel</string>
+    <string name="stream_pin_body">Voer hierdie kode op u iPhone, iPad of Mac in.</string>
+    <string name="stream_pin_countdown">Nuwe kode oor %1$d s as dit nie ingevoer is nie</string>
+    <string name="stream_pin_wrong">Verkeerde kode. Voer hierdie nuwe een in.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Een keer per toestel gevra, en weer na %1$d dag ongebruik. Bestuur toestelle in Instellings, Toestelle.</item>
+        <item quantity="other">Een keer per toestel gevra, en weer na %1$d dae ongebruik. Bestuur toestelle in Instellings, Toestelle.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Een keer per toestel gevra. Bestuur toestelle in Instellings, Toestelle.</string>
+    <string name="stream_pin_cancel">Kanselleer</string>
+    <string name="stream_pin_braked_title">Te veel verkeerde kodes</string>
+    <string name="stream_pin_braked_body">Koppeling is \'n oomblik onderbreek. Probeer oor \'n rukkie weer van u iPhone, iPad of Mac af.</string>
+    <string name="stream_pin_close">Sluit</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">%1$s toelaat?</string>
+    <string name="stream_ask_title_unnamed">Hierdie toestel toelaat?</string>
+    <string name="stream_ask_body">Dit wil na hierdie TV weerspieël. Toegelate toestelle word onthou.</string>
+    <string name="stream_ask_allow">Laat toe</string>
+    <string name="stream_ask_deny">Weier</string>
+    <string name="stream_ask_countdown">Outomaties geweier oor %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Verbinding verloor</string>
+    <string name="stream_lost_body">%1$s het opgehou stuur. Weerspieël weer van die toestel af om voort te gaan waar u opgehou het.</string>
+    <string name="stream_lost_body_unnamed">Die toestel het opgehou stuur. Weerspieël weer van die toestel af om voort te gaan waar u opgehou het.</string>
+    <string name="stream_lost_countdown">Terug na tuis oor %1$d s</string>
+    <string name="stream_lost_home">Terug na tuis</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Nog geen beeld nie</string>
+    <string name="stream_no_picture_body">%1$s is gekoppel, maar geen beeld het deurgekom nie. Herbegin die ontvanger: die toestel koppel weer en stuur \'n vars beeld.</string>
+    <string name="stream_no_picture_body_unnamed">\'n Toestel is gekoppel, maar geen beeld het deurgekom nie. Herbegin die ontvanger: die toestel koppel weer en stuur \'n vars beeld.</string>
+    <string name="stream_no_picture_restart">Herbegin</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">AirPlay-klank · van %1$s</string>
+    <string name="stream_audio_source_unnamed">AirPlay-klank</string>
+    <string name="stream_audio_unknown_title">Onbekende snit</string>
+    <string name="stream_audio_cover_description">Omslagkuns</string>
+    <string name="stream_audio_no_cover_description">Geen omslagkuns nie</string>
+    <string name="stream_audio_remote_note">Afspeel word vanaf die toestel beheer</string>
+    <string name="stream_audio_paused">Onderbreek</string>
+</resources>

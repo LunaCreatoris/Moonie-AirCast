@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Klar til å motta</string>
+    <string name="stream_home_failed">Kan ikke motta · feil %1$d</string>
+    <string name="stream_home_hint">Åpne %1$s på iPhone, iPad eller Mac, og velg %2$s.</string>
+    <string name="stream_home_screen_mirroring">Skjermspeiling</string>
+    <string name="stream_home_settings">Innstillinger</string>
+    <string name="stream_access_pin">Privat · PIN kreves</string>
+    <string name="stream_access_ask">Privat · Spør hver nye enhet</string>
+    <string name="stream_access_open">Åpen · alle kan speile</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">En enhet vil koble til</string>
+    <string name="stream_pin_body">Tast denne koden på iPhone, iPad eller Mac.</string>
+    <string name="stream_pin_countdown">Ny kode om %1$d s hvis den ikke tastes</string>
+    <string name="stream_pin_wrong">Feil kode. Tast denne nye.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Spørres én gang per enhet, så igjen etter %1$d dag uten bruk. Administrer enheter i Innstillinger, Enheter.</item>
+        <item quantity="other">Spørres én gang per enhet, så igjen etter %1$d dager uten bruk. Administrer enheter i Innstillinger, Enheter.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Spørres én gang per enhet. Administrer enheter i Innstillinger, Enheter.</string>
+    <string name="stream_pin_cancel">Avbryt</string>
+    <string name="stream_pin_braked_title">For mange feil koder</string>
+    <string name="stream_pin_braked_body">Sammenkobling er satt på pause en stund. Prøv igjen fra iPhone, iPad eller Mac om litt.</string>
+    <string name="stream_pin_close">Lukk</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Tillate %1$s?</string>
+    <string name="stream_ask_title_unnamed">Tillate denne enheten?</string>
+    <string name="stream_ask_body">Den vil speile til denne TV-en. Tillatte enheter huskes.</string>
+    <string name="stream_ask_allow">Tillat</string>
+    <string name="stream_ask_deny">Avvis</string>
+    <string name="stream_ask_countdown">Avvises automatisk om %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Tilkoblingen ble brutt</string>
+    <string name="stream_lost_body">%1$s sluttet å sende. Speil på nytt fra enheten for å fortsette der du slapp.</string>
+    <string name="stream_lost_body_unnamed">Enheten sluttet å sende. Speil på nytt fra enheten for å fortsette der du slapp.</string>
+    <string name="stream_lost_countdown">Tilbake til start om %1$d s</string>
+    <string name="stream_lost_home">Tilbake til start</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Ikke noe bilde ennå</string>
+    <string name="stream_no_picture_body">%1$s er tilkoblet, men ikke noe bilde har kommet frem. Start mottakeren på nytt: enheten kobler til igjen og sender et nytt bilde.</string>
+    <string name="stream_no_picture_body_unnamed">En enhet er tilkoblet, men ikke noe bilde har kommet frem. Start mottakeren på nytt: enheten kobler til igjen og sender et nytt bilde.</string>
+    <string name="stream_no_picture_restart">Start på nytt</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">AirPlay-lyd · fra %1$s</string>
+    <string name="stream_audio_source_unnamed">AirPlay-lyd</string>
+    <string name="stream_audio_unknown_title">Ukjent spor</string>
+    <string name="stream_audio_cover_description">Albumbilde</string>
+    <string name="stream_audio_no_cover_description">Ingen albumbilde</string>
+    <string name="stream_audio_remote_note">Avspillingen styres fra enheten</string>
+    <string name="stream_audio_paused">Satt på pause</string>
+</resources>

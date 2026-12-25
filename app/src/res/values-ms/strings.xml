@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moonie AirCast</string>
+    <string name="notification_channel">Penerima</string>
+    <string name="notification_title">Penerima AirPlay dihidupkan</string>
+    <string name="notification_text">Menunggu peranti pada rangkaian</string>
+</resources>

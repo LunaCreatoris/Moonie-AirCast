@@ -1,0 +1,34 @@
+From 6260ecd5fce9d2daed24c6632a393aacd2fdd788 Mon Sep 17 00:00:00 2001
+From: CestMoiRoma <80180703+CestMoiRoma@users.noreply.github.com>
+Date: Tue, 22 Dec 2026 21:00:00 +0100
+Subject: [PATCH] local: fairplay: refuse a fp-setup mode with no reply
+
+fairplay_setup took byte 14 of the 16-byte POST /fp-setup body as an index
+into reply_message[4][142] without checking it, and copied 142 bytes from
+there into the answer. Anyone on the network, before any pairing and in
+every access mode, could ask for a mode of 4 to 255 and get up to 36 KiB
+of the process memory past the array sent back, or crash the receiver on
+an unmapped page. A mode with no reply is now refused like an unknown
+FairPlay version.
+---
+ lib/fairplay_playfair.c | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/lib/fairplay_playfair.c b/lib/fairplay_playfair.c
+index 2a72fdf..f173e37 100644
+--- a/lib/fairplay_playfair.c
++++ b/lib/fairplay_playfair.c
+@@ -56,6 +56,10 @@ fairplay_setup(fairplay_t *fp, const unsigned char req[16], unsigned char res[14
+     }
+ 
+     int mode = req[14];
++    if (mode >= (int) (sizeof(reply_message) / sizeof(reply_message[0]))) {
++        /* Unknown mode: reply_message holds one reply per known mode only */
++        return -1;
++    }
+     memcpy(res, reply_message[mode], 142);
+     fp->keymsglen = 0;
+     return 0;
+-- 
+2.54.0
+

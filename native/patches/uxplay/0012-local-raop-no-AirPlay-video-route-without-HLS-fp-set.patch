@@ -1,0 +1,63 @@
+From 8f885d47eb29360c0093305f7caee2ffc4e6a1f2 Mon Sep 17 00:00:00 2001
+From: CestMoiRoma <80180703+CestMoiRoma@users.noreply.github.com>
+Date: Tue, 22 Dec 2026 19:30:00 +0100
+Subject: [PATCH] local: raop: no AirPlay video route without HLS, fp-setup2
+ checks its body
+
+The "hls" gate of conn_request only ignores requests without a CSeq: one
+with a CSeq header skipped it, its connection was typed RAOP and every
+HTTP/1.1 request then reached the AirPlay video handlers, before any
+pairing and in every mode (/server-info answered with the video and HLS
+features and the MAC address, /reverse switched to the reverse channel,
+/getProperty and /setProperty answered 200). Every HTTP/1.1 route is an
+AirPlay video one, so without HLS support each is now ignored, CSeq or
+not; mirroring and audio are RTSP/1.0.
+
+http_handler_fpsetup2 also read byte 4 of the request body without
+checking it was there: a POST /fp-setup2 with no body, or one under five
+bytes, crashed the receiver. It now logs the version only when the body
+holds it.
+---
+ lib/http_handlers.h | 8 ++++++--
+ lib/raop.c          | 6 ++++++
+ 2 files changed, 12 insertions(+), 2 deletions(-)
+
+diff --git a/lib/http_handlers.h b/lib/http_handlers.h
+index 5e1f476..c1dbfa3 100644
+--- a/lib/http_handlers.h
++++ b/lib/http_handlers.h
+@@ -308,8 +308,12 @@ http_handler_fpsetup2(raop_conn_t *conn, http_request_t *request, http_response_
+     http_response_add_header(response, "Content-Type", "application/x-apple-binary-plist");
+     int req_datalen = 0;
+     const unsigned char *req_data = (unsigned char *) http_request_get_data(request, &req_datalen);
+-    logger_log(raop->logger, LOGGER_ERR, "only FairPlay version 0x03 is implemented, version is 0x%2.2x",
+-               req_data[4]);
++    if (req_data && req_datalen > 4) {
++        logger_log(raop->logger, LOGGER_ERR, "only FairPlay version 0x03 is implemented, version is 0x%2.2x",
++                   req_data[4]);
++    } else {
++        logger_log(raop->logger, LOGGER_ERR, "fp-setup2 request with no FairPlay version (%d bytes)", req_datalen);
++    }
+     http_response_init(response, "HTTP/1.1", 421, "Misdirected Request");
+ }
+ 
+diff --git a/lib/raop.c b/lib/raop.c
+index ce98f23..bd51f03 100644
+--- a/lib/raop.c
++++ b/lib/raop.c
+@@ -325,6 +325,12 @@ conn_request(void *ptr, http_request_t *request, http_response_t **response) {
+         logger_log(raop->logger, LOGGER_INFO, "ignoring AirPlay video streaming request (use option -hls to activate HLS support)");
+         return;
+     }
++    /* Every HTTP/1.1 route is an AirPlay video one: without HLS support none is answered, CSeq or not (a CSeq
++       alone would otherwise reach the video handlers, before any pairing). Mirroring and audio are RTSP/1.0. */
++    if (!raop->hls_support && !strcmp(protocol, "HTTP/1.1")) {
++        logger_log(raop->logger, LOGGER_INFO, "ignoring AirPlay video request %s %s (no HLS support)", method, url);
++        return;
++    }
+ 
+     const char *client_session_id = http_request_get_header(request, "X-Apple-Session-ID");
+     const char *host = http_request_get_header(request, "Host");
+-- 
+2.54.0
+

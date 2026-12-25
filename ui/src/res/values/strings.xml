@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings shared by the UI components. Each screen adds its own strings in its own file. -->
+<resources>
+    <string name="aircast_on">On</string>
+    <string name="aircast_off">Off</string>
+    <string name="aircast_back">Back</string>
+    <string name="aircast_step_down">Decrease</string>
+    <string name="aircast_step_up">Increase</string>
+    <!-- Shown at the bottom right while a selector is in edit mode. -->
+    <string name="aircast_edit_hint">Press Back to quit</string>
+
+    <!-- In-stream controls: the nerd strip and the quick menu. -->
+    <string name="controls_fps">%1$s fps</string>
+    <string name="controls_video_format">%1$dp %2$s hw</string>
+    <string name="controls_codec_h264">H.264</string>
+    <string name="controls_codec_h265">H.265</string>
+    <string name="controls_bitrate">%1$s Mb/s</string>
+    <plurals name="controls_drops">
+        <item quantity="one">%1$d drop</item>
+        <item quantity="other">%1$d drops</item>
+    </plurals>
+    <string name="controls_decode">dec %1$s ms</string>
+    <string name="controls_av_short">A/V %1$s</string>
+    <string name="controls_disconnect">Disconnect</string>
+    <string name="controls_restart">Restart</string>
+    <string name="controls_nerd">Nerd mode</string>
+    <string name="controls_mute">Mute</string>
+    <string name="controls_unmute">Unmute</string>
+    <string name="controls_av">A/V</string>
+    <string name="controls_av_value">%1$s ms</string>
+    <string name="controls_sound_later">Sound later</string>
+    <string name="controls_picture_later">Picture later</string>
+    <string name="controls_in_sync">In sync</string>
+    <string name="controls_hint">%1$s \u00b7 OK, then left / right applies live \u00b7 Back or 5 s idle closes</string>
+    <string name="controls_sync_error">sync %1$s ms</string>
+    <plurals name="controls_underruns">
+        <item quantity="one">%1$d underrun</item>
+        <item quantity="other">%1$d underruns</item>
+    </plurals>
+</resources>

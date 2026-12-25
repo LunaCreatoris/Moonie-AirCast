@@ -1,0 +1,348 @@
+From 7abc2466bd3aa6c001fcaf6b666d37239c43d11c Mon Sep 17 00:00:00 2001
+From: CestMoiRoma <80180703+CestMoiRoma@users.noreply.github.com>
+Date: Wed, 16 Dec 2026 05:23:18 +0100
+Subject: [PATCH] local: raop: admission ties the receiver and takeover to the
+ admitted client
+
+A connection became "the" RTSP client on its first request with a CSeq header, before any pairing: with
+nohold off every other connection got 409 (a stranger's OPTIONS locked a paired phone out), with it on every
+known connection was dropped (a stranger's OPTIONS cut the admitted session). Now a connection holds the
+receiver only once SETUP admits its client: the 409 counts admitted connections only, SETUP refuses a second
+client with 409 before it is asked about when nohold is off, and with nohold on the new client takes over
+(the other connections dropped, video_reset NOHOLD) only once it is admitted.
+
+A request whose X-Apple-Session-ID did not match its connection (an RTSP connection has none) hit an assert
+that crashed builds with asserts on (strcmp of NULL) and went on in release builds: it is answered 400.
+
+With nohold off, /pair-pin-start and /pair-setup-pin are answered 409 too while another connection's client
+is admitted: a stranger's connection (one known before the owner was admitted, or a request without CSeq)
+showed a code over the owner's stream, again and again, each one counted as a wrong entry towards the brake,
+and a newcomer who typed it was refused at SETUP anyway. With nohold on, a newcomer still pairs and takes over.
+
+SETUP checks the sizes of eiv and ekey before the client is asked about: a SETUP refused for them (400) left
+its connection admitted, holding the receiver, and the engine's session open.
+
+raop->pin and raop->use_pin are set through raop_set_plist from the caller's threads (the engine shows,
+cancels or expires a code) while the HTTP thread reads them: they are atomic, pair-pin-start reads the PIN
+once and stores its own only if it did not change meanwhile, and pair-setup-pin step 1 takes it in one
+exchange.
+---
+ lib/httpd.c         |  13 +++++
+ lib/httpd.h         |   1 +
+ lib/raop.c          |  46 ++++++++++++----
+ lib/raop_handlers.h | 129 +++++++++++++++++++++++++++++---------------
+ 4 files changed, 137 insertions(+), 52 deletions(-)
+
+diff --git a/lib/httpd.c b/lib/httpd.c
+index 56a3742..1432418 100644
+--- a/lib/httpd.c
++++ b/lib/httpd.c
+@@ -345,6 +345,19 @@ httpd_remove_known_connections(httpd_t *httpd) {
+     }
+ }
+ 
++/* Marks every known connection for removal, except the one of user_data (a client taking over keeps its own). */
++void
++httpd_remove_known_connections_except(httpd_t *httpd, void *user_data) {
++    for (int i = 0; i < httpd->max_connections; i++) {
++        http_connection_t *connection = &httpd->connections[i];
++        if (!connection->connected || connection->type == CONNECTION_TYPE_UNKNOWN ||
++            connection->user_data == user_data) {
++            continue;
++        }
++        connection->pending_remove = 1;
++    }
++}
++
+ void
+ httpd_remove_connections_by_type(httpd_t *httpd, connection_type_t type) {
+     for (int i = 0; i < httpd->max_connections; i++) {
+diff --git a/lib/httpd.h b/lib/httpd.h
+index 72cc137..16f754d 100644
+--- a/lib/httpd.h
++++ b/lib/httpd.h
+@@ -39,6 +39,7 @@ struct httpd_callbacks_s {
+ typedef struct httpd_callbacks_s httpd_callbacks_t;
+ bool httpd_nohold(httpd_t *httpd);
+ void httpd_remove_known_connections(httpd_t *httpd);
++void httpd_remove_known_connections_except(httpd_t *httpd, void *user_data);
+ void httpd_remove_connections_by_type(httpd_t *httpd, connection_type_t type);
+ 
+ int httpd_set_connection_type (httpd_t *http, void *user_data, connection_type_t type);
+diff --git a/lib/raop.c b/lib/raop.c
+index 27619ad..3db7007 100644
+--- a/lib/raop.c
++++ b/lib/raop.c
+@@ -18,6 +18,7 @@
+ #include <stdio.h>
+ #include <string.h>
+ #include <assert.h>
++#include <stdatomic.h>
+ 
+ #include "raop.h"
+ #include "raop_rtp.h"
+@@ -75,8 +76,9 @@ struct raop_s {
+     int audio_delay_micros;
+ 
+      /* for temporary storage of pin during pair-pin start */
+-    unsigned short pin;
+-    bool use_pin;
++    /* set through raop_set_plist from the caller's threads while the HTTP thread reads them: atomic */
++    _Atomic unsigned short pin;
++    _Atomic bool use_pin;
+   
+      /* public key as string */
+     char pk_str[2*ED25519_KEY_SIZE + 1];
+@@ -123,9 +125,31 @@ struct raop_conn_s {
+     unsigned char verify_pk[ED25519_KEY_SIZE]; /* the client's key of the last pair-verify step 1 */
+     bool verify_pk_set;
+     bool have_active_remote;
++    bool admitted;      /* SETUP admitted the client on this connection: it is the connected client */
+ };
+ typedef struct raop_conn_s raop_conn_t;
+ 
++/* An RTSP connection whose client SETUP admitted, other than except (NULL none). NULL when there is none. */
++static raop_conn_t *
++raop_admitted_conn(raop_t *raop, const raop_conn_t *except) {
++    int count = httpd_count_connection_type(raop->httpd, CONNECTION_TYPE_RAOP);
++    for (int i = 1; i <= count; i++) {
++        raop_conn_t *c = (raop_conn_t *) httpd_get_connection_by_type(raop->httpd, CONNECTION_TYPE_RAOP, i);
++        if (c && c != except && c->admitted) {
++            return c;
++        }
++    }
++    return NULL;
++}
++
++/* Whether PIN pairing on conn is refused because another connection's client was admitted and "nohold" is off:
++   a code shown then would cover the admitted client's stream, and its SETUP would be refused (409) anyway. */
++static bool
++raop_pairing_held_by_another(raop_conn_t *conn) {
++    raop_t *raop = conn->raop;
++    return !httpd_nohold(raop->httpd) && raop_admitted_conn(raop, conn) != NULL;
++}
++
+ #include "raop_handlers.h"
+ #include "http_handlers.h"
+ 
+@@ -276,15 +300,13 @@ conn_request(void *ptr, http_request_t *request, http_response_t **response) {
+ 
+     if (conn->connection_type == CONNECTION_TYPE_UNKNOWN) {
+         if (cseq || ble) {
+-            if (httpd_count_connection_type(raop->httpd, CONNECTION_TYPE_RAOP)) {
++            /* Only a client SETUP admitted holds the receiver; a client takes over ("nohold") once SETUP admits
++               it (raop_handler_setup), never on its first request. */
++            if (raop_admitted_conn(raop, conn)) {
+                 char ipaddr[40] = { '\0' };
+                 utils_ipaddress_to_string(conn->remotelen, conn->remote, conn->zone_id, ipaddr, (int) (sizeof(ipaddr)));
+                 if (httpd_nohold(raop->httpd)) {
+-                    logger_log(raop->logger, LOGGER_INFO, "*****\"nohold\" feature: switch to new connection request from %s", ipaddr);		  
+-                    httpd_remove_known_connections(raop->httpd);
+-                    if (raop->callbacks.video_reset) {
+-                        raop->callbacks.video_reset(raop->callbacks.cls, RESET_TYPE_NOHOLD);
+-                    }
++                    logger_log(raop->logger, LOGGER_INFO, "new connection request from %s: it takes over once admitted", ipaddr);
+                 } else {
+                     logger_log(raop->logger, LOGGER_WARNING, "rejecting new connection request from %s", ipaddr);
+                     *response = http_response_create();
+@@ -402,8 +424,12 @@ conn_request(void *ptr, http_request_t *request, http_response_t **response) {
+         free(header_str);
+     }
+     
+-    if (client_session_id) {
+-        assert(!strcmp(client_session_id, conn->client_session_id));
++    /* A session id on a connection that has none (an RTSP one), or another one than its own: refused (the
++       assert this replaces crashed builds with asserts on, and release builds went on with the request). */
++    if (client_session_id && (!conn->client_session_id || strcmp(client_session_id, conn->client_session_id))) {
++        logger_log(raop->logger, LOGGER_ERR, "rejecting request: X-Apple-Session-ID does not match its connection");
++        http_response_init(*response, protocol, 400, "Bad Request");
++        goto finish;
+     }
+ 
+     logger_log(raop->logger, LOGGER_DEBUG, "Handling request %s with URL %s", method, url);
+diff --git a/lib/raop_handlers.h b/lib/raop_handlers.h
+index 0ec592a..e9bbcdd 100644
+--- a/lib/raop_handlers.h
++++ b/lib/raop_handlers.h
+@@ -260,15 +260,24 @@ raop_handler_pairpinstart(raop_conn_t *conn,
+         http_response_init(response, "RTSP/1.0", 403, "Forbidden");
+         return;
+     }
++    if (raop_pairing_held_by_another(conn)) {
++        /* no code over the admitted client's stream, and no wrong entry counted for one nobody may use */
++        logger_log(raop->logger, LOGGER_WARNING, "pair-pin-start refused: the receiver is connected to another client");
++        http_response_init(response, "RTSP/1.0", 409, "Conflict: Server is connected to another client");
++        return;
++    }
++    /* raop->pin is also set from other threads (raop_set_plist "pin"): one load, and the lib's own code is
++       stored only if nothing changed it meanwhile */
++    unsigned short pin_now = atomic_load(&raop->pin);
+     int pin_4 = 0;
+-    if (raop->pin > 9999) {
+-        pin_4 = raop->pin % 10000;
++    if (pin_now > 9999) {
++        pin_4 = pin_now % 10000;
+     } else {
+         pin_4 = random_pin();
+         if (pin_4 < 0) {
+             logger_log(raop->logger, LOGGER_ERR, "Failed to generate random pin");
+         } else {
+-            raop->pin = (unsigned short) pin_4 % 10000;
++            atomic_compare_exchange_strong(&raop->pin, &pin_now, (unsigned short) (pin_4 % 10000));
+         }
+     }
+     char pin[6] = { '\0' };
+@@ -295,6 +304,11 @@ raop_handler_pairsetup_pin(raop_conn_t *conn,
+         http_response_init(response, "RTSP/1.0", 403, "Forbidden");
+         return;
+     }
++    if (raop_pairing_held_by_another(conn)) {
++        logger_log(raop->logger, LOGGER_WARNING, "pair-setup-pin refused: the receiver is connected to another client");
++        http_response_init(response, "RTSP/1.0", 409, "Conflict: Server is connected to another client");
++        return;
++    }
+     if (request_datalen > 0) {
+         char *header_str= NULL; 
+         http_request_get_header_string(request, &header_str);
+@@ -335,7 +349,10 @@ raop_handler_pairsetup_pin(raop_conn_t *conn,
+         }
+         plist_mem_free(method);
+         method = NULL;
+-        if (!raop->pin) {
++        /* one step 1, so one proof, per PIN shown, whoever chose it: the next try needs a new pair-pin-start.
++           Taken in one atomic step: raop_set_plist("pin") may change it from another thread at the same time. */
++        unsigned short pin_taken = atomic_exchange(&raop->pin, 0);
++        if (!pin_taken) {
+             logger_log(raop->logger, LOGGER_ERR, "no random pin available: client did not request PAIR-PIN-START before PAIR-SETUP-PIN");
+             http_response_init(response, "RTSP/1.0", 403, "Forbidden");
+             http_response_set_disconnect(response, 1);
+@@ -344,9 +361,7 @@ raop_handler_pairsetup_pin(raop_conn_t *conn,
+         }
+         plist_get_string_val(req_user_node, &user);
+         logger_log(raop->logger, LOGGER_INFO, "pair-setup-pin:  device_id = %s", user);
+-        snprintf(pin, 6, "%04u", raop->pin % 10000);
+-        /* one step 1, so one proof, per PIN shown, whoever chose it: the next try needs a new pair-pin-start */
+-        raop->pin = 0;
++        snprintf(pin, 6, "%04u", pin_taken % 10000);
+         int ret = srp_new_user(conn->session, raop->pairing, (const char *) user,
+                                (const char *) pin, &salt, &len_salt, &pk, &len_pk);
+         plist_mem_free(user);
+@@ -830,6 +845,63 @@ raop_handler_setup(raop_conn_t *conn,
+                 return;
+             }
+         }
++        /* The session keys are checked before the client is asked about: a SETUP refused for them admits
++           nobody (no session opened, nothing held). */
++        char* eiv = NULL;
++        uint64_t eiv_len = 0;
++        plist_get_data_val(req_eiv_node, &eiv, &eiv_len);
++        logger_log(raop->logger, LOGGER_DEBUG, "eiv_len = %llu", (unsigned long long) eiv_len);
++        if (logger_debug) {
++            char* str = utils_data_to_string((unsigned char *) eiv, eiv_len, 16);
++            logger_log(raop->logger, LOGGER_DEBUG, "16 byte aesiv (needed for AES-CBC audio decryption iv):\n%s", str);
++            free(str);
++        }
++
++        char* ekey = NULL;
++        uint64_t ekey_len = 0;
++        plist_get_data_val(req_ekey_node, &ekey, &ekey_len);
++        logger_log(raop->logger, LOGGER_DEBUG, "ekey_len = %llu", (unsigned long long) ekey_len);
++        // ekey is 72 bytes, aeskey is 16 bytes
++        if (logger_debug) {
++            char *str = utils_data_to_string((unsigned char *) ekey, ekey_len, EKEY_SIZE);
++            logger_log(raop->logger, LOGGER_DEBUG, "72 byte ekey:\n%s", str);
++            free (str);
++        }
++
++        bool keys_ok = eiv_len == AES_IV_SIZE && ekey_len == EKEY_SIZE;
++        if (keys_ok) {
++            memcpy(aesiv, eiv, AES_IV_SIZE);
++            memcpy(eaeskey,ekey, EKEY_SIZE);
++        }
++        free(eiv);
++        free(ekey);
++        if (!keys_ok) {
++            logger_log(raop->logger, LOGGER_ERR, "SETUP 1: invalid EIV and/or EKEY: sizes (%llu,%llu) != (16,72)",
++                       (unsigned long long) eiv_len, (unsigned long long) ekey_len);
++            free(verified_pk64);
++            plist_mem_free(deviceID);
++            plist_mem_free(model);
++            plist_mem_free(name);
++            plist_free(res_root_node);
++            plist_free(req_root_node);
++            http_response_init(response, "RTSP/1.0", 400, "Bad Request");
++            return;
++        }
++
++        /* Another client holds the receiver: without "nohold" this one is refused before it is asked about;
++           with it, this one takes over once admitted (below), never before. */
++        raop_conn_t *holder = raop_admitted_conn(raop, conn);
++        if (holder && !httpd_nohold(raop->httpd)) {
++            logger_log(raop->logger, LOGGER_WARNING, "SETUP refused: the receiver is connected to another client");
++            free(verified_pk64);
++            plist_mem_free(deviceID);
++            plist_mem_free(model);
++            plist_mem_free(name);
++            plist_free(res_root_node);
++            plist_free(req_root_node);
++            http_response_init(response, "RTSP/1.0", 409, "Conflict: Server is connected to another client");
++            return;
++        }
+         if (raop->callbacks.report_client_request) {
+             raop->callbacks.report_client_request(raop->callbacks.cls, deviceID, model, name, verified_pk64,
+                                                   &admit_client);
+@@ -857,43 +929,16 @@ raop_handler_setup(raop_conn_t *conn,
+             http_response_init(response, "RTSP/1.0", 401, "Unauthorized");
+             return;
+         }
+-
+-        char* eiv = NULL;
+-        uint64_t eiv_len = 0;	
+-        plist_get_data_val(req_eiv_node, &eiv, &eiv_len);
+-        logger_log(raop->logger, LOGGER_DEBUG, "eiv_len = %llu", eiv_len);
+-        if (logger_debug) {
+-            char* str = utils_data_to_string((unsigned char *) eiv, eiv_len, 16);
+-            logger_log(raop->logger, LOGGER_DEBUG, "16 byte aesiv (needed for AES-CBC audio decryption iv):\n%s", str);
+-            free(str);
+-        }
+-
+-        char* ekey = NULL;
+-        uint64_t ekey_len = 0;
+-        plist_get_data_val(req_ekey_node, &ekey, &ekey_len);
+-        logger_log(raop->logger, LOGGER_DEBUG, "ekey_len = %llu", 16);
+-        // ekey is 72 bytes, aeskey is 16 bytes
+-        if (logger_debug) {
+-            char *str = utils_data_to_string((unsigned char *) ekey, ekey_len, EKEY_SIZE);
+-            logger_log(raop->logger, LOGGER_DEBUG, "72 byte ekey:\n%s", str);
+-            free (str);
+-        }
+-	
+-        int ret = -1;
+-        if (eiv_len == AES_IV_SIZE && ekey_len == EKEY_SIZE) {
+-            memcpy(aesiv, eiv, AES_IV_SIZE);
+-            memcpy(eaeskey,ekey, EKEY_SIZE);
+-            ret = 0;
+-        }
+-        free(eiv);	
+-        free(ekey);
+-        if (ret < 0) {
+-            logger_log(raop->logger, LOGGER_ERR, "SETUP 1: invalid EIV and/or EKEY: sizes (&d,%d) != (16,72)", eiv, ekey);
+-            http_response_init(response, "RTSP/1.0", 400, "Bad Request");
+-            return;
++        conn->admitted = true;
++        if (holder) {
++            logger_log(raop->logger, LOGGER_INFO, "*****\"nohold\" feature: the admitted new client takes over");
++            httpd_remove_known_connections_except(raop->httpd, conn);
++            if (raop->callbacks.video_reset) {
++                raop->callbacks.video_reset(raop->callbacks.cls, RESET_TYPE_NOHOLD);
++            }
+         }
+ 
+-        ret = fairplay_decrypt(conn->fairplay, (unsigned char*) eaeskey, aeskey);
++        int ret = fairplay_decrypt(conn->fairplay, (unsigned char*) eaeskey, aeskey);
+         logger_log(raop->logger, LOGGER_DEBUG, "fairplay_decrypt ret = %d", ret);
+         if (logger_debug) {
+             char *str = utils_data_to_string(aeskey, 16, 16);
+-- 
+2.54.0
+

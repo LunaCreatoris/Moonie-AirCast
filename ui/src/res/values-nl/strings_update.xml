@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the optional update check: the first-start question, its settings rows, the Home sign and the new version's screen. -->
+<resources>
+    <!-- The question asked once, over Home, before any check. -->
+    <string name="update_question_title">Automatisch op updates controleren?</string>
+    <string name="update_question_body">Moonie AirCast kan GitHub één keer per dag vragen of er een nieuwere versie is gepubliceerd. Daarbij wordt alleen het versienummer verstuurd, en er wordt nooit iets gedownload of geïnstalleerd. U kunt deze keuze altijd wijzigen in de instellingen.</string>
+    <string name="update_question_yes">Automatisch controleren</string>
+    <string name="update_question_no">Niet controleren</string>
+
+    <!-- Settings, About section. -->
+    <string name="settings_update_label">Automatisch op updates controleren</string>
+    <string name="settings_update_on_hint">Vraagt GitHub één keer per dag en verstuurt alleen het versienummer</string>
+    <string name="settings_update_off_hint">De app neemt niet uit zichzelf contact op met GitHub</string>
+    <string name="settings_check_label">Nu controleren</string>
+    <string name="settings_check_hint">Vraag GitHub nu of er een nieuwere versie is gepubliceerd</string>
+    <string name="settings_check_checking">Bezig met zoeken naar een nieuwere versie…</string>
+    <string name="settings_check_newer">Versie %1$s is beschikbaar</string>
+    <string name="settings_check_latest">Dit is de nieuwste versie</string>
+    <string name="settings_check_failed">De controle is mislukt; probeer het later opnieuw</string>
+    <string name="settings_new_version_label">Nieuwe versie</string>
+    <string name="settings_new_version_hint">Bekijk waar u deze kunt verkrijgen</string>
+
+    <!-- The Home sign and the new version's screen. -->
+    <string name="update_available">Versie %1$s is beschikbaar</string>
+    <string name="update_release_body">Scan de code met een telefoon of typ het adres op een ander apparaat om te zien wat deze versie brengt en hoe u deze installeert. De app downloadt of installeert zelf nooit iets.</string>
+    <string name="update_release_qr">QR-code van %1$s</string>
+    <string name="update_release_done">Gereed</string>
+</resources>

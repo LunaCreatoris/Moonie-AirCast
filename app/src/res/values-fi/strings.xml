@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moonie AirCast</string>
+    <string name="notification_channel">Vastaanotin</string>
+    <string name="notification_title">AirPlay-vastaanotin päällä</string>
+    <string name="notification_text">Odottaa laitetta verkossa</string>
+</resources>

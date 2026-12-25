@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the optional update check: the first-start question, its settings rows, the Home sign and the new version's screen. -->
+<resources>
+    <!-- The question asked once, over Home, before any check. -->
+    <string name="update_question_title">Leita sjálfkrafa að uppfærslum?</string>
+    <string name="update_question_body">Moonie AirCast getur spurt GitHub einu sinni á dag hvort nýrri útgáfa hafi verið gefin út. Forritið sendir aðeins útgáfunúmer sitt og hleður aldrei niður eða setur upp neitt. Þú getur breytt þessu vali í stillingunum hvenær sem er.</string>
+    <string name="update_question_yes">Leita sjálfkrafa</string>
+    <string name="update_question_no">Ekki leita</string>
+
+    <!-- Settings, About section. -->
+    <string name="settings_update_label">Leita sjálfkrafa að uppfærslum</string>
+    <string name="settings_update_on_hint">Spyr GitHub einu sinni á dag og sendir aðeins útgáfunúmerið</string>
+    <string name="settings_update_off_hint">Forritið hefur ekki samband við GitHub af sjálfsdáðum</string>
+    <string name="settings_check_label">Leita núna</string>
+    <string name="settings_check_hint">Spyrja GitHub núna hvort nýrri útgáfa hafi verið gefin út</string>
+    <string name="settings_check_checking">Leitar að nýrri útgáfu…</string>
+    <string name="settings_check_newer">Útgáfa %1$s er fáanleg</string>
+    <string name="settings_check_latest">Þetta er nýjasta útgáfan</string>
+    <string name="settings_check_failed">Leitin mistókst; reyndu aftur síðar</string>
+    <string name="settings_new_version_label">Ný útgáfa</string>
+    <string name="settings_new_version_hint">Sjá hvar hægt er að fá hana</string>
+
+    <!-- The Home sign and the new version's screen. -->
+    <string name="update_available">Útgáfa %1$s er fáanleg</string>
+    <string name="update_release_body">Skannaðu kóðann með síma, eða sláðu inn vefslóðina á öðru tæki, til að sjá hvað er nýtt í henni og hvernig á að setja hana upp. Forritið hleður aldrei niður eða setur upp neitt.</string>
+    <string name="update_release_qr">QR-kóði fyrir %1$s</string>
+    <string name="update_release_done">Lokið</string>
+</resources>

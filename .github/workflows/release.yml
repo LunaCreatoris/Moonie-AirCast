@@ -1,0 +1,142 @@
+# Release: on a vX.Y.Z tag whose commit is on main and whose version is the app's versionName
+# (app/build.gradle.kts), run the gate, build the release APK signed with the release key, then open the GitHub
+# release with the APK (moonie-aircast-X.Y.Z.apk) and its SHA-256, never over a release already there and only while
+# the tag still names the commit built.
+# The release key comes only from the secrets of the `release` environment, which only v* tags may use (its
+# deployment rule), never from repository secrets; a tag ruleset on v* keeps a published tag from being moved or
+# deleted. Only the signing step sees it: the preparation (submodule, build image, native dependencies)
+# runs before, without it. It is written to the runner's temp folder for the build only, never printed, and removed
+# after. GITHUB_TOKEN is the only other credential; each job gets only the permissions it uses.
+name: release
+
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions: {}
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    uses: ./.github/workflows/ci.yml
+    permissions:
+      contents: read
+
+  preflight:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    outputs:
+      version: ${{ steps.tag.outputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check the tag against main and the app's versionName
+        id: tag
+        env:
+          REF_NAME: ${{ github.ref_name }}
+        run: |
+          set -eu
+          version="$(bash .github/scripts/release-preflight.sh "$REF_NAME" "$GITHUB_SHA")"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: Refuse a version already released
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REF_NAME: ${{ github.ref_name }}
+        run: bash .github/scripts/release-absent.sh "$GITHUB_REPOSITORY" "$REF_NAME"
+
+  build:
+    needs: [gate, preflight]
+    runs-on: ubuntu-24.04
+    environment: release
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: extractions/setup-just@53165ef7e734c5c07cb06b3c8e7b647c5aa16db3 # v4.0.0
+        with:
+          just-version: 1.58.0
+      - name: Prepare the build, without the release key
+        run: just build-release-prep
+      - name: Build the signed release APK
+        env:
+          AIRCAST_RELEASE_KEYSTORE_BASE64: ${{ secrets.AIRCAST_RELEASE_KEYSTORE_BASE64 }}
+          AIRCAST_RELEASE_KEYSTORE_PASSWORD: ${{ secrets.AIRCAST_RELEASE_KEYSTORE_PASSWORD }}
+          AIRCAST_RELEASE_KEY_ALIAS: ${{ secrets.AIRCAST_RELEASE_KEY_ALIAS }}
+          AIRCAST_RELEASE_KEY_PASSWORD: ${{ secrets.AIRCAST_RELEASE_KEY_PASSWORD }}
+        run: |
+          set -eu
+          missing=""
+          for name in AIRCAST_RELEASE_KEYSTORE_BASE64 AIRCAST_RELEASE_KEYSTORE_PASSWORD AIRCAST_RELEASE_KEY_ALIAS AIRCAST_RELEASE_KEY_PASSWORD; do
+            [ -n "${!name:-}" ] || missing="$missing $name"
+          done
+          if [ -n "$missing" ]; then
+            echo "::error::The release key is not configured: add the secrets$missing to the GitHub environment named release (deployment tag rule v*): the keystore base64-encoded on one line, its password, the key alias moonie-aircast and the key password."
+            exit 1
+          fi
+          keystore="$RUNNER_TEMP/aircast-release.keystore"
+          trap 'rm -f "$keystore"' EXIT
+          umask 077
+          printf '%s' "$AIRCAST_RELEASE_KEYSTORE_BASE64" | base64 --decode > "$keystore"
+          unset AIRCAST_RELEASE_KEYSTORE_BASE64
+          umask 022
+          AIRCAST_RELEASE_KEYSTORE="$keystore" just build-release-signed
+      - name: Remove the release key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/aircast-release.keystore"
+      - name: Name the APK and its SHA-256
+        env:
+          VERSION: ${{ needs.preflight.outputs.version }}
+        run: |
+          set -eu
+          mkdir -p dist
+          cp build/out/moonie-aircast-release.apk "dist/moonie-aircast-$VERSION.apk"
+          (cd dist && sha256sum "moonie-aircast-$VERSION.apk" > "moonie-aircast-$VERSION.apk.sha256")
+          cat "dist/moonie-aircast-$VERSION.apk.sha256"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: apk
+          path: dist/
+          if-no-files-found: error
+          retention-days: 1
+
+  release:
+    needs: [preflight, build]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: apk
+          path: dist
+      - name: Open the GitHub release with the APK and its SHA-256
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REF_NAME: ${{ github.ref_name }}
+          VERSION: ${{ needs.preflight.outputs.version }}
+          SOURCE: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          set -eu
+          bash .github/scripts/release-absent.sh "$GITHUB_REPOSITORY" "$REF_NAME"
+          bash .github/scripts/release-tag-commit.sh "$REF_NAME" "$GITHUB_SHA"
+          apk="dist/moonie-aircast-$VERSION.apk"
+          (cd dist && sha256sum --check "moonie-aircast-$VERSION.apk.sha256")
+          notes="Moonie AirCast $VERSION, the AirPlay receiver for Android TV.
+
+          - Guide, in English and French: $SOURCE/wiki
+          - Changes: $SOURCE/blob/$REF_NAME/CHANGELOG.md
+          - APK (every supported ABI in one file): \`moonie-aircast-$VERSION.apk\`, its SHA-256 in \`moonie-aircast-$VERSION.apk.sha256\`"
+          gh release create "$REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --title "Moonie AirCast $VERSION" \
+            --notes "$notes" "$apk" "$apk.sha256"

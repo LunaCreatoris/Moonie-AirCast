@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Asetukset</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Vastaanotin</string>
+    <string name="settings_section_devices">Laitteet</string>
+    <string name="settings_section_playback">Video ja ääni</string>
+    <string name="settings_section_system">Järjestelmä</string>
+    <string name="settings_section_about">Tietoja</string>
+    <string name="settings_intro_receiver">Miten tämä TV näkyy ja kuka voi peilata siihen.</string>
+    <string name="settings_intro_devices">Laitteet, jotka ovat syöttäneet PIN-koodin kerran. Vain pariliitetyn laitteen voi estää.</string>
+    <string name="settings_intro_playback">Mitä tämä TV tarjoaa laitteelle ja miten ääni osuu kuvan tahtiin.</string>
+    <string name="settings_intro_system">TV-boksi, jolla tämä vastaanotin toimii.</string>
+    <string name="settings_intro_about">Moonie AirCast on vapaa ohjelmisto.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Nimi AirPlayssa</string>
+    <string name="settings_name_hint">Oletuksena tämän TV:n nimi</string>
+    <string name="settings_access_label">Pääsy</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Kysy</string>
+    <string name="settings_access_open">Avoin</string>
+    <string name="settings_access_pin_hint">Uusi laite syöttää TV:ssä näkyvän koodin</string>
+    <string name="settings_access_ask_hint">TV pyytää sinua sallimaan jokaisen uuden laitteen</string>
+    <string name="settings_access_open_hint">Kuka tahansa tässä verkossa voi peilata</string>
+    <string name="settings_boot_label">Käynnistä automaattisesti</string>
+    <string name="settings_boot_hint">Käynnistä vastaanotin, kun boksi käynnistyy</string>
+    <string name="settings_show_label">Näytä yhdistettäessä</string>
+    <string name="settings_show_hint">Tuo striimi etualalle, kun laite yhdistää</string>
+    <string name="settings_takeover_label">Uusi yhteys ohittaa</string>
+    <string name="settings_takeover_on_hint">Uusi laite korvaa striimaavan laitteen</string>
+    <string name="settings_takeover_off_hint">Uusi laite odottaa, kunnes nykyinen lopettaa</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Pariliitetyt laitteet</string>
+    <string name="settings_paired_hint">Poista tai estä laite</string>
+    <string name="settings_pairing_label">Pariliitos kestää</string>
+    <string name="settings_pairing_hint">Näin kauan käyttämättä ollut laite syöttää PIN-koodin uudelleen</string>
+    <string name="settings_pairing_1">1 päivä</string>
+    <string name="settings_pairing_7">7 päivää</string>
+    <string name="settings_pairing_14">14 päivää</string>
+    <string name="settings_pairing_30">30 päivää</string>
+    <string name="settings_pairing_90">90 päivää</string>
+    <string name="settings_pairing_forever">Ikuisesti</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Tarkkuus</string>
+    <string name="settings_resolution_hint">Laite lähettää enintään tämän kokoista kuvaa</string>
+    <string name="settings_resolution_match">Kuten näyttö</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Kuvataajuus</string>
+    <string name="settings_fps_hint">Kuvaa sekunnissa, jotka laite saa lähettää</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Parempi kuva samalla bittinopeudella, jos boksi tukee sitä</string>
+    <string name="settings_border_label">Näytön reunus</string>
+    <string name="settings_border_hint">Pienentää kuvaa, kun TV leikkaa sen reunat</string>
+    <string name="settings_border_value">%1$s&#160;%%</string>
+    <string name="settings_sync_label">A/V-tahdistus</string>
+    <string name="settings_sync_later_hint">Ääni kuuluu %1$d ms kuvan jälkeen</string>
+    <string name="settings_sync_earlier_hint">Kuva näkyy %1$d ms äänen jälkeen</string>
+    <string name="settings_sync_zero_hint">Kuva ja ääni toistuvat yhtä aikaa</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Näytä kansikuva</string>
+    <string name="settings_cover_hint">Näytä albumin kansi, kun laite toistaa pelkkää ääntä</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Verkko</string>
+    <string name="settings_network_hint">Osoite, johon laitteesi ottavat yhteyden</string>
+    <string name="settings_network_none">Ei verkkoa</string>
+    <string name="settings_nerd_label">Nörttitila</string>
+    <string name="settings_nerd_hint">Näytä striimin tilastot kuvan päällä: FPS, bittinopeus, koodekki, pudonneet</string>
+    <string name="settings_diagnostics_label">Diagnostiikka</string>
+    <string name="settings_diagnostics_hint">Boksi, koodekit ja viimeisimmät lokit ongelman ilmoittamiseen</string>
+    <string name="settings_reset_label">Nollaa</string>
+    <string name="settings_reset_hint">Poista kaikki asetukset ja pariliitetyt laitteet</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Versio</string>
+    <string name="settings_version_hint">Tähän boksiin asennettu koontiversio</string>
+    <string name="settings_source_label">Lähdekoodi</string>
+    <string name="settings_source_hint">Avaa QR-koodin repositorioon</string>
+    <string name="settings_licence_label">Lisenssi</string>
+    <string name="settings_licence_hint">Sekä mukana olevien ohjelmistojen lisenssit</string>
+    <string name="settings_credits_label">Tekijät</string>
+    <string name="settings_credits_hint">Projektit, joiden pohjalle sovellus on rakennettu</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Asetukset</string>
+    <string name="settings_rename_title">Nimi AirPlayssa</string>
+    <string name="settings_rename_body">Tämän nimen iPhone, iPad ja Mac näyttävät Näytön peilauksessa. Oletuksena se seuraa tämän TV:n nimeä.</string>
+    <string name="settings_rename_field">Vastaanottimen nimi</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">TV:n nimi: %1$s · enintään %2$d merkkiä · järjestelmän näppäimistö avautuu</string>
+    <string name="settings_rename_empty">Kirjoita nimi: vastaanotin tarvitsee sen näkyäkseen AirPlayssa</string>
+    <string name="settings_rename_too_long">Liian pitkä: AirPlay hyväksyy enintään %1$d merkkiä</string>
+    <string name="settings_rename_invalid">Poista piilo- tai ohjausmerkit: AirPlay ei voi näyttää niitä</string>
+    <string name="settings_rename_save">Tallenna</string>
+    <string name="settings_rename_use_tv">Käytä TV:n nimeä</string>
+    <string name="settings_rename_cancel">Peruuta</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Asetukset</string>
+    <string name="settings_devices_title">Pariliitetyt laitteet</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">Laitteen, jota ei ole käytetty %1$d päivään, on syötettävä PIN-koodi uudelleen. Poista laite kysyäksesi heti; estä se hylätäksesi sen pysyvästi.</item>
+        <item quantity="other">Laitteen, jota ei ole käytetty %1$d päivään, on syötettävä PIN-koodi uudelleen. Poista laite kysyäksesi heti; estä se hylätäksesi sen pysyvästi.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Pariliitetyn laitteen ei tarvitse koskaan syöttää PIN-koodia uudelleen. Poista laite kysyäksesi heti; estä se hylätäksesi sen pysyvästi.</string>
+    <string name="settings_devices_empty">Ei pariliitettyjä laitteita. PIN-koodin syöttänyt laite näkyy täällä.</string>
+    <string name="settings_device_remove">Poista</string>
+    <string name="settings_device_unnamed">Nimetön laite</string>
+    <string name="settings_device_block">Estä</string>
+    <string name="settings_device_unblock">Poista esto</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Käytetty viimeksi tänään</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Käytetty viimeksi %1$d päivä sitten</item>
+        <item quantity="other">Käytetty viimeksi %1$d päivää sitten</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN uudelleen %1$d päivän päästä</item>
+        <item quantity="other">PIN uudelleen %1$d päivän päästä</item>
+    </plurals>
+    <string name="settings_device_never_expires">Ei kysy PIN-koodia enää koskaan</string>
+    <string name="settings_device_expired">Vanhentunut · PIN-koodi syötettävä uudelleen</string>
+    <string name="settings_device_blocked">Estetty · hylätään kysymättä</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Nollataanko Moonie AirCast?</string>
+    <string name="settings_reset_body">Tämä poistaa kaikki asetukset ja unohtaa kaikki pariliitetyt ja estetyt laitteet. Jokainen laite tarvitsee PIN-koodin uudelleen.</string>
+    <string name="settings_reset_cancel">Peruuta</string>
+    <string name="settings_reset_confirm">Nollaa</string>
+</resources>

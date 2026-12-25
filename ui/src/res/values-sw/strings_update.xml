@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the optional update check: the first-start question, its settings rows, the Home sign and the new version's screen. -->
+<resources>
+    <!-- The question asked once, over Home, before any check. -->
+    <string name="update_question_title">Kagua masasisho kiotomatiki?</string>
+    <string name="update_question_body">Moonie AirCast inaweza kuuliza GitHub mara moja kwa siku ikiwa toleo jipya limechapishwa. Inatuma nambari ya toleo lake pekee, na haipakui wala kusakinisha chochote. Unaweza kubadilisha chaguo hili kwenye mipangilio wakati wowote.</string>
+    <string name="update_question_yes">Kagua kiotomatiki</string>
+    <string name="update_question_no">Usikague</string>
+
+    <!-- Settings, About section. -->
+    <string name="settings_update_label">Kagua masasisho kiotomatiki</string>
+    <string name="settings_update_on_hint">Inauliza GitHub mara moja kwa siku, ikituma nambari ya toleo pekee</string>
+    <string name="settings_update_off_hint">Programu haiwasiliani na GitHub yenyewe</string>
+    <string name="settings_check_label">Kagua sasa</string>
+    <string name="settings_check_hint">Uliza GitHub sasa ikiwa toleo jipya limechapishwa</string>
+    <string name="settings_check_checking">Inatafuta toleo jipya…</string>
+    <string name="settings_check_newer">Toleo %1$s linapatikana</string>
+    <string name="settings_check_latest">Hili ndilo toleo jipya zaidi</string>
+    <string name="settings_check_failed">Ukaguzi umeshindwa; jaribu tena baadaye</string>
+    <string name="settings_new_version_label">Toleo jipya</string>
+    <string name="settings_new_version_hint">Angalia mahali pa kulipata</string>
+
+    <!-- The Home sign and the new version's screen. -->
+    <string name="update_available">Toleo %1$s linapatikana</string>
+    <string name="update_release_body">Changanua msimbo kwa simu, au andika anwani kwenye kifaa kingine, ili kuona linacholeta na jinsi ya kulisakinisha. Programu haipakui wala kusakinisha chochote yenyewe.</string>
+    <string name="update_release_qr">Msimbo wa QR wa %1$s</string>
+    <string name="update_release_done">Nimemaliza</string>
+</resources>

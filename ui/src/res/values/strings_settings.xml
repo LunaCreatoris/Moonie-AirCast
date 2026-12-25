@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Receiver</string>
+    <string name="settings_section_devices">Devices</string>
+    <string name="settings_section_playback">Video &amp; audio</string>
+    <string name="settings_section_system">System</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_intro_receiver">How this TV shows up, and who can mirror to it.</string>
+    <string name="settings_intro_devices">Devices that entered the PIN once. Only a paired device can be blocked.</string>
+    <string name="settings_intro_playback">What this TV offers to the device, and how sound lines up with the picture.</string>
+    <string name="settings_intro_system">The box this receiver runs on.</string>
+    <string name="settings_intro_about">Moonie AirCast is free software.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Name in AirPlay</string>
+    <string name="settings_name_hint">Defaults to this TV’s name</string>
+    <string name="settings_access_label">Access</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Ask</string>
+    <string name="settings_access_open">Open</string>
+    <string name="settings_access_pin_hint">A new device types the code shown on the TV</string>
+    <string name="settings_access_ask_hint">The TV asks you to allow each new device</string>
+    <string name="settings_access_open_hint">Anyone on this network can mirror</string>
+    <string name="settings_boot_label">Start on boot</string>
+    <string name="settings_boot_hint">Start the receiver when the box turns on</string>
+    <string name="settings_show_label">Show on connect</string>
+    <string name="settings_show_hint">Bring the stream to the front when a device connects</string>
+    <string name="settings_takeover_label">New connection takes over</string>
+    <string name="settings_takeover_on_hint">A new device replaces the one streaming</string>
+    <string name="settings_takeover_off_hint">A new device waits until the current one stops</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Paired devices</string>
+    <string name="settings_paired_hint">Remove or block a device</string>
+    <string name="settings_pairing_label">Pairing lasts</string>
+    <string name="settings_pairing_hint">A device unused this long must enter the PIN again</string>
+    <string name="settings_pairing_1">1 day</string>
+    <string name="settings_pairing_7">7 days</string>
+    <string name="settings_pairing_14">14 days</string>
+    <string name="settings_pairing_30">30 days</string>
+    <string name="settings_pairing_90">90 days</string>
+    <string name="settings_pairing_forever">Forever</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Resolution</string>
+    <string name="settings_resolution_hint">The device sends at most this size</string>
+    <string name="settings_resolution_match">Match screen</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Frame rate</string>
+    <string name="settings_fps_hint">Frames per second the device may send</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Better picture at the same bitrate, when the box decodes it</string>
+    <string name="settings_border_label">Screen border</string>
+    <string name="settings_border_hint">Shrinks the picture when the TV cuts off its edges</string>
+    <!-- The screen border's value: a number with one decimal (2.5), then the percent sign. -->
+    <string name="settings_border_value">%1$s%%</string>
+    <string name="settings_sync_label">A/V sync</string>
+    <string name="settings_sync_later_hint">Sound plays %1$d ms after the picture</string>
+    <string name="settings_sync_earlier_hint">Picture shows %1$d ms after the sound</string>
+    <string name="settings_sync_zero_hint">Picture and sound play together</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Show cover art</string>
+    <string name="settings_cover_hint">Show the album cover while a device plays audio only</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Network</string>
+    <string name="settings_network_hint">The address your devices reach</string>
+    <string name="settings_network_none">No network</string>
+    <string name="settings_nerd_label">Nerd mode</string>
+    <string name="settings_nerd_hint">Show live stream stats over the picture: FPS, bitrate, codec, drops</string>
+    <string name="settings_diagnostics_label">Diagnostics</string>
+    <string name="settings_diagnostics_hint">Box, codecs and recent logs, to report a problem</string>
+    <string name="settings_reset_label">Reset</string>
+    <string name="settings_reset_hint">Erase every setting and every paired device</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Version</string>
+    <string name="settings_version_hint">The build installed on this box</string>
+    <string name="settings_source_label">Source code</string>
+    <string name="settings_source_hint">Opens a QR code to the repository</string>
+    <string name="settings_licence_label">Licence</string>
+    <string name="settings_licence_hint">And the licences of bundled software</string>
+    <string name="settings_credits_label">Credits</string>
+    <string name="settings_credits_hint">The projects this app is built on</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Settings</string>
+    <string name="settings_rename_title">Name in AirPlay</string>
+    <string name="settings_rename_body">This is the name your iPhone, iPad and Mac show in Screen Mirroring. By default it follows the name of this TV.</string>
+    <string name="settings_rename_field">Receiver name</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">TV name: %1$s · up to %2$d characters · the system keyboard opens</string>
+    <string name="settings_rename_empty">Type a name: the receiver needs one to show up in AirPlay</string>
+    <string name="settings_rename_too_long">Too long: AirPlay takes up to %1$d characters</string>
+    <string name="settings_rename_invalid">Remove the hidden or control characters: AirPlay cannot show them</string>
+    <string name="settings_rename_save">Save</string>
+    <string name="settings_rename_use_tv">Use the TV\'s name</string>
+    <string name="settings_rename_cancel">Cancel</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Settings</string>
+    <string name="settings_devices_title">Paired devices</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">A device unused for %1$d day must enter the PIN again. Remove it to ask now; block it to refuse it for good.</item>
+        <item quantity="other">A device unused for %1$d days must enter the PIN again. Remove it to ask now; block it to refuse it for good.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">A paired device never has to enter the PIN again. Remove it to ask now; block it to refuse it for good.</string>
+    <string name="settings_devices_empty">No paired device. A device that enters the PIN shows up here.</string>
+    <string name="settings_device_remove">Remove</string>
+    <string name="settings_device_unnamed">Unnamed device</string>
+    <string name="settings_device_block">Block</string>
+    <string name="settings_device_unblock">Unblock</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Last used today</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Last used %1$d day ago</item>
+        <item quantity="other">Last used %1$d days ago</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN again in %1$d day</item>
+        <item quantity="other">PIN again in %1$d days</item>
+    </plurals>
+    <string name="settings_device_never_expires">Never asks for the PIN again</string>
+    <string name="settings_device_expired">Expired · must enter the PIN again</string>
+    <string name="settings_device_blocked">Blocked · refused without asking</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Reset Moonie AirCast?</string>
+    <string name="settings_reset_body">This erases every setting and forgets every paired and blocked device. Each device will need the PIN again.</string>
+    <string name="settings_reset_cancel">Cancel</string>
+    <string name="settings_reset_confirm">Reset</string>
+</resources>

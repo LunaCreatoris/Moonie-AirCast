@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Socruithe</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Glacadóir</string>
+    <string name="settings_section_devices">Gléasanna</string>
+    <string name="settings_section_playback">Físeán &amp; fuaim</string>
+    <string name="settings_section_system">Córas</string>
+    <string name="settings_section_about">Faoi</string>
+    <string name="settings_intro_receiver">Conas a fheictear an teilifís seo, agus cé atá in ann scáthánú chuici.</string>
+    <string name="settings_intro_devices">Gléasanna a chuir an PIN isteach uair amháin. Ní féidir ach gléas péireáilte a bhlocáil.</string>
+    <string name="settings_intro_playback">An méid a thairgeann an teilifís seo don ghléas, agus conas a thagann an fhuaim leis an bpictiúr.</string>
+    <string name="settings_intro_system">An bosca ar a ritheann an glacadóir seo.</string>
+    <string name="settings_intro_about">Is bogearra saor é Moonie AirCast.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Ainm in AirPlay</string>
+    <string name="settings_name_hint">Ainm na teilifíse seo de réir réamhshocraithe</string>
+    <string name="settings_access_label">Rochtain</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Fiafraigh</string>
+    <string name="settings_access_open">Oscailte</string>
+    <string name="settings_access_pin_hint">Clóscríobhann gléas nua an cód a thaispeántar ar an teilifís</string>
+    <string name="settings_access_ask_hint">Iarrann an teilifís ort gach gléas nua a cheadú</string>
+    <string name="settings_access_open_hint">Is féidir le duine ar bith ar an líonra seo scáthánú</string>
+    <string name="settings_boot_label">Tosaigh leis an mbosca</string>
+    <string name="settings_boot_hint">Tosaigh an glacadóir nuair a chastar an bosca air</string>
+    <string name="settings_show_label">Taispeáin ar cheangal</string>
+    <string name="settings_show_hint">Tabhair an sruth chun tosaigh nuair a cheanglaíonn gléas</string>
+    <string name="settings_takeover_label">Glacann ceangal nua seilbh</string>
+    <string name="settings_takeover_on_hint">Tagann gléas nua in áit an ghléis atá ag sruthú</string>
+    <string name="settings_takeover_off_hint">Fanann gléas nua go stopann an ceann reatha</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Gléasanna péireáilte</string>
+    <string name="settings_paired_hint">Bain nó blocáil gléas</string>
+    <string name="settings_pairing_label">Maireann péireáil</string>
+    <string name="settings_pairing_hint">Caithfidh gléas nár úsáideadh chomh fada seo an PIN a chur isteach arís</string>
+    <string name="settings_pairing_1">1 lá</string>
+    <string name="settings_pairing_7">7 lá</string>
+    <string name="settings_pairing_14">14 lá</string>
+    <string name="settings_pairing_30">30 lá</string>
+    <string name="settings_pairing_90">90 lá</string>
+    <string name="settings_pairing_forever">Go deo</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Taifeach</string>
+    <string name="settings_resolution_hint">Ní sheolann an gléas níos mó ná an méid seo</string>
+    <string name="settings_resolution_match">De réir an scáileáin</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Ráta frámaí</string>
+    <string name="settings_fps_hint">Frámaí sa soicind a fhéadfaidh an gléas a sheoladh</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Pictiúr níos fearr ag an ráta giotán céanna, má dhíchódaíonn an bosca é</string>
+    <string name="settings_border_label">Imeall an scáileáin</string>
+    <string name="settings_border_hint">Laghdaítear an pictiúr nuair a ghearrann an teilifís a himill</string>
+    <string name="settings_border_value">%1$s%%</string>
+    <string name="settings_sync_label">Sionc A/V</string>
+    <string name="settings_sync_later_hint">Seinntear an fhuaim %1$d ms i ndiaidh an phictiúir</string>
+    <string name="settings_sync_earlier_hint">Taispeántar an pictiúr %1$d ms i ndiaidh na fuaime</string>
+    <string name="settings_sync_zero_hint">Seinntear an pictiúr agus an fhuaim le chéile</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Taispeáin clúdach</string>
+    <string name="settings_cover_hint">Taispeáin clúdach an albaim nuair nach seinneann gléas ach fuaim</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Líonra</string>
+    <string name="settings_network_hint">An seoladh a shroicheann do ghléasanna</string>
+    <string name="settings_network_none">Gan líonra</string>
+    <string name="settings_nerd_label">Mód teicniúil</string>
+    <string name="settings_nerd_hint">Taispeáin staitisticí beo an tsrutha ar an bpictiúr: FPS, ráta giotán, codec, titimí</string>
+    <string name="settings_diagnostics_label">Diagnóisic</string>
+    <string name="settings_diagnostics_hint">Bosca, codecanna agus logaí le déanaí, chun fadhb a thuairisciú</string>
+    <string name="settings_reset_label">Athshocraigh</string>
+    <string name="settings_reset_hint">Scrios gach socrú agus gach gléas péireáilte</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Leagan</string>
+    <string name="settings_version_hint">An leagan atá suiteáilte ar an mbosca seo</string>
+    <string name="settings_source_label">Cód foinseach</string>
+    <string name="settings_source_hint">Osclaíonn sé cód QR chuig an stór</string>
+    <string name="settings_licence_label">Ceadúnas</string>
+    <string name="settings_licence_hint">Agus ceadúnais na mbogearraí ionsuite</string>
+    <string name="settings_credits_label">Creidiúintí</string>
+    <string name="settings_credits_hint">Na tionscadail ar a bhfuil an aip seo tógtha</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Socruithe</string>
+    <string name="settings_rename_title">Ainm in AirPlay</string>
+    <string name="settings_rename_body">Seo an t-ainm a thaispeánann do iPhone, iPad agus Mac in Screen Mirroring. De réir réamhshocraithe, leanann sé ainm na teilifíse seo.</string>
+    <string name="settings_rename_field">Ainm an ghlacadóra</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Ainm na teilifíse: %1$s · suas le %2$d carachtar · osclaítear méarchlár an chórais</string>
+    <string name="settings_rename_empty">Clóscríobh ainm: teastaíonn ceann ón nglacadóir le feiceáil in AirPlay</string>
+    <string name="settings_rename_too_long">Rófhada: glacann AirPlay le suas le %1$d carachtar</string>
+    <string name="settings_rename_invalid">Bain na carachtair cheilte nó rialaithe: ní féidir le AirPlay iad a thaispeáint</string>
+    <string name="settings_rename_save">Sábháil</string>
+    <string name="settings_rename_use_tv">Úsáid ainm na teilifíse</string>
+    <string name="settings_rename_cancel">Cealaigh</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Socruithe</string>
+    <string name="settings_devices_title">Gléasanna péireáilte</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">Caithfidh gléas nár úsáideadh le %1$d lá an PIN a chur isteach arís. Bain é chun é a iarraidh anois; blocáil é chun é a dhiúltú go buan.</item>
+        <item quantity="two">Caithfidh gléas nár úsáideadh le %1$d lá an PIN a chur isteach arís. Bain é chun é a iarraidh anois; blocáil é chun é a dhiúltú go buan.</item>
+        <item quantity="few">Caithfidh gléas nár úsáideadh le %1$d lá an PIN a chur isteach arís. Bain é chun é a iarraidh anois; blocáil é chun é a dhiúltú go buan.</item>
+        <item quantity="many">Caithfidh gléas nár úsáideadh le %1$d lá an PIN a chur isteach arís. Bain é chun é a iarraidh anois; blocáil é chun é a dhiúltú go buan.</item>
+        <item quantity="other">Caithfidh gléas nár úsáideadh le %1$d lá an PIN a chur isteach arís. Bain é chun é a iarraidh anois; blocáil é chun é a dhiúltú go buan.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Ní gá do ghléas péireáilte an PIN a chur isteach arís choíche. Bain é chun é a iarraidh anois; blocáil é chun é a dhiúltú go buan.</string>
+    <string name="settings_devices_empty">Níl aon ghléas péireáilte. Taispeántar anseo gléas a chuireann an PIN isteach.</string>
+    <string name="settings_device_remove">Bain</string>
+    <string name="settings_device_unnamed">Gléas gan ainm</string>
+    <string name="settings_device_block">Blocáil</string>
+    <string name="settings_device_unblock">Díbhlocáil</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Úsáidte inniu</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Úsáidte %1$d lá ó shin</item>
+        <item quantity="two">Úsáidte %1$d lá ó shin</item>
+        <item quantity="few">Úsáidte %1$d lá ó shin</item>
+        <item quantity="many">Úsáidte %1$d lá ó shin</item>
+        <item quantity="other">Úsáidte %1$d lá ó shin</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN arís i gceann %1$d lá</item>
+        <item quantity="two">PIN arís i gceann %1$d lá</item>
+        <item quantity="few">PIN arís i gceann %1$d lá</item>
+        <item quantity="many">PIN arís i gceann %1$d lá</item>
+        <item quantity="other">PIN arís i gceann %1$d lá</item>
+    </plurals>
+    <string name="settings_device_never_expires">Ní iarrann sé an PIN arís choíche</string>
+    <string name="settings_device_expired">As feidhm · caithfidh sé an PIN a chur isteach arís</string>
+    <string name="settings_device_blocked">Blocáilte · diúltaítear dó gan fiafraí</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Athshocraigh Moonie AirCast?</string>
+    <string name="settings_reset_body">Scriosann sé seo gach socrú agus déanann sé dearmad ar gach gléas péireáilte agus blocáilte. Beidh an PIN ag teastáil ó gach gléas arís.</string>
+    <string name="settings_reset_cancel">Cealaigh</string>
+    <string name="settings_reset_confirm">Athshocraigh</string>
+</resources>

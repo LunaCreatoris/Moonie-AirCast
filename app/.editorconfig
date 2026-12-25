@@ -1,0 +1,3 @@
+# ktlint settings of the app module. Composables are named like types (Compose convention).
+[*.{kt,kts}]
+ktlint_function_naming_ignore_when_annotated_with = Composable

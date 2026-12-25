@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Valmis vastaanottamaan</string>
+    <string name="stream_home_failed">Vastaanotto ei onnistu · virhe %1$d</string>
+    <string name="stream_home_hint">Avaa iPhonessa, iPadissa tai Macissa %1$s ja valitse %2$s.</string>
+    <string name="stream_home_screen_mirroring">Näytön peilaus</string>
+    <string name="stream_home_settings">Asetukset</string>
+    <string name="stream_access_pin">Yksityinen · PIN vaaditaan</string>
+    <string name="stream_access_ask">Yksityinen · Kysy uusilta laitteilta</string>
+    <string name="stream_access_open">Avoin · kuka tahansa voi peilata</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">Laite haluaa muodostaa yhteyden</string>
+    <string name="stream_pin_body">Syötä tämä koodi iPhoneen, iPadiin tai Maciin.</string>
+    <string name="stream_pin_countdown">Uusi koodi %1$d s kuluttua, ellei sitä syötetä</string>
+    <string name="stream_pin_wrong">Väärä koodi. Syötä tämä uusi.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Kysytään kerran laitetta kohden ja uudelleen, jos laite on ollut käyttämättä %1$d päivän. Hallitse laitteita: Asetukset, Laitteet.</item>
+        <item quantity="other">Kysytään kerran laitetta kohden ja uudelleen, jos laite on ollut käyttämättä %1$d päivää. Hallitse laitteita: Asetukset, Laitteet.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Kysytään kerran laitetta kohden. Hallitse laitteita: Asetukset, Laitteet.</string>
+    <string name="stream_pin_cancel">Peruuta</string>
+    <string name="stream_pin_braked_title">Liian monta väärää koodia</string>
+    <string name="stream_pin_braked_body">Pariliitos on hetken tauolla. Yritä hetken päästä uudelleen iPhonesta, iPadista tai Macista.</string>
+    <string name="stream_pin_close">Sulje</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Sallitaanko laite %1$s?</string>
+    <string name="stream_ask_title_unnamed">Sallitaanko tämä laite?</string>
+    <string name="stream_ask_body">Se haluaa peilata tähän TV:hen. Sallitut laitteet muistetaan.</string>
+    <string name="stream_ask_allow">Salli</string>
+    <string name="stream_ask_deny">Estä</string>
+    <string name="stream_ask_countdown">Estetään automaattisesti %1$d s kuluttua</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Yhteys katkesi</string>
+    <string name="stream_lost_body">Laite %1$s lopetti lähettämisen. Peilaa uudelleen laitteesta jatkaaksesi siitä, mihin jäit.</string>
+    <string name="stream_lost_body_unnamed">Laite lopetti lähettämisen. Peilaa uudelleen laitteesta jatkaaksesi siitä, mihin jäit.</string>
+    <string name="stream_lost_countdown">Takaisin alkuun %1$d s kuluttua</string>
+    <string name="stream_lost_home">Takaisin alkuun</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Ei vielä kuvaa</string>
+    <string name="stream_no_picture_body">Laite %1$s on yhdistetty, mutta kuvaa ei ole tullut. Käynnistä vastaanotin uudelleen: laite yhdistää uudelleen ja lähettää uuden kuvan.</string>
+    <string name="stream_no_picture_body_unnamed">Laite on yhdistetty, mutta kuvaa ei ole tullut. Käynnistä vastaanotin uudelleen: laite yhdistää uudelleen ja lähettää uuden kuvan.</string>
+    <string name="stream_no_picture_restart">Käynnistä uudelleen</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">AirPlay-ääni · laite: %1$s</string>
+    <string name="stream_audio_source_unnamed">AirPlay-ääni</string>
+    <string name="stream_audio_unknown_title">Tuntematon kappale</string>
+    <string name="stream_audio_cover_description">Kansikuva</string>
+    <string name="stream_audio_no_cover_description">Ei kansikuvaa</string>
+    <string name="stream_audio_remote_note">Toistoa ohjataan laitteesta</string>
+    <string name="stream_audio_paused">Keskeytetty</string>
+</resources>

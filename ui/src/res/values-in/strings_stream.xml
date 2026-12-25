@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Siap menerima</string>
+    <string name="stream_home_failed">Tidak bisa menerima · kesalahan %1$d</string>
+    <string name="stream_home_hint">Di iPhone, iPad, atau Mac Anda, buka %1$s lalu pilih %2$s.</string>
+    <string name="stream_home_screen_mirroring">Pencerminan Layar</string>
+    <string name="stream_home_settings">Setelan</string>
+    <string name="stream_access_pin">Privat · perlu PIN</string>
+    <string name="stream_access_ask">Privat · tanya tiap perangkat baru</string>
+    <string name="stream_access_open">Terbuka · siapa pun bisa mencerminkan</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">Ada perangkat yang ingin terhubung</string>
+    <string name="stream_pin_body">Masukkan kode ini di iPhone, iPad, atau Mac Anda.</string>
+    <string name="stream_pin_countdown">Kode baru dalam %1$d dtk jika tidak dimasukkan</string>
+    <string name="stream_pin_wrong">Kode salah. Masukkan kode baru ini.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="other">Diminta sekali per perangkat, lalu lagi setelah %1$d hari tak dipakai. Kelola perangkat di Setelan, Perangkat.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Diminta sekali per perangkat. Kelola perangkat di Setelan, Perangkat.</string>
+    <string name="stream_pin_cancel">Batal</string>
+    <string name="stream_pin_braked_title">Terlalu banyak kode salah</string>
+    <string name="stream_pin_braked_body">Penyambungan dijeda sebentar. Coba lagi dari iPhone, iPad, atau Mac Anda beberapa saat lagi.</string>
+    <string name="stream_pin_close">Tutup</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Izinkan %1$s?</string>
+    <string name="stream_ask_title_unnamed">Izinkan perangkat ini?</string>
+    <string name="stream_ask_body">Perangkat ini ingin mencerminkan layar ke TV ini. Perangkat yang diizinkan akan diingat.</string>
+    <string name="stream_ask_allow">Izinkan</string>
+    <string name="stream_ask_deny">Tolak</string>
+    <string name="stream_ask_countdown">Ditolak otomatis dalam %1$d dtk</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Koneksi terputus</string>
+    <string name="stream_lost_body">%1$s berhenti mengirim. Cerminkan lagi dari perangkat untuk melanjutkan.</string>
+    <string name="stream_lost_body_unnamed">Perangkat berhenti mengirim. Cerminkan lagi dari perangkat untuk melanjutkan.</string>
+    <string name="stream_lost_countdown">Kembali ke beranda dalam %1$d dtk</string>
+    <string name="stream_lost_home">Kembali ke beranda</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Belum ada gambar</string>
+    <string name="stream_no_picture_body">%1$s terhubung, tetapi belum ada gambar yang masuk. Mulai ulang penerima: perangkat akan terhubung kembali dan mengirim gambar baru.</string>
+    <string name="stream_no_picture_body_unnamed">Ada perangkat yang terhubung, tetapi belum ada gambar yang masuk. Mulai ulang penerima: perangkat akan terhubung kembali dan mengirim gambar baru.</string>
+    <string name="stream_no_picture_restart">Mulai ulang</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">Audio AirPlay · dari %1$s</string>
+    <string name="stream_audio_source_unnamed">Audio AirPlay</string>
+    <string name="stream_audio_unknown_title">Lagu tidak dikenal</string>
+    <string name="stream_audio_cover_description">Sampul album</string>
+    <string name="stream_audio_no_cover_description">Tanpa sampul album</string>
+    <string name="stream_audio_remote_note">Pemutaran dikendalikan dari perangkat</string>
+    <string name="stream_audio_paused">Dijeda</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the optional update check: the first-start question, its settings rows, the Home sign and the new version's screen. -->
+<resources>
+    <!-- The question asked once, over Home, before any check. -->
+    <string name="update_question_title">Tarkistetaanko päivitykset automaattisesti?</string>
+    <string name="update_question_body">Moonie AirCast voi kysyä GitHubista kerran päivässä, onko uudempi versio julkaistu. Se lähettää vain versionumeronsa eikä koskaan lataa tai asenna mitään. Valintaa voi muuttaa asetuksissa milloin tahansa.</string>
+    <string name="update_question_yes">Tarkista automaattisesti</string>
+    <string name="update_question_no">Älä tarkista</string>
+
+    <!-- Settings, About section. -->
+    <string name="settings_update_label">Tarkista päivitykset automaattisesti</string>
+    <string name="settings_update_on_hint">Kysyy GitHubista kerran päivässä ja lähettää vain versionumeron</string>
+    <string name="settings_update_off_hint">Sovellus ei ota yhteyttä GitHubiin omatoimisesti</string>
+    <string name="settings_check_label">Tarkista nyt</string>
+    <string name="settings_check_hint">Kysy GitHubista heti, onko uudempi versio julkaistu</string>
+    <string name="settings_check_checking">Etsitään uudempaa versiota…</string>
+    <string name="settings_check_newer">Versio %1$s on saatavilla</string>
+    <string name="settings_check_latest">Tämä on uusin versio</string>
+    <string name="settings_check_failed">Tarkistus epäonnistui; yritä myöhemmin uudelleen</string>
+    <string name="settings_new_version_label">Uusi versio</string>
+    <string name="settings_new_version_hint">Katso, mistä sen saa</string>
+
+    <!-- The Home sign and the new version's screen. -->
+    <string name="update_available">Versio %1$s on saatavilla</string>
+    <string name="update_release_body">Koodin voi skannata puhelimella tai osoitteen kirjoittaa toisella laitteella. Sieltä näkee, mitä uusi versio tuo ja miten se asennetaan. Sovellus ei koskaan lataa tai asenna mitään.</string>
+    <string name="update_release_qr">QR-koodi osoitteeseen %1$s</string>
+    <string name="update_release_done">Valmis</string>
+</resources>

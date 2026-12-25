@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Socruithe</string>
+    <string name="info_back_licence">Ceadúnas</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Diagnóisic</string>
+    <string name="info_diagnostics_app">Aip</string>
+    <string name="info_diagnostics_box">Bosca</string>
+    <string name="info_diagnostics_network">Líonra</string>
+    <string name="info_diagnostics_discovery">Aimsiú</string>
+    <string name="info_diagnostics_overlay">Forleagan</string>
+    <string name="info_diagnostics_pair">%1$s · %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">Anaithnid</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">Wi-Fi</string>
+    <string name="info_diagnostics_no_network">Gan líonra</string>
+    <string name="info_diagnostics_announced">Fógartha ar an líonra</string>
+    <string name="info_diagnostics_no_multicast">Fógartha, glas ilchraolta in easnamh</string>
+    <string name="info_diagnostics_not_announced">Gan fógairt</string>
+    <string name="info_diagnostics_overlay_granted">Ceadaithe</string>
+    <string name="info_diagnostics_overlay_missing">Gan cheadú</string>
+    <string name="info_diagnostics_decoders">Díchódóirí ar an mbosca seo</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">crua-earraí</string>
+    <string name="info_diagnostics_sw">bogearraí</string>
+    <string name="info_diagnostics_bundled">ionsuite</string>
+    <string name="info_diagnostics_no_decoder">Níor aimsíodh díchódóir</string>
+    <string name="info_diagnostics_logs">Logaí le déanaí</string>
+    <string name="info_diagnostics_logs_hint">An ceann is nuaí ag an mbun · suas / síos chun scrollú</string>
+    <string name="info_diagnostics_no_logs">Níl aon rud logáilte fós.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Cód foinseach</string>
+    <string name="info_source_body">Scan le do ghuthán chun an stór a oscailt. Tá gach a ritheann an aip seo ann.</string>
+    <string name="info_source_qr">Cód QR chuig %1$s</string>
+    <string name="info_source_done">Déanta</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Ceadúnas</string>
+    <string name="info_licence_free">Is bogearra saor é Moonie AirCast. Is féidir leat é a úsáid, staidéar a dhéanamh air, é a roinnt agus é a athrú. Má roinneann tú leagan athraithe, caithfidh sé fanacht faoin gceadúnas céanna, lena chód foinseach.</string>
+    <string name="info_licence_warranty">Níl aon bharántas leis.</string>
+    <string name="info_licence_read_full">Léigh an téacs iomlán</string>
+    <string name="info_licence_bundled">Bogearraí ionsuite</string>
+    <string name="info_licence_component">Comhpháirt</string>
+    <string name="info_licence_licence">Ceadúnas</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Creidiúintí</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Déanta ag Luna Creatoris</string>
+    <string name="info_credits_intro">Glacadóir AirPlay oscailte do Android TV, tógtha ar obair na ndaoine atá liostaithe anseo.</string>
+    <string name="info_credits_built_on">Tógtha ar</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">Prótacal AirPlay, péireáil agus PIN. FDH2 agus rannpháirtithe; tosaithe ag antimof.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">Na tionscadail ar fhás UxPlay astu.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Cripteagrafaíocht, liostaí airíonna Apple, fuaim Apple Lossless, agus parsáil HTTP.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Deilbhíní na haipe.</string>
+    <string name="info_credits_fonts_body">Clófhoirne, faoin SIL Open Font License.</string>
+    <string name="info_credits_moon_body">Grianghraf na Gealaí taobh thiar den scáileán baile.</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Sedia untuk menerima</string>
+    <string name="stream_home_failed">Tidak dapat menerima · ralat %1$d</string>
+    <string name="stream_home_hint">Pada iPhone, iPad atau Mac anda, buka %1$s dan pilih %2$s.</string>
+    <string name="stream_home_screen_mirroring">Pencerminan Skrin</string>
+    <string name="stream_home_settings">Tetapan</string>
+    <string name="stream_access_pin">Peribadi · PIN diperlukan</string>
+    <string name="stream_access_ask">Peribadi · Tanya setiap peranti baharu</string>
+    <string name="stream_access_open">Terbuka · sesiapa boleh mencermin</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">Peranti mahu bersambung</string>
+    <string name="stream_pin_body">Masukkan kod ini pada iPhone, iPad atau Mac anda.</string>
+    <string name="stream_pin_countdown">Kod baharu dalam %1$d s jika tidak dimasukkan</string>
+    <string name="stream_pin_wrong">Kod salah. Masukkan kod baharu ini.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="other">Diminta sekali bagi setiap peranti, kemudian semula selepas %1$d hari tidak digunakan. Urus peranti dalam Tetapan, Peranti.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Diminta sekali bagi setiap peranti. Urus peranti dalam Tetapan, Peranti.</string>
+    <string name="stream_pin_cancel">Batal</string>
+    <string name="stream_pin_braked_title">Terlalu banyak kod salah</string>
+    <string name="stream_pin_braked_body">Penggandingan dijeda seketika. Cuba lagi dari iPhone, iPad atau Mac anda sebentar lagi.</string>
+    <string name="stream_pin_close">Tutup</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Benarkan %1$s?</string>
+    <string name="stream_ask_title_unnamed">Benarkan peranti ini?</string>
+    <string name="stream_ask_body">Peranti ini mahu mencerminkan skrin ke TV ini. Peranti yang dibenarkan akan diingati.</string>
+    <string name="stream_ask_allow">Benarkan</string>
+    <string name="stream_ask_deny">Tolak</string>
+    <string name="stream_ask_countdown">Ditolak secara automatik dalam %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Sambungan terputus</string>
+    <string name="stream_lost_body">%1$s berhenti menghantar. Cerminkan semula dari peranti untuk menyambung dari tempat anda berhenti.</string>
+    <string name="stream_lost_body_unnamed">Peranti berhenti menghantar. Cerminkan semula dari peranti untuk menyambung dari tempat anda berhenti.</string>
+    <string name="stream_lost_countdown">Kembali ke laman utama dalam %1$d s</string>
+    <string name="stream_lost_home">Ke laman utama</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Belum ada gambar</string>
+    <string name="stream_no_picture_body">%1$s bersambung, tetapi belum ada gambar diterima. Mulakan semula penerima: peranti akan bersambung semula dan menghantar gambar baharu.</string>
+    <string name="stream_no_picture_body_unnamed">Satu peranti bersambung, tetapi belum ada gambar diterima. Mulakan semula penerima: peranti akan bersambung semula dan menghantar gambar baharu.</string>
+    <string name="stream_no_picture_restart">Mulakan semula</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">Audio AirPlay · dari %1$s</string>
+    <string name="stream_audio_source_unnamed">Audio AirPlay</string>
+    <string name="stream_audio_unknown_title">Lagu tidak diketahui</string>
+    <string name="stream_audio_cover_description">Kulit album</string>
+    <string name="stream_audio_no_cover_description">Tiada kulit album</string>
+    <string name="stream_audio_remote_note">Main balik dikawal dari peranti</string>
+    <string name="stream_audio_paused">Dijeda</string>
+</resources>

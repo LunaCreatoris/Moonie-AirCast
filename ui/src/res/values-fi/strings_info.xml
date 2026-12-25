@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Asetukset</string>
+    <string name="info_back_licence">Lisenssi</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Diagnostiikka</string>
+    <string name="info_diagnostics_app">Sovellus</string>
+    <string name="info_diagnostics_box">TV-boksi</string>
+    <string name="info_diagnostics_network">Verkko</string>
+    <string name="info_diagnostics_discovery">Löydettävyys</string>
+    <string name="info_diagnostics_overlay">Muiden päällä</string>
+    <string name="info_diagnostics_pair">%1$s · %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">Tuntematon</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">Wi-Fi</string>
+    <string name="info_diagnostics_no_network">Ei verkkoa</string>
+    <string name="info_diagnostics_announced">Näkyy verkossa</string>
+    <string name="info_diagnostics_no_multicast">Näkyy, multicast-lukko puuttuu</string>
+    <string name="info_diagnostics_not_announced">Ei näy verkossa</string>
+    <string name="info_diagnostics_overlay_granted">Sallittu</string>
+    <string name="info_diagnostics_overlay_missing">Ei sallittu</string>
+    <string name="info_diagnostics_decoders">Tämän boksin dekooderit</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">hw</string>
+    <string name="info_diagnostics_sw">sw</string>
+    <string name="info_diagnostics_bundled">mukana</string>
+    <string name="info_diagnostics_no_decoder">Dekooderia ei löytynyt</string>
+    <string name="info_diagnostics_logs">Viimeisimmät lokit</string>
+    <string name="info_diagnostics_logs_hint">Uusin viimeisenä · vieritä ylös/alas</string>
+    <string name="info_diagnostics_no_logs">Ei vielä lokimerkintöjä.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Lähdekoodi</string>
+    <string name="info_source_body">Skannaa puhelimella, niin repositorio avautuu. Kaikki, mitä tämä sovellus suorittaa, on siellä.</string>
+    <string name="info_source_qr">QR-koodi osoitteeseen %1$s</string>
+    <string name="info_source_done">Valmis</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Lisenssi</string>
+    <string name="info_licence_free">Moonie AirCast on vapaa ohjelmisto. Saat käyttää, tutkia, jakaa ja muokata sitä. Jos jaat muokatun version, sen on pysyttävä saman lisenssin alla lähdekoodeineen.</string>
+    <string name="info_licence_warranty">Sillä ei ole mitään takuuta.</string>
+    <string name="info_licence_read_full">Lue koko teksti</string>
+    <string name="info_licence_bundled">Mukana olevat ohjelmistot</string>
+    <string name="info_licence_component">Komponentti</string>
+    <string name="info_licence_licence">Lisenssi</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Tekijät</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Tekijä: Luna Creatoris</string>
+    <string name="info_credits_intro">Avoin AirPlay-vastaanotin Android TV:lle, rakennettu alla mainittujen ihmisten työn pohjalle.</string>
+    <string name="info_credits_built_on">Pohjana</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">AirPlay-protokolla, pariliitos ja PIN. FDH2 ja muut tekijät; aloittanut antimof.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">Projektit, joista UxPlay sai alkunsa.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Salaus, Applen ominaisuusluettelot, Apple Lossless -ääni ja HTTP-jäsennys.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Sovelluksen kuvakkeet.</string>
+    <string name="info_credits_fonts_body">Kirjasintyypit, SIL Open Font License -lisenssillä.</string>
+    <string name="info_credits_moon_body">Kotinäkymän taustalla oleva kuva Kuusta.</string>
+</resources>

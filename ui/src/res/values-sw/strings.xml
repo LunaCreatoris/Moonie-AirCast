@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings shared by the UI components. Each screen adds its own strings in its own file. -->
+<resources>
+    <string name="aircast_on">Imewashwa</string>
+    <string name="aircast_off">Imezimwa</string>
+    <string name="aircast_back">Rudi</string>
+    <string name="aircast_step_down">Punguza</string>
+    <string name="aircast_step_up">Ongeza</string>
+    <!-- Shown at the bottom right while a selector is in edit mode. -->
+    <string name="aircast_edit_hint">Bonyeza Rudi ili kutoka</string>
+
+    <!-- In-stream controls: the nerd strip and the quick menu. -->
+    <string name="controls_fps">%1$s fps</string>
+    <string name="controls_video_format">%1$dp %2$s hw</string>
+    <string name="controls_codec_h264">H.264</string>
+    <string name="controls_codec_h265">H.265</string>
+    <string name="controls_bitrate">%1$s Mb/s</string>
+    <plurals name="controls_drops">
+        <item quantity="one">fremu %1$d imepotea</item>
+        <item quantity="other">fremu %1$d zimepotea</item>
+    </plurals>
+    <string name="controls_decode">dec %1$s ms</string>
+    <string name="controls_av_short">A/V %1$s</string>
+    <string name="controls_disconnect">Tenganisha</string>
+    <string name="controls_restart">Anzisha upya</string>
+    <string name="controls_nerd">Hali ya kitaalamu</string>
+    <string name="controls_mute">Zima sauti</string>
+    <string name="controls_unmute">Washa sauti</string>
+    <string name="controls_av">A/V</string>
+    <string name="controls_av_value">%1$s ms</string>
+    <string name="controls_sound_later">Sauti baadaye</string>
+    <string name="controls_picture_later">Picha baadaye</string>
+    <string name="controls_in_sync">Zimelingana</string>
+    <string name="controls_hint">%1$s · OK, kisha kushoto / kulia hubadilisha papo hapo · Rudi au sekunde 5 bila kitendo hufunga</string>
+    <string name="controls_sync_error">tofauti %1$s ms</string>
+    <plurals name="controls_underruns">
+        <item quantity="one">bafa tupu %1$d</item>
+        <item quantity="other">bafa tupu %1$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- The receiver runs as a foreground service of type connectedDevice (it serves AirPlay clients). -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <!-- mDNS: the multicast lock lets the Wi-Fi driver pass the queries through. -->
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Lets the service bring the app's screen up when a client connects (granted with `just device-grant`). -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+    <uses-feature
+        android:name="android.software.leanback"
+        android:required="false" />
+    <!-- Wi-Fi or Ethernet: boxes on a cable work too. -->
+    <uses-feature
+        android:name="android.hardware.wifi"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.touchscreen"
+        android:required="false" />
+
+    <!-- android:localeConfig: the languages offered in the system's per-app language setting (Android 13 and
+         later), generated from config/locales.txt by app/build.gradle.kts. -->
+    <application
+        android:allowBackup="false"
+        android:banner="@drawable/aircast_banner"
+        android:icon="@drawable/aircast_mark"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
+
+        <!-- The app's one activity, in the TV launcher (and opened by the device tooling); it starts the receiver
+             service itself. -->
+        <activity
+            android:name=".mirror.MirrorActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".service.ReceiverService"
+            android:exported="false"
+            android:foregroundServiceType="connectedDevice" />
+
+        <receiver
+            android:name=".service.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Answers the device tooling's probe broadcast (a string extra "nonce") with one logcat line. -->
+        <receiver
+            android:name=".probe.ProbeReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="fr.lunacreatoris.moonie.aircast.action.PROBE" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

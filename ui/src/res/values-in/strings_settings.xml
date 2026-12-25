@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Setelan</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Penerima</string>
+    <string name="settings_section_devices">Perangkat</string>
+    <string name="settings_section_playback">Video &amp; audio</string>
+    <string name="settings_section_system">Sistem</string>
+    <string name="settings_section_about">Tentang</string>
+    <string name="settings_intro_receiver">Cara TV ini tampil, dan siapa yang boleh mencerminkan layar ke sini.</string>
+    <string name="settings_intro_devices">Perangkat yang pernah memasukkan PIN. Hanya perangkat tersambung yang bisa diblokir.</string>
+    <string name="settings_intro_playback">Apa yang ditawarkan TV ini ke perangkat, dan cara suara diselaraskan dengan gambar.</string>
+    <string name="settings_intro_system">Boks tempat penerima ini berjalan.</string>
+    <string name="settings_intro_about">Moonie AirCast adalah perangkat lunak bebas.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Nama di AirPlay</string>
+    <string name="settings_name_hint">Bawaan: nama TV ini</string>
+    <string name="settings_access_label">Akses</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Tanya</string>
+    <string name="settings_access_open">Terbuka</string>
+    <string name="settings_access_pin_hint">Perangkat baru mengetik kode yang tampil di TV</string>
+    <string name="settings_access_ask_hint">TV meminta izin Anda untuk tiap perangkat baru</string>
+    <string name="settings_access_open_hint">Siapa pun di jaringan ini bisa mencerminkan layar</string>
+    <string name="settings_boot_label">Mulai saat menyala</string>
+    <string name="settings_boot_hint">Jalankan penerima saat boks dinyalakan</string>
+    <string name="settings_show_label">Tampilkan saat terhubung</string>
+    <string name="settings_show_hint">Bawa streaming ke depan saat perangkat terhubung</string>
+    <string name="settings_takeover_label">Koneksi baru mengambil alih</string>
+    <string name="settings_takeover_on_hint">Perangkat baru menggantikan yang sedang streaming</string>
+    <string name="settings_takeover_off_hint">Perangkat baru menunggu sampai yang sekarang berhenti</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Perangkat tersambung</string>
+    <string name="settings_paired_hint">Hapus atau blokir perangkat</string>
+    <string name="settings_pairing_label">Sambungan berlaku</string>
+    <string name="settings_pairing_hint">Perangkat yang tak dipakai selama ini harus memasukkan PIN lagi</string>
+    <string name="settings_pairing_1">1 hari</string>
+    <string name="settings_pairing_7">7 hari</string>
+    <string name="settings_pairing_14">14 hari</string>
+    <string name="settings_pairing_30">30 hari</string>
+    <string name="settings_pairing_90">90 hari</string>
+    <string name="settings_pairing_forever">Selamanya</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Resolusi</string>
+    <string name="settings_resolution_hint">Perangkat mengirim paling besar ukuran ini</string>
+    <string name="settings_resolution_match">Sesuai layar</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Kecepatan frame</string>
+    <string name="settings_fps_hint">Frame per detik yang boleh dikirim perangkat</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Gambar lebih baik pada bitrate yang sama, jika boks bisa mendekodenya</string>
+    <string name="settings_border_label">Tepi layar</string>
+    <string name="settings_border_hint">Memperkecil gambar jika TV memotong tepinya</string>
+    <string name="settings_border_value">%1$s%%</string>
+    <string name="settings_sync_label">Sinkron A/V</string>
+    <string name="settings_sync_later_hint">Suara diputar %1$d ms setelah gambar</string>
+    <string name="settings_sync_earlier_hint">Gambar tampil %1$d ms setelah suara</string>
+    <string name="settings_sync_zero_hint">Gambar dan suara diputar bersamaan</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Tampilkan sampul</string>
+    <string name="settings_cover_hint">Tampilkan sampul album saat perangkat hanya memutar audio</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Jaringan</string>
+    <string name="settings_network_hint">Alamat yang dijangkau perangkat Anda</string>
+    <string name="settings_network_none">Tidak ada jaringan</string>
+    <string name="settings_nerd_label">Mode nerd</string>
+    <string name="settings_nerd_hint">Tampilkan statistik streaming langsung di atas gambar: FPS, bitrate, codec, drop</string>
+    <string name="settings_diagnostics_label">Diagnostik</string>
+    <string name="settings_diagnostics_hint">Boks, codec, dan log terbaru, untuk melaporkan masalah</string>
+    <string name="settings_reset_label">Reset</string>
+    <string name="settings_reset_hint">Hapus semua setelan dan semua perangkat tersambung</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Versi</string>
+    <string name="settings_version_hint">Build yang terpasang di boks ini</string>
+    <string name="settings_source_label">Kode sumber</string>
+    <string name="settings_source_hint">Membuka kode QR ke repositori</string>
+    <string name="settings_licence_label">Lisensi</string>
+    <string name="settings_licence_hint">Beserta lisensi perangkat lunak bawaan</string>
+    <string name="settings_credits_label">Kredit</string>
+    <string name="settings_credits_hint">Proyek yang menjadi dasar aplikasi ini</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Setelan</string>
+    <string name="settings_rename_title">Nama di AirPlay</string>
+    <string name="settings_rename_body">Ini nama yang ditampilkan iPhone, iPad, dan Mac Anda di Pencerminan Layar. Secara bawaan, nama ini mengikuti nama TV ini.</string>
+    <string name="settings_rename_field">Nama penerima</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Nama TV: %1$s · maks. %2$d karakter · keyboard sistem akan terbuka</string>
+    <string name="settings_rename_empty">Ketik nama: penerima butuh nama agar tampil di AirPlay</string>
+    <string name="settings_rename_too_long">Terlalu panjang: AirPlay menerima maks. %1$d karakter</string>
+    <string name="settings_rename_invalid">Hapus karakter tersembunyi atau karakter kontrol: AirPlay tidak bisa menampilkannya</string>
+    <string name="settings_rename_save">Simpan</string>
+    <string name="settings_rename_use_tv">Pakai nama TV</string>
+    <string name="settings_rename_cancel">Batal</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Setelan</string>
+    <string name="settings_devices_title">Perangkat tersambung</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="other">Perangkat yang tak dipakai selama %1$d hari harus memasukkan PIN lagi. Hapus untuk meminta PIN sekarang; blokir untuk menolaknya selamanya.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Perangkat tersambung tak perlu memasukkan PIN lagi. Hapus untuk meminta PIN sekarang; blokir untuk menolaknya selamanya.</string>
+    <string name="settings_devices_empty">Belum ada perangkat tersambung. Perangkat yang memasukkan PIN akan tampil di sini.</string>
+    <string name="settings_device_remove">Hapus</string>
+    <string name="settings_device_unnamed">Perangkat tanpa nama</string>
+    <string name="settings_device_block">Blokir</string>
+    <string name="settings_device_unblock">Buka blokir</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Terakhir dipakai hari ini</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="other">Terakhir dipakai %1$d hari lalu</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="other">PIN lagi dalam %1$d hari</item>
+    </plurals>
+    <string name="settings_device_never_expires">Tak pernah meminta PIN lagi</string>
+    <string name="settings_device_expired">Kedaluwarsa · harus memasukkan PIN lagi</string>
+    <string name="settings_device_blocked">Diblokir · ditolak tanpa bertanya</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Reset Moonie AirCast?</string>
+    <string name="settings_reset_body">Tindakan ini menghapus semua setelan dan melupakan semua perangkat yang tersambung maupun diblokir. Setiap perangkat akan memerlukan PIN lagi.</string>
+    <string name="settings_reset_cancel">Batal</string>
+    <string name="settings_reset_confirm">Reset</string>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Réidh le glacadh</string>
+    <string name="stream_home_failed">Ní féidir glacadh · earráid %1$d</string>
+    <string name="stream_home_hint">Ar do iPhone, iPad nó Mac, oscail %1$s agus roghnaigh %2$s.</string>
+    <string name="stream_home_screen_mirroring">Screen Mirroring</string>
+    <string name="stream_home_settings">Socruithe</string>
+    <string name="stream_access_pin">Príobháideach · PIN riachtanach</string>
+    <string name="stream_access_ask">Príobháideach · Fiafraigh de gach gléas nua</string>
+    <string name="stream_access_open">Oscailte · is féidir le duine ar bith scáthánú</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">Tá gléas ag iarraidh ceangal</string>
+    <string name="stream_pin_body">Cuir an cód seo isteach ar do iPhone, iPad nó Mac.</string>
+    <string name="stream_pin_countdown">Cód nua i gceann %1$d s mura gcuirtear isteach é</string>
+    <string name="stream_pin_wrong">Cód mícheart. Cuir an ceann nua seo isteach.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Iarrtar uair amháin ar gach gléas, agus arís tar éis %1$d lá gan úsáid. Bainistigh gléasanna i Socruithe, Gléasanna.</item>
+        <item quantity="two">Iarrtar uair amháin ar gach gléas, agus arís tar éis %1$d lá gan úsáid. Bainistigh gléasanna i Socruithe, Gléasanna.</item>
+        <item quantity="few">Iarrtar uair amháin ar gach gléas, agus arís tar éis %1$d lá gan úsáid. Bainistigh gléasanna i Socruithe, Gléasanna.</item>
+        <item quantity="many">Iarrtar uair amháin ar gach gléas, agus arís tar éis %1$d lá gan úsáid. Bainistigh gléasanna i Socruithe, Gléasanna.</item>
+        <item quantity="other">Iarrtar uair amháin ar gach gléas, agus arís tar éis %1$d lá gan úsáid. Bainistigh gléasanna i Socruithe, Gléasanna.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Iarrtar uair amháin ar gach gléas. Bainistigh gléasanna i Socruithe, Gléasanna.</string>
+    <string name="stream_pin_cancel">Cealaigh</string>
+    <string name="stream_pin_braked_title">An iomarca cód mícheart</string>
+    <string name="stream_pin_braked_body">Tá an phéireáil ar sos ar feadh tamaillín. Bain triail eile as ó do iPhone, iPad nó Mac i gceann tamaill.</string>
+    <string name="stream_pin_close">Dún</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Ceadaigh %1$s?</string>
+    <string name="stream_ask_title_unnamed">Ceadaigh an gléas seo?</string>
+    <string name="stream_ask_body">Tá sé ag iarraidh scáthánú chuig an teilifís seo. Coinnítear cuimhne ar ghléasanna ceadaithe.</string>
+    <string name="stream_ask_allow">Ceadaigh</string>
+    <string name="stream_ask_deny">Diúltaigh</string>
+    <string name="stream_ask_countdown">Diúltófar go huathoibríoch i gceann %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Ceangal caillte</string>
+    <string name="stream_lost_body">Stop %1$s ag seoladh. Scáthánaigh arís ón ngléas chun leanúint ón áit ar fhan tú.</string>
+    <string name="stream_lost_body_unnamed">Stop an gléas ag seoladh. Scáthánaigh arís ón ngléas chun leanúint ón áit ar fhan tú.</string>
+    <string name="stream_lost_countdown">Ar ais abhaile i gceann %1$d s</string>
+    <string name="stream_lost_home">Ar ais abhaile</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Gan pictiúr fós</string>
+    <string name="stream_no_picture_body">Tá %1$s ceangailte, ach níor tháinig aon phictiúr tríd. Atosaigh an glacadóir: athcheanglaíonn an gléas agus seolann sé pictiúr úr.</string>
+    <string name="stream_no_picture_body_unnamed">Tá gléas ceangailte, ach níor tháinig aon phictiúr tríd. Atosaigh an glacadóir: athcheanglaíonn an gléas agus seolann sé pictiúr úr.</string>
+    <string name="stream_no_picture_restart">Atosaigh</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">Fuaim AirPlay · ó %1$s</string>
+    <string name="stream_audio_source_unnamed">Fuaim AirPlay</string>
+    <string name="stream_audio_unknown_title">Rian anaithnid</string>
+    <string name="stream_audio_cover_description">Clúdach</string>
+    <string name="stream_audio_no_cover_description">Gan chlúdach</string>
+    <string name="stream_audio_remote_note">Rialaítear an seinm ón ngléas</string>
+    <string name="stream_audio_paused">Ar sos</string>
+</resources>

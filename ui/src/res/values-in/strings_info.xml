@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Setelan</string>
+    <string name="info_back_licence">Lisensi</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Diagnostik</string>
+    <string name="info_diagnostics_app">Aplikasi</string>
+    <string name="info_diagnostics_box">Boks</string>
+    <string name="info_diagnostics_network">Jaringan</string>
+    <string name="info_diagnostics_discovery">Penemuan</string>
+    <string name="info_diagnostics_overlay">Overlay</string>
+    <string name="info_diagnostics_pair">%1$s · %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">Tidak diketahui</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">Wi-Fi</string>
+    <string name="info_diagnostics_no_network">Tidak ada jaringan</string>
+    <string name="info_diagnostics_announced">Diumumkan di jaringan</string>
+    <string name="info_diagnostics_no_multicast">Diumumkan, kunci multicast tidak ada</string>
+    <string name="info_diagnostics_not_announced">Tidak diumumkan</string>
+    <string name="info_diagnostics_overlay_granted">Diizinkan</string>
+    <string name="info_diagnostics_overlay_missing">Tidak diizinkan</string>
+    <string name="info_diagnostics_decoders">Dekoder di boks ini</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">hw</string>
+    <string name="info_diagnostics_sw">sw</string>
+    <string name="info_diagnostics_bundled">bawaan</string>
+    <string name="info_diagnostics_no_decoder">Tidak ada dekoder</string>
+    <string name="info_diagnostics_logs">Log terbaru</string>
+    <string name="info_diagnostics_logs_hint">Terbaru di bawah · atas/bawah untuk menggulir</string>
+    <string name="info_diagnostics_no_logs">Belum ada log.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Kode sumber</string>
+    <string name="info_source_body">Pindai dengan ponsel Anda untuk membuka repositori. Semua yang dijalankan aplikasi ini ada di sana.</string>
+    <string name="info_source_qr">Kode QR ke %1$s</string>
+    <string name="info_source_done">Selesai</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Lisensi</string>
+    <string name="info_licence_free">Moonie AirCast adalah perangkat lunak bebas. Anda boleh menggunakan, mempelajari, membagikan, dan mengubahnya. Jika Anda membagikan versi yang diubah, versi itu harus tetap memakai lisensi yang sama, beserta kode sumbernya.</string>
+    <string name="info_licence_warranty">Perangkat lunak ini tidak disertai jaminan apa pun.</string>
+    <string name="info_licence_read_full">Baca teks lengkap</string>
+    <string name="info_licence_bundled">Perangkat lunak bawaan</string>
+    <string name="info_licence_component">Komponen</string>
+    <string name="info_licence_licence">Lisensi</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Kredit</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Dibuat oleh Luna Creatoris</string>
+    <string name="info_credits_intro">Penerima AirPlay terbuka untuk Android TV, dibangun di atas karya orang-orang yang tercantum di sini.</string>
+    <string name="info_credits_built_on">Dibangun di atas</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">Protokol AirPlay, penyambungan, dan PIN. FDH2 dan para kontributor; dimulai oleh antimof.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">Proyek-proyek asal mula UxPlay.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Kriptografi, daftar properti Apple, audio Apple Lossless, dan parsing HTTP.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Ikon aplikasi.</string>
+    <string name="info_credits_fonts_body">Jenis huruf, di bawah SIL Open Font License.</string>
+    <string name="info_credits_moon_body">Foto Bulan di latar belakang layar utama.</string>
+</resources>

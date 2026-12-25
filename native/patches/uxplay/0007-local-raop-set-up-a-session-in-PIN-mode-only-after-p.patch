@@ -1,0 +1,189 @@
+From 38403fb590faffe907e6f5ff54f6a5a756bccef6 Mon Sep 17 00:00:00 2001
+From: CestMoiRoma <80180703+CestMoiRoma@users.noreply.github.com>
+Date: Wed, 16 Dec 2026 01:40:48 +0100
+Subject: [PATCH] local: raop: set up a session in PIN mode only after
+ pair-verify with a paired key
+
+In PIN mode SETUP ran whether or not the connection paired: a client that skipped pair-setup-pin and
+pair-verify was handed to report_client_request like any other, and the device id it claimed was all the
+receiver knew of it.
+
+Each connection now records whether pair-verify step 1 brought a paired key (the key a pair-setup-pin delivered
+on this connection, or one check_register knows) and whether step 2 then checked the client's signature with
+it. In PIN mode SETUP answers 401 unless both hold. report_client_request gets that proof as the value of
+*admit on input, in every mode, and check_register is asked in every mode (in the modes without a PIN an
+unknown key goes on, unpaired). Without check_register only the key of a pair-setup-pin on this connection is
+paired. A new pair-verify step 1 forgets the keys and the proof of the previous one.
+
+Adapted from upstream 9f8fa5c and d9e4269 (which apply on later upstream code only).
+---
+ lib/pairing.c       | 24 ++++++++++++++++++++++++
+ lib/pairing.h       |  2 ++
+ lib/raop.c          |  4 ++++
+ lib/raop_handlers.h | 39 +++++++++++++++++++++++++++++----------
+ 4 files changed, 59 insertions(+), 10 deletions(-)
+
+diff --git a/lib/pairing.c b/lib/pairing.c
+index 22c7f9a..1c7c6ce 100644
+--- a/lib/pairing.c
++++ b/lib/pairing.c
+@@ -139,6 +139,30 @@ pairing_session_init(pairing_t *pairing)
+     return session;
+ }
+ 
++/* Forgets the keys of a previous pair-verify on this session (a new step 1 starts over). */
++void
++pairing_session_reset_keys(pairing_session_t *session)
++{
++    assert(session);
++    ed25519_key_destroy(session->ed_theirs);
++    session->ed_theirs = NULL;
++    x25519_key_destroy(session->ecdh_ours);
++    session->ecdh_ours = NULL;
++    x25519_key_destroy(session->ecdh_theirs);
++    session->ecdh_theirs = NULL;
++    if (session->status == STATUS_HANDSHAKE) {
++        /* the keys of that handshake are gone: a step 2 needs a new step 1 */
++        session->status = STATUS_SETUP;
++    }
++}
++
++/* True when pk is the key a successful pair-setup-pin delivered on this session. */
++bool
++pairing_session_check_pin_paired_key(pairing_session_t *session, const unsigned char pk[ED25519_KEY_SIZE])
++{
++    return session && session->pair_setup && !memcmp(session->client_pk, pk, ED25519_KEY_SIZE);
++}
++
+ void
+ pairing_session_set_setup_status(pairing_session_t *session)
+ {
+diff --git a/lib/pairing.h b/lib/pairing.h
+index 3d83ea2..bd18661 100644
+--- a/lib/pairing.h
++++ b/lib/pairing.h
+@@ -41,6 +41,8 @@ void pairing_get_public_key(pairing_t *pairing, unsigned char public_key[ED25519
+ 
+ pairing_session_t *pairing_session_init(pairing_t *pairing);
+ void pairing_session_set_setup_status(pairing_session_t *session);
++void pairing_session_reset_keys(pairing_session_t *session);
++bool pairing_session_check_pin_paired_key(pairing_session_t *session, const unsigned char pk[ED25519_KEY_SIZE]);
+ int pairing_session_check_handshake_status(pairing_session_t *session);
+ int pairing_session_handshake(pairing_session_t *session, const unsigned char ecdh_key[X25519_KEY_SIZE],
+                               const unsigned char ed_key[ED25519_KEY_SIZE]);
+diff --git a/lib/raop.c b/lib/raop.c
+index 7098fae..488079e 100644
+--- a/lib/raop.c
++++ b/lib/raop.c
+@@ -118,6 +118,8 @@ struct raop_conn_s {
+ 
+     char *client_session_id;
+     bool authenticated;
++    bool key_paired;    /* the key of pair-verify step 1 is paired: pair-setup-pin on this connection, or check_register */
++    bool pair_verified; /* pair-verify step 2 checked the client's signature with that key */
+     bool have_active_remote;
+ };
+ typedef struct raop_conn_s raop_conn_t;
+@@ -176,6 +178,8 @@ conn_init(void *opaque, unsigned char *local, int locallen, unsigned char *remot
+     conn->client_session_id = NULL;
+ 
+     conn->authenticated = false;
++    conn->key_paired = false;
++    conn->pair_verified = false;
+ 
+     conn->have_active_remote = false;
+     
+diff --git a/lib/raop_handlers.h b/lib/raop_handlers.h
+index bf8fadd..7026705 100644
+--- a/lib/raop_handlers.h
++++ b/lib/raop_handlers.h
+@@ -484,11 +484,9 @@ raop_handler_pairverify(raop_conn_t *conn,
+                         char **response_data, int *response_datalen)
+ {
+     raop_t *raop = conn->raop;
+-    bool register_check = false;  
+     if (pairing_session_check_handshake_status(conn->session)) {
+         if (raop->use_pin) {
+             pairing_session_set_setup_status(conn->session);
+-            register_check = true;
+         } else {
+             return;
+         }
+@@ -505,6 +503,10 @@ raop_handler_pairverify(raop_conn_t *conn,
+     }
+     switch (data[0]) {
+     case 1:
++        /* a new step 1 starts over: nothing is verified on this connection until its step 2 */
++        conn->key_paired = false;
++        conn->pair_verified = false;
++        pairing_session_reset_keys(conn->session);
+         if (datalen != 4 + X25519_KEY_SIZE + ED25519_KEY_SIZE) {
+             logger_log(raop->logger, LOGGER_ERR, "Invalid pair-verify data");
+             return;
+@@ -519,19 +521,23 @@ raop_handler_pairverify(raop_conn_t *conn,
+         if (pairing_session_get_signature(conn->session, signature)) {
+             logger_log(raop->logger, LOGGER_ERR, "Error getting ED25519 signature");
+         }
+-        if (register_check) {
+-            bool registered_client = true;
+-            if (raop->callbacks.check_register) {
+-                const unsigned char *pk = data + 4 + X25519_KEY_SIZE;
++        {
++            /* The client's key is paired when a pair-setup-pin on this connection delivered it, or when
++             * check_register knows it. In PIN mode an unpaired key ends the pair-verify here (the client then
++             * pairs with the PIN); in the other modes it goes on, unpaired. Without check_register, only the key
++             * of a pair-setup-pin on this connection is paired. */
++            const unsigned char *pk = data + 4 + X25519_KEY_SIZE;
++            bool paired = pairing_session_check_pin_paired_key(conn->session, pk);
++            if (!paired && raop->callbacks.check_register) {
+                 char *pk64 = NULL;
+                 ed25519_pk_to_base64(pk, &pk64);
+-                registered_client = raop->callbacks.check_register(raop->callbacks.cls, pk64);
++                paired = pk64 && raop->callbacks.check_register(raop->callbacks.cls, pk64);
+                 free (pk64);
+             }
+-
+-            if (!registered_client) {
++            if (!paired && raop->use_pin) {
+                 return;
+             }
++            conn->key_paired = paired;
+         }
+         *response_data = calloc(1, sizeof(public_key) + sizeof(signature));
+         if (*response_data) {
+@@ -554,6 +560,7 @@ raop_handler_pairverify(raop_conn_t *conn,
+             return;
+         }
+         logger_log(raop->logger, LOGGER_DEBUG, "pair-verify: signature is verified");	    
++        conn->pair_verified = true;
+         http_response_add_header(response, "Content-Type", "application/octet-stream");
+         break;
+     }
+@@ -629,6 +636,14 @@ raop_handler_setup(raop_conn_t *conn,
+     int data_len = 0;
+     data = http_request_get_data(request, &data_len);
+ 
++    /* In PIN mode, only a connection that proved a paired key (pair-verify) may set up a session. */
++    bool proved_paired_key = conn->pair_verified && conn->key_paired;
++    if (raop->use_pin && !proved_paired_key) {
++        logger_log(raop->logger, LOGGER_ERR, "SETUP refused: the client has not completed pair-verify with a paired key");
++        http_response_init(response, "RTSP/1.0", 401, "Unauthorized");
++        return;
++    }
++
+     dacp_id = http_request_get_header(request, "DACP-ID");
+     active_remote_header = http_request_get_header(request, "Active-Remote");
+ 
+@@ -765,7 +780,11 @@ raop_handler_setup(raop_conn_t *conn,
+ 	
+         char *model = NULL;
+         char *name = NULL;
+-        bool admit_client = true;
++        /* On input, whether this connection proved a paired key; report_client_request decides. */
++        bool admit_client = proved_paired_key;
++        if (!raop->callbacks.report_client_request) {
++            admit_client = true;
++        }
+         plist_t req_model_node = plist_dict_get_item(req_root_node, "model");
+         plist_get_string_val(req_model_node, &model);  
+         plist_t req_name_node = plist_dict_get_item(req_root_node, "name");

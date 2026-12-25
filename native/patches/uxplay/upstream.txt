@@ -1,0 +1,23 @@
+# The patches carried on top of the pinned submodule, in the order they apply. One line per patch:
+# - an upstream UxPlay commit: its full hash, then the paths it carries (git pathspecs, relative to UxPlay's root).
+#   Its patch file is produced from this list by `just uxplay-patches-export`, never edited by hand;
+# - a local fix with no upstream equivalent: `local`, then its patch file name (number first). That file is kept
+#   as it is by the export; it is a `git format-patch` file whose subject starts with "local:".
+# Why each one is carried, and which hunks are left out, is in native/patches/README.md.
+d29dfabe102aba137170121077f55390e875310c lib
+60e643008adb7bdd8eb324ada63dc766af041841 lib :(exclude)lib/http_request.c
+28ed70a9876fe3f5864479f4e0d07abe4678383a lib
+9c7af37f01393ce28e659a76a4bf1c5a3ae2ac0a lib
+90adc43ffe041434cc14a4591c9758771b1c2da1 lib
+local 0006-local-pairing-refuse-pair-setup-pin-steps-sent-out-o.patch
+local 0007-local-raop-set-up-a-session-in-PIN-mode-only-after-p.patch
+local 0008-local-raop-one-PIN-entry-per-PIN-shown-and-report-ev.patch
+local 0009-local-raop-PIN-pairing-only-in-PIN-mode-and-SETUP-le.patch
+local 0010-local-http_request-cap-each-request-body-at-8-MiB.patch
+local 0011-local-raop-admission-ties-the-receiver-and-takeover-.patch
+local 0012-local-raop-no-AirPlay-video-route-without-HLS-fp-set.patch
+local 0013-local-fairplay-refuse-a-fp-setup-mode-with-no-reply.patch
+local 0014-local-httpd-http_request-stay-inside-the-read-buffer.patch
+local 0015-local-fairplay-refuse-a-handshake-mode-with-no-key.patch
+local 0016-local-playfair-build-the-md5-input-words-without-sig.patch
+local 0017-local-raop_ntp-never-lose-the-stop-of-the-timing-thr.patch

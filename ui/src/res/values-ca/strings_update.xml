@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the optional update check: the first-start question, its settings rows, the Home sign and the new version's screen. -->
+<resources>
+    <!-- The question asked once, over Home, before any check. -->
+    <string name="update_question_title">Voleu cercar actualitzacions automàticament?</string>
+    <string name="update_question_body">Moonie AirCast pot consultar GitHub un cop al dia per saber si s\'ha publicat una versió més nova. Només envia el seu número de versió i mai no baixa ni instal·la res. Podeu canviar aquesta opció a la configuració en qualsevol moment.</string>
+    <string name="update_question_yes">Cercar automàticament</string>
+    <string name="update_question_no">No cercar</string>
+
+    <!-- Settings, About section. -->
+    <string name="settings_update_label">Cercar actualitzacions automàticament</string>
+    <string name="settings_update_on_hint">Consulta GitHub un cop al dia i només envia el número de versió</string>
+    <string name="settings_update_off_hint">L\'aplicació no es connecta a GitHub pel seu compte</string>
+    <string name="settings_check_label">Cercar ara</string>
+    <string name="settings_check_hint">Consulta ara a GitHub si s\'ha publicat una versió més nova</string>
+    <string name="settings_check_checking">S\'està cercant una versió més nova…</string>
+    <string name="settings_check_newer">La versió %1$s està disponible</string>
+    <string name="settings_check_latest">Aquesta és la versió més recent</string>
+    <string name="settings_check_failed">La comprovació ha fallat; torneu-ho a provar més tard</string>
+    <string name="settings_new_version_label">Versió nova</string>
+    <string name="settings_new_version_hint">Vegeu on obtenir-la</string>
+
+    <!-- The Home sign and the new version's screen. -->
+    <string name="update_available">Versió %1$s disponible</string>
+    <string name="update_release_body">Escanegeu el codi amb un telèfon o escriviu l\'adreça en un altre dispositiu per veure què aporta i com instal·lar-la. L\'aplicació mai no baixa ni instal·la res.</string>
+    <string name="update_release_qr">Codi QR de %1$s</string>
+    <string name="update_release_done">Fet</string>
+</resources>

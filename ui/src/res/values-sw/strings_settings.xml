@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Mipangilio</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Kipokezi</string>
+    <string name="settings_section_devices">Vifaa</string>
+    <string name="settings_section_playback">Video na sauti</string>
+    <string name="settings_section_system">Mfumo</string>
+    <string name="settings_section_about">Kuhusu</string>
+    <string name="settings_intro_receiver">Jinsi TV hii inavyoonekana, na nani anaweza kuakisi kwake.</string>
+    <string name="settings_intro_devices">Vifaa vilivyoweka PIN mara moja. Kifaa kilichooanishwa pekee ndicho kinaweza kuzuiwa.</string>
+    <string name="settings_intro_playback">Kile TV hii inachotoa kwa kifaa, na jinsi sauti inavyolingana na picha.</string>
+    <string name="settings_intro_system">Kisanduku kinachoendesha kipokezi hiki.</string>
+    <string name="settings_intro_about">Moonie AirCast ni programu huria.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Jina katika AirPlay</string>
+    <string name="settings_name_hint">Kwa chaguomsingi, jina la TV hii</string>
+    <string name="settings_access_label">Ufikiaji</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Uliza</string>
+    <string name="settings_access_open">Wazi</string>
+    <string name="settings_access_pin_hint">Kifaa kipya kinaandika msimbo unaoonyeshwa kwenye TV</string>
+    <string name="settings_access_ask_hint">TV inakuomba uruhusu kila kifaa kipya</string>
+    <string name="settings_access_open_hint">Yeyote kwenye mtandao huu anaweza kuakisi</string>
+    <string name="settings_boot_label">Anza wakati wa kuwasha</string>
+    <string name="settings_boot_hint">Anzisha kipokezi kisanduku kinapowashwa</string>
+    <string name="settings_show_label">Onyesha kinapounganishwa</string>
+    <string name="settings_show_hint">Leta mtiririko mbele kifaa kinapounganishwa</string>
+    <string name="settings_takeover_label">Muunganisho mpya unachukua nafasi</string>
+    <string name="settings_takeover_on_hint">Kifaa kipya kinachukua nafasi ya kinachotiririsha</string>
+    <string name="settings_takeover_off_hint">Kifaa kipya kinasubiri hadi cha sasa kisimame</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Vifaa vilivyooanishwa</string>
+    <string name="settings_paired_hint">Ondoa au zuia kifaa</string>
+    <string name="settings_pairing_label">Uoanishaji hudumu</string>
+    <string name="settings_pairing_hint">Kifaa kisichotumika kwa muda huu lazima kiweke PIN tena</string>
+    <string name="settings_pairing_1">Siku 1</string>
+    <string name="settings_pairing_7">Siku 7</string>
+    <string name="settings_pairing_14">Siku 14</string>
+    <string name="settings_pairing_30">Siku 30</string>
+    <string name="settings_pairing_90">Siku 90</string>
+    <string name="settings_pairing_forever">Milele</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Ubora wa picha</string>
+    <string name="settings_resolution_hint">Kifaa kinatuma hadi ukubwa huu</string>
+    <string name="settings_resolution_match">Kama skrini</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Kasi ya fremu</string>
+    <string name="settings_fps_hint">Fremu kwa sekunde ambazo kifaa kinaweza kutuma</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Picha bora kwa bitrate ile ile, kisanduku kikiweza kuisimbua</string>
+    <string name="settings_border_label">Ukingo wa skrini</string>
+    <string name="settings_border_hint">Inapunguza picha TV inapokata kingo zake</string>
+    <string name="settings_border_value">%1$s%%</string>
+    <string name="settings_sync_label">Ulinganifu wa A/V</string>
+    <string name="settings_sync_later_hint">Sauti inacheza %1$d ms baada ya picha</string>
+    <string name="settings_sync_earlier_hint">Picha inaonekana %1$d ms baada ya sauti</string>
+    <string name="settings_sync_zero_hint">Picha na sauti zinacheza pamoja</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Onyesha jalada la albamu</string>
+    <string name="settings_cover_hint">Onyesha jalada la albamu kifaa kinapocheza sauti pekee</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Mtandao</string>
+    <string name="settings_network_hint">Anwani ambayo vifaa vyako vinafikia</string>
+    <string name="settings_network_none">Hakuna mtandao</string>
+    <string name="settings_nerd_label">Hali ya kitaalamu</string>
+    <string name="settings_nerd_hint">Onyesha takwimu za mtiririko juu ya picha: FPS, bitrate, kodeki, fremu zilizopotea</string>
+    <string name="settings_diagnostics_label">Uchunguzi</string>
+    <string name="settings_diagnostics_hint">Kisanduku, kodeki na kumbukumbu za karibuni, kuripoti tatizo</string>
+    <string name="settings_reset_label">Weka upya</string>
+    <string name="settings_reset_hint">Futa kila mpangilio na kila kifaa kilichooanishwa</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Toleo</string>
+    <string name="settings_version_hint">Toleo lililosakinishwa kwenye kisanduku hiki</string>
+    <string name="settings_source_label">Msimbo chanzo</string>
+    <string name="settings_source_hint">Inafungua msimbo wa QR wa hazina</string>
+    <string name="settings_licence_label">Leseni</string>
+    <string name="settings_licence_hint">Na leseni za programu zilizojumuishwa</string>
+    <string name="settings_credits_label">Shukrani</string>
+    <string name="settings_credits_hint">Miradi ambayo programu hii imejengwa juu yake</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Mipangilio</string>
+    <string name="settings_rename_title">Jina katika AirPlay</string>
+    <string name="settings_rename_body">Hili ni jina ambalo iPhone, iPad na Mac yako zinaonyesha katika Screen Mirroring. Kwa chaguomsingi linafuata jina la TV hii.</string>
+    <string name="settings_rename_field">Jina la kipokezi</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Jina la TV: %1$s · hadi herufi %2$d · kibodi ya mfumo inafunguka</string>
+    <string name="settings_rename_empty">Andika jina: kipokezi kinahitaji jina ili kionekane katika AirPlay</string>
+    <string name="settings_rename_too_long">Ni refu mno: AirPlay inakubali hadi herufi %1$d</string>
+    <string name="settings_rename_invalid">Ondoa herufi zilizofichwa au za kudhibiti: AirPlay haiwezi kuzionyesha</string>
+    <string name="settings_rename_save">Hifadhi</string>
+    <string name="settings_rename_use_tv">Tumia jina la TV</string>
+    <string name="settings_rename_cancel">Ghairi</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Mipangilio</string>
+    <string name="settings_devices_title">Vifaa vilivyooanishwa</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">Kifaa kisichotumika kwa siku %1$d lazima kiweke PIN tena. Kiondoe ili kiulizwe sasa; kizuie ili kikataliwe kabisa.</item>
+        <item quantity="other">Kifaa kisichotumika kwa siku %1$d lazima kiweke PIN tena. Kiondoe ili kiulizwe sasa; kizuie ili kikataliwe kabisa.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Kifaa kilichooanishwa hakihitaji kuweka PIN tena. Kiondoe ili kiulizwe sasa; kizuie ili kikataliwe kabisa.</string>
+    <string name="settings_devices_empty">Hakuna kifaa kilichooanishwa. Kifaa kinachoweka PIN kinaonekana hapa.</string>
+    <string name="settings_device_remove">Ondoa</string>
+    <string name="settings_device_unnamed">Kifaa kisicho na jina</string>
+    <string name="settings_device_block">Zuia</string>
+    <string name="settings_device_unblock">Ondoa kizuizi</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Kilitumika mara ya mwisho leo</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Kilitumika mara ya mwisho siku %1$d iliyopita</item>
+        <item quantity="other">Kilitumika mara ya mwisho siku %1$d zilizopita</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN tena baada ya siku %1$d</item>
+        <item quantity="other">PIN tena baada ya siku %1$d</item>
+    </plurals>
+    <string name="settings_device_never_expires">Hakitaomba PIN tena</string>
+    <string name="settings_device_expired">Muda umeisha · lazima kiweke PIN tena</string>
+    <string name="settings_device_blocked">Kimezuiwa · kinakataliwa bila kuuliza</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Weka upya Moonie AirCast?</string>
+    <string name="settings_reset_body">Hii inafuta kila mpangilio na kusahau kila kifaa kilichooanishwa na kilichozuiwa. Kila kifaa kitahitaji PIN tena.</string>
+    <string name="settings_reset_cancel">Ghairi</string>
+    <string name="settings_reset_confirm">Weka upya</string>
+</resources>

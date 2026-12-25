@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Ezarpenak</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Hargailua</string>
+    <string name="settings_section_devices">Gailuak</string>
+    <string name="settings_section_playback">Bideoa eta audioa</string>
+    <string name="settings_section_system">Sistema</string>
+    <string name="settings_section_about">Honi buruz</string>
+    <string name="settings_intro_receiver">Telebista hau nola agertzen den, eta nork bikoiztu dezakeen pantaila bertan.</string>
+    <string name="settings_intro_devices">PINa behin sartu duten gailuak. Parekatutako gailuak soilik blokea daitezke.</string>
+    <string name="settings_intro_playback">Telebista honek gailuari zer eskaintzen dion, eta soinua irudiarekin nola lerrokatzen den.</string>
+    <string name="settings_intro_system">Hargailu hau exekutatzen den kutxa.</string>
+    <string name="settings_intro_about">Moonie AirCast software librea da.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">AirPlay izena</string>
+    <string name="settings_name_hint">Lehenespenez, telebista honen izena</string>
+    <string name="settings_access_label">Sarbidea</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Galdetu</string>
+    <string name="settings_access_open">Irekia</string>
+    <string name="settings_access_pin_hint">Gailu berri batek telebistan ageri den kodea idazten du</string>
+    <string name="settings_access_ask_hint">Telebistak gailu berri bakoitza baimentzeko eskatzen dizu</string>
+    <string name="settings_access_open_hint">Sare honetako edonork bikoiztu dezake pantaila</string>
+    <string name="settings_boot_label">Abiaraztean hasi</string>
+    <string name="settings_boot_hint">Abiarazi hargailua kutxa pizten denean</string>
+    <string name="settings_show_label">Erakutsi konektatzean</string>
+    <string name="settings_show_hint">Ekarri transmisioa aurrera gailu bat konektatzen denean</string>
+    <string name="settings_takeover_label">Konexio berriak ordezten du</string>
+    <string name="settings_takeover_on_hint">Gailu berri batek uneko transmisioa ordezten du</string>
+    <string name="settings_takeover_off_hint">Gailu berria zain geratzen da unekoa gelditu arte</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Parekatutako gailuak</string>
+    <string name="settings_paired_hint">Kendu edo blokeatu gailu bat</string>
+    <string name="settings_pairing_label">Parekatzearen iraupena</string>
+    <string name="settings_pairing_hint">Denbora horretan erabili gabeko gailuak PINa berriro sartu behar du</string>
+    <string name="settings_pairing_1">1 egun</string>
+    <string name="settings_pairing_7">7 egun</string>
+    <string name="settings_pairing_14">14 egun</string>
+    <string name="settings_pairing_30">30 egun</string>
+    <string name="settings_pairing_90">90 egun</string>
+    <string name="settings_pairing_forever">Betiko</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Bereizmena</string>
+    <string name="settings_resolution_hint">Gailuak gehienez tamaina hau bidaltzen du</string>
+    <string name="settings_resolution_match">Pantailaren berdina</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Fotograma-abiadura</string>
+    <string name="settings_fps_hint">Gailuak segundoko bidal ditzakeen fotogramak</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Irudi hobea bit-tasa berean, kutxak deskodetzen badu</string>
+    <string name="settings_border_label">Pantailaren ertza</string>
+    <string name="settings_border_hint">Telebistak ertzak mozten baditu, irudia txikitzen du</string>
+    <string name="settings_border_value">%%%1$s</string>
+    <string name="settings_sync_label">A/V sinkronizazioa</string>
+    <string name="settings_sync_later_hint">Soinua irudia baino %1$d ms beranduago</string>
+    <string name="settings_sync_earlier_hint">Irudia soinua baino %1$d ms beranduago</string>
+    <string name="settings_sync_zero_hint">Irudia eta soinua batera</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Erakutsi azala</string>
+    <string name="settings_cover_hint">Erakutsi albumaren azala gailu batek audioa soilik erreproduzitzen duenean</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Sarea</string>
+    <string name="settings_network_hint">Zure gailuek erabiltzen duten helbidea</string>
+    <string name="settings_network_none">Sarerik ez</string>
+    <string name="settings_nerd_label">Nerd modua</string>
+    <string name="settings_nerd_hint">Erakutsi transmisioaren datuak zuzenean irudiaren gainean: FPS, bit-tasa, kodeka, galerak</string>
+    <string name="settings_diagnostics_label">Diagnostikoa</string>
+    <string name="settings_diagnostics_hint">Kutxa, kodekak eta azken erregistroak, arazo baten berri emateko</string>
+    <string name="settings_reset_label">Berrezarri</string>
+    <string name="settings_reset_hint">Ezabatu ezarpen guztiak eta parekatutako gailu guztiak</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Bertsioa</string>
+    <string name="settings_version_hint">Kutxa honetan instalatutako konpilazioa</string>
+    <string name="settings_source_label">Iturburu-kodea</string>
+    <string name="settings_source_hint">Biltegirako QR kode bat irekitzen du</string>
+    <string name="settings_licence_label">Lizentzia</string>
+    <string name="settings_licence_hint">Eta barneko softwarearen lizentziak</string>
+    <string name="settings_credits_label">Kredituak</string>
+    <string name="settings_credits_hint">Aplikazio honen oinarri diren proiektuak</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Ezarpenak</string>
+    <string name="settings_rename_title">AirPlay izena</string>
+    <string name="settings_rename_body">Zure iPhone, iPad eta Mac gailuek izen hau erakusten dute Duplicar pantalla aukeran. Lehenespenez, telebista honen izena hartzen du.</string>
+    <string name="settings_rename_field">Hargailuaren izena</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Telebistaren izena: %1$s · gehienez %2$d karaktere · sistemaren teklatua irekiko da</string>
+    <string name="settings_rename_empty">Idatzi izen bat: hargailuak izena behar du AirPlay-n agertzeko</string>
+    <string name="settings_rename_too_long">Luzeegia: AirPlay-k gehienez %1$d karaktere onartzen ditu</string>
+    <string name="settings_rename_invalid">Kendu karaktere ezkutuak edo kontrol-karaktereak: AirPlay-k ezin ditu erakutsi</string>
+    <string name="settings_rename_save">Gorde</string>
+    <string name="settings_rename_use_tv">Erabili telebistaren izena</string>
+    <string name="settings_rename_cancel">Utzi</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Ezarpenak</string>
+    <string name="settings_devices_title">Parekatutako gailuak</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">%1$d egunez erabili gabeko gailuak PINa berriro sartu behar du. Kendu orain galdetzeko; blokeatu betiko baztertzeko.</item>
+        <item quantity="other">%1$d egunez erabili gabeko gailuak PINa berriro sartu behar du. Kendu orain galdetzeko; blokeatu betiko baztertzeko.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Parekatutako gailuak ez du inoiz PINa berriro sartu beharko. Kendu orain galdetzeko; blokeatu betiko baztertzeko.</string>
+    <string name="settings_devices_empty">Ez dago parekatutako gailurik. PINa sartzen duen gailua hemen agertuko da.</string>
+    <string name="settings_device_remove">Kendu</string>
+    <string name="settings_device_unnamed">Izenik gabeko gailua</string>
+    <string name="settings_device_block">Blokeatu</string>
+    <string name="settings_device_unblock">Desblokeatu</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Azken erabilera: gaur</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Azken erabilera: duela %1$d egun</item>
+        <item quantity="other">Azken erabilera: duela %1$d egun</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PINa berriro %1$d egun barru</item>
+        <item quantity="other">PINa berriro %1$d egun barru</item>
+    </plurals>
+    <string name="settings_device_never_expires">Ez du PINa berriro eskatuko</string>
+    <string name="settings_device_expired">Iraungita · PINa berriro sartu behar du</string>
+    <string name="settings_device_blocked">Blokeatuta · galdetu gabe baztertzen da</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Moonie AirCast berrezarri?</string>
+    <string name="settings_reset_body">Ezarpen guztiak ezabatuko dira, eta parekatutako eta blokeatutako gailu guztiak ahaztu. Gailu bakoitzak PINa berriro beharko du.</string>
+    <string name="settings_reset_cancel">Utzi</string>
+    <string name="settings_reset_confirm">Berrezarri</string>
+</resources>

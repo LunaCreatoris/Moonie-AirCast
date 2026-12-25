@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the optional update check: the first-start question, its settings rows, the Home sign and the new version's screen. -->
+<resources>
+    <!-- The question asked once, over Home, before any check. -->
+    <string name="update_question_title">Awtomatikong tingnan kung may update?</string>
+    <string name="update_question_body">Puwedeng magtanong ang Moonie AirCast sa GitHub isang beses sa isang araw kung may nailathalang mas bagong bersyon. Ang numero ng bersyon lang nito ang ipinapadala nito, at hindi ito kailanman nagda-download o nag-i-install ng kahit ano. Mababago ninyo ang pasyang ito sa mga setting anumang oras.</string>
+    <string name="update_question_yes">Awtomatikong tingnan</string>
+    <string name="update_question_no">Huwag tingnan</string>
+
+    <!-- Settings, About section. -->
+    <string name="settings_update_label">Awtomatikong tingnan kung may update</string>
+    <string name="settings_update_on_hint">Nagtatanong sa GitHub isang beses sa isang araw, numero ng bersyon lang ang ipinapadala</string>
+    <string name="settings_update_off_hint">Hindi kusang kumokonekta sa GitHub ang app</string>
+    <string name="settings_check_label">Tingnan ngayon</string>
+    <string name="settings_check_hint">Tanungin ang GitHub ngayon kung may nailathalang mas bagong bersyon</string>
+    <string name="settings_check_checking">Tinitingnan kung may mas bagong bersyon…</string>
+    <string name="settings_check_newer">Available na ang bersyon %1$s</string>
+    <string name="settings_check_latest">Ito na ang pinakabagong bersyon</string>
+    <string name="settings_check_failed">Hindi natuloy ang pagtingin; pakisubukan ulit mamaya</string>
+    <string name="settings_new_version_label">Bagong bersyon</string>
+    <string name="settings_new_version_hint">Tingnan kung saan ito makukuha</string>
+
+    <!-- The Home sign and the new version's screen. -->
+    <string name="update_available">Available na ang bersyon %1$s</string>
+    <string name="update_release_body">I-scan ang code gamit ang phone, o i-type ang address sa ibang device, para makita kung ano ang bago at kung paano ito i-install. Hindi kailanman nagda-download o nag-i-install ng kahit ano ang app.</string>
+    <string name="update_release_qr">QR code ng %1$s</string>
+    <string name="update_release_done">Tapos na</string>
+</resources>

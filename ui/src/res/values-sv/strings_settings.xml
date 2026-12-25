@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Inställningar</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Mottagare</string>
+    <string name="settings_section_devices">Enheter</string>
+    <string name="settings_section_playback">Video och ljud</string>
+    <string name="settings_section_system">System</string>
+    <string name="settings_section_about">Om</string>
+    <string name="settings_intro_receiver">Hur den här tv:n syns, och vem som kan dubblera till den.</string>
+    <string name="settings_intro_devices">Enheter som har angett PIN-koden en gång. Bara en parkopplad enhet kan blockeras.</string>
+    <string name="settings_intro_playback">Vad tv:n erbjuder enheten, och hur ljudet synkas med bilden.</string>
+    <string name="settings_intro_system">Boxen som mottagaren körs på.</string>
+    <string name="settings_intro_about">Moonie AirCast är fri programvara.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Namn i AirPlay</string>
+    <string name="settings_name_hint">Standard: tv:ns namn</string>
+    <string name="settings_access_label">Åtkomst</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Fråga</string>
+    <string name="settings_access_open">Öppen</string>
+    <string name="settings_access_pin_hint">En ny enhet anger koden som visas på tv:n</string>
+    <string name="settings_access_ask_hint">Tv:n ber dig godkänna varje ny enhet</string>
+    <string name="settings_access_open_hint">Alla i nätverket kan dubblera</string>
+    <string name="settings_boot_label">Starta vid påslag</string>
+    <string name="settings_boot_hint">Starta mottagaren när boxen slås på</string>
+    <string name="settings_show_label">Visa vid anslutning</string>
+    <string name="settings_show_hint">Visa strömmen direkt när en enhet ansluter</string>
+    <string name="settings_takeover_label">Ny anslutning tar över</string>
+    <string name="settings_takeover_on_hint">En ny enhet ersätter den som strömmar</string>
+    <string name="settings_takeover_off_hint">En ny enhet väntar tills den aktuella slutar</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Parkopplade enheter</string>
+    <string name="settings_paired_hint">Ta bort eller blockera en enhet</string>
+    <string name="settings_pairing_label">Parkoppling gäller</string>
+    <string name="settings_pairing_hint">En enhet som inte använts så länge måste ange PIN-koden igen</string>
+    <string name="settings_pairing_1">1 dag</string>
+    <string name="settings_pairing_7">7 dagar</string>
+    <string name="settings_pairing_14">14 dagar</string>
+    <string name="settings_pairing_30">30 dagar</string>
+    <string name="settings_pairing_90">90 dagar</string>
+    <string name="settings_pairing_forever">För alltid</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Upplösning</string>
+    <string name="settings_resolution_hint">Enheten skickar högst denna storlek</string>
+    <string name="settings_resolution_match">Som skärmen</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Bildfrekvens</string>
+    <string name="settings_fps_hint">Bilder per sekund som enheten får skicka</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Bättre bild vid samma bithastighet, om boxen kan avkoda den</string>
+    <string name="settings_border_label">Skärmkant</string>
+    <string name="settings_border_hint">Krymper bilden när tv:n beskär kanterna</string>
+    <string name="settings_border_value">%1$s&#160;%%</string>
+    <string name="settings_sync_label">A/V-synk</string>
+    <string name="settings_sync_later_hint">Ljudet spelas %1$d ms efter bilden</string>
+    <string name="settings_sync_earlier_hint">Bilden visas %1$d ms efter ljudet</string>
+    <string name="settings_sync_zero_hint">Bild och ljud spelas samtidigt</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Visa skivomslag</string>
+    <string name="settings_cover_hint">Visa albumomslaget när en enhet bara spelar ljud</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Nätverk</string>
+    <string name="settings_network_hint">Adressen som dina enheter når</string>
+    <string name="settings_network_none">Inget nätverk</string>
+    <string name="settings_nerd_label">Nördläge</string>
+    <string name="settings_nerd_hint">Visa live-statistik över bilden: FPS, bithastighet, kodek, tapp</string>
+    <string name="settings_diagnostics_label">Diagnostik</string>
+    <string name="settings_diagnostics_hint">Box, kodekar och senaste loggar, för att rapportera ett problem</string>
+    <string name="settings_reset_label">Återställ</string>
+    <string name="settings_reset_hint">Radera alla inställningar och alla parkopplade enheter</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Version</string>
+    <string name="settings_version_hint">Versionen som är installerad på boxen</string>
+    <string name="settings_source_label">Källkod</string>
+    <string name="settings_source_hint">Öppnar en QR-kod till kodförrådet</string>
+    <string name="settings_licence_label">Licens</string>
+    <string name="settings_licence_hint">Och licenserna för medföljande programvara</string>
+    <string name="settings_credits_label">Tack till</string>
+    <string name="settings_credits_hint">Projekten som appen bygger på</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Inställningar</string>
+    <string name="settings_rename_title">Namn i AirPlay</string>
+    <string name="settings_rename_body">Det här namnet visar din iPhone, iPad och Mac under Skärmdubblering. Som standard följer det tv:ns namn.</string>
+    <string name="settings_rename_field">Mottagarens namn</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Tv:ns namn: %1$s · upp till %2$d tecken · systemets tangentbord öppnas</string>
+    <string name="settings_rename_empty">Ange ett namn: mottagaren behöver ett för att synas i AirPlay</string>
+    <string name="settings_rename_too_long">För långt: AirPlay tillåter högst %1$d tecken</string>
+    <string name="settings_rename_invalid">Ta bort dolda tecken och kontrolltecken: AirPlay kan inte visa dem</string>
+    <string name="settings_rename_save">Spara</string>
+    <string name="settings_rename_use_tv">Använd tv:ns namn</string>
+    <string name="settings_rename_cancel">Avbryt</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Inställningar</string>
+    <string name="settings_devices_title">Parkopplade enheter</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">En enhet som inte använts på %1$d dag måste ange PIN-koden igen. Ta bort den för att fråga nu; blockera den för att neka den för gott.</item>
+        <item quantity="other">En enhet som inte använts på %1$d dagar måste ange PIN-koden igen. Ta bort den för att fråga nu; blockera den för att neka den för gott.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">En parkopplad enhet behöver aldrig ange PIN-koden igen. Ta bort den för att fråga nu; blockera den för att neka den för gott.</string>
+    <string name="settings_devices_empty">Ingen parkopplad enhet. En enhet som anger PIN-koden visas här.</string>
+    <string name="settings_device_remove">Ta bort</string>
+    <string name="settings_device_unnamed">Namnlös enhet</string>
+    <string name="settings_device_block">Blockera</string>
+    <string name="settings_device_unblock">Avblockera</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Senast använd i dag</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Senast använd för %1$d dag sedan</item>
+        <item quantity="other">Senast använd för %1$d dagar sedan</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN igen om %1$d dag</item>
+        <item quantity="other">PIN igen om %1$d dagar</item>
+    </plurals>
+    <string name="settings_device_never_expires">Frågar aldrig efter PIN-koden igen</string>
+    <string name="settings_device_expired">Har gått ut · måste ange PIN-koden igen</string>
+    <string name="settings_device_blocked">Blockerad · nekas utan att fråga</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Återställa Moonie AirCast?</string>
+    <string name="settings_reset_body">Det här raderar alla inställningar och glömmer alla parkopplade och blockerade enheter. Varje enhet behöver PIN-koden igen.</string>
+    <string name="settings_reset_cancel">Avbryt</string>
+    <string name="settings_reset_confirm">Återställ</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moonie AirCast</string>
+    <string name="notification_channel">Mottagare</string>
+    <string name="notification_title">AirPlay-mottagaren är på</string>
+    <string name="notification_text">Väntar på en enhet i nätverket</string>
+</resources>

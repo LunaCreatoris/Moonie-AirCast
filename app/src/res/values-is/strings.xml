@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moonie AirCast</string>
+    <string name="notification_channel">Móttakari</string>
+    <string name="notification_title">AirPlay-móttakari í gangi</string>
+    <string name="notification_text">Bíður eftir tæki á netinu</string>
+</resources>

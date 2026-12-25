@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Stillingar</string>
+    <string name="info_back_licence">Leyfi</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Greining</string>
+    <string name="info_diagnostics_app">Forrit</string>
+    <string name="info_diagnostics_box">Vélbúnaður</string>
+    <string name="info_diagnostics_network">Net</string>
+    <string name="info_diagnostics_discovery">Uppgötvun</string>
+    <string name="info_diagnostics_overlay">Yfirlag</string>
+    <string name="info_diagnostics_pair">%1$s \u00b7 %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">Óþekkt</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">Wi-Fi</string>
+    <string name="info_diagnostics_no_network">Ekkert net</string>
+    <string name="info_diagnostics_announced">Sýnilegt á netinu</string>
+    <string name="info_diagnostics_no_multicast">Sýnilegt, fjölvarpslás vantar</string>
+    <string name="info_diagnostics_not_announced">Ekki sýnilegt</string>
+    <string name="info_diagnostics_overlay_granted">Leyft</string>
+    <string name="info_diagnostics_overlay_missing">Ekki leyft</string>
+    <string name="info_diagnostics_decoders">Afkóðarar í þessu tæki</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">hw</string>
+    <string name="info_diagnostics_sw">sw</string>
+    <string name="info_diagnostics_bundled">innbyggt</string>
+    <string name="info_diagnostics_no_decoder">Enginn afkóðari fannst</string>
+    <string name="info_diagnostics_logs">Nýleg atvikaskrá</string>
+    <string name="info_diagnostics_logs_hint">Nýjast neðst \u00b7 upp/niður til að fletta</string>
+    <string name="info_diagnostics_no_logs">Ekkert skráð enn.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Frumkóði</string>
+    <string name="info_source_body">Skannaðu með símanum til að opna kóðasafnið. Allt sem þetta forrit keyrir er þar.</string>
+    <string name="info_source_qr">QR-kóði á %1$s</string>
+    <string name="info_source_done">Lokið</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Leyfi</string>
+    <string name="info_licence_free">Moonie AirCast er frjáls hugbúnaður. Þú mátt nota hann, rannsaka, deila honum og breyta honum. Ef þú deilir breyttri útgáfu verður hún að vera undir sama leyfi, ásamt frumkóðanum.</string>
+    <string name="info_licence_warranty">Honum fylgir engin ábyrgð.</string>
+    <string name="info_licence_read_full">Lesa allan textann</string>
+    <string name="info_licence_bundled">Innbyggður hugbúnaður</string>
+    <string name="info_licence_component">Hluti</string>
+    <string name="info_licence_licence">Leyfi</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Þakkir</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Gert af Luna Creatoris</string>
+    <string name="info_credits_intro">Opinn AirPlay-móttakari fyrir Android TV, byggður á verkum fólksins sem talið er upp hér.</string>
+    <string name="info_credits_built_on">Byggt á</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">AirPlay-samskiptareglan, pörun og PIN. FDH2 og fleiri; antimof hóf verkið.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">Verkefnin sem UxPlay spratt upp úr.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Dulritun, Apple-eiginleikalistar, Apple Lossless-hljóð og HTTP-þáttun.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Tákn forritsins.</string>
+    <string name="info_credits_fonts_body">Leturgerðir, undir SIL Open Font License.</string>
+    <string name="info_credits_moon_body">Ljósmyndin af tunglinu í bakgrunni heimaskjásins.</string>
+</resources>

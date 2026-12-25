@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Einstellungen</string>
+    <string name="info_back_licence">Lizenz</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Diagnose</string>
+    <string name="info_diagnostics_app">App</string>
+    <string name="info_diagnostics_box">Box</string>
+    <string name="info_diagnostics_network">Netzwerk</string>
+    <string name="info_diagnostics_discovery">Erkennung</string>
+    <string name="info_diagnostics_overlay">Overlay</string>
+    <string name="info_diagnostics_pair">%1$s · %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">Unbekannt</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">WLAN</string>
+    <string name="info_diagnostics_no_network">Kein Netzwerk</string>
+    <string name="info_diagnostics_announced">Im Netzwerk sichtbar</string>
+    <string name="info_diagnostics_no_multicast">Sichtbar, Multicast-Lock fehlt</string>
+    <string name="info_diagnostics_not_announced">Nicht sichtbar</string>
+    <string name="info_diagnostics_overlay_granted">Erteilt</string>
+    <string name="info_diagnostics_overlay_missing">Nicht erteilt</string>
+    <string name="info_diagnostics_decoders">Decoder dieser Box</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">hw</string>
+    <string name="info_diagnostics_sw">sw</string>
+    <string name="info_diagnostics_bundled">mitgeliefert</string>
+    <string name="info_diagnostics_no_decoder">Kein Decoder gefunden</string>
+    <string name="info_diagnostics_logs">Letzte Protokolle</string>
+    <string name="info_diagnostics_logs_hint">Neueste zuletzt · hoch/runter zum Scrollen</string>
+    <string name="info_diagnostics_no_logs">Noch nichts protokolliert.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Quellcode</string>
+    <string name="info_source_body">Scannen Sie mit Ihrem Handy, um das Repository zu öffnen. Alles, was diese App ausführt, steht darin.</string>
+    <string name="info_source_qr">QR-Code zu %1$s</string>
+    <string name="info_source_done">Fertig</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Lizenz</string>
+    <string name="info_licence_free">Moonie AirCast ist freie Software. Sie dürfen sie nutzen, untersuchen, teilen und ändern. Teilen Sie eine geänderte Version, muss sie unter derselben Lizenz bleiben, mit ihrem Quellcode.</string>
+    <string name="info_licence_warranty">Es besteht keine Gewährleistung.</string>
+    <string name="info_licence_read_full">Volltext lesen</string>
+    <string name="info_licence_bundled">Mitgelieferte Software</string>
+    <string name="info_licence_component">Komponente</string>
+    <string name="info_licence_licence">Lizenz</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Credits</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Von Luna Creatoris</string>
+    <string name="info_credits_intro">Ein offener AirPlay-Empfänger für Android TV, aufgebaut auf der Arbeit der hier genannten Menschen.</string>
+    <string name="info_credits_built_on">Basiert auf</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">Das AirPlay-Protokoll, Kopplung und PIN. FDH2 und Mitwirkende; begonnen von antimof.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">Die Projekte, aus denen UxPlay entstand.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Kryptografie, Apple-Property-Lists, Apple-Lossless-Audio und HTTP-Parsing.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Die Symbole der App.</string>
+    <string name="info_credits_fonts_body">Schriften, unter der SIL Open Font License.</string>
+    <string name="info_credits_moon_body">Das Mondfoto hinter dem Startbildschirm.</string>
+</resources>

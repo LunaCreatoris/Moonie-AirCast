@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Cilësimet</string>
+    <string name="info_back_licence">Licenca</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Diagnostikimi</string>
+    <string name="info_diagnostics_app">Aplikacioni</string>
+    <string name="info_diagnostics_box">Kutia</string>
+    <string name="info_diagnostics_network">Rrjeti</string>
+    <string name="info_diagnostics_discovery">Zbulimi</string>
+    <string name="info_diagnostics_overlay">Mbivendosja</string>
+    <string name="info_diagnostics_pair">%1$s · %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">E panjohur</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">Wi-Fi</string>
+    <string name="info_diagnostics_no_network">Pa rrjet</string>
+    <string name="info_diagnostics_announced">I shpallur në rrjet</string>
+    <string name="info_diagnostics_no_multicast">I shpallur, mungon bllokimi multicast</string>
+    <string name="info_diagnostics_not_announced">I pashpallur</string>
+    <string name="info_diagnostics_overlay_granted">E lejuar</string>
+    <string name="info_diagnostics_overlay_missing">E palejuar</string>
+    <string name="info_diagnostics_decoders">Dekoduesit në këtë kuti</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">hw</string>
+    <string name="info_diagnostics_sw">sw</string>
+    <string name="info_diagnostics_bundled">i përfshirë</string>
+    <string name="info_diagnostics_no_decoder">Nuk u gjet asnjë dekodues</string>
+    <string name="info_diagnostics_logs">Regjistrat e fundit</string>
+    <string name="info_diagnostics_logs_hint">Më të rejat në fund · lart/poshtë për të lëvizur</string>
+    <string name="info_diagnostics_no_logs">Ende asgjë e regjistruar.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Kodi burimor</string>
+    <string name="info_source_body">Skanojeni me telefonin për të hapur depon. Gjithçka që ekzekuton ky aplikacion është aty.</string>
+    <string name="info_source_qr">Kod QR për %1$s</string>
+    <string name="info_source_done">Gati</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Licenca</string>
+    <string name="info_licence_free">Moonie AirCast është softuer i lirë. Mund ta përdorni, ta studioni, ta ndani dhe ta ndryshoni. Nëse ndani një version të ndryshuar, ai duhet të mbetet nën të njëjtën licencë, me kodin e tij burimor.</string>
+    <string name="info_licence_warranty">Vjen pa asnjë garanci.</string>
+    <string name="info_licence_read_full">Lexoni tekstin e plotë</string>
+    <string name="info_licence_bundled">Softuer i përfshirë</string>
+    <string name="info_licence_component">Komponenti</string>
+    <string name="info_licence_licence">Licenca</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Kreditë</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Krijuar nga Luna Creatoris</string>
+    <string name="info_credits_intro">Një marrës AirPlay i hapur për Android TV, i ndërtuar mbi punën e njerëzve të renditur këtu.</string>
+    <string name="info_credits_built_on">Ndërtuar mbi</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">Protokolli AirPlay, çiftimi dhe PIN-i. FDH2 dhe kontribuesit; nisur nga antimof.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">Projektet nga të cilat lindi UxPlay.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Kriptografia, listat e vetive të Apple, audioja Apple Lossless dhe analiza e HTTP-së.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Ikonat e aplikacionit.</string>
+    <string name="info_credits_fonts_body">Shkronjat, nën licencën SIL Open Font License.</string>
+    <string name="info_credits_moon_body">Fotografia e Hënës në sfondin e ekranit kryesor.</string>
+</resources>

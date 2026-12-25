@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Instellings</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Ontvanger</string>
+    <string name="settings_section_devices">Toestelle</string>
+    <string name="settings_section_playback">Video en klank</string>
+    <string name="settings_section_system">Stelsel</string>
+    <string name="settings_section_about">Meer oor</string>
+    <string name="settings_intro_receiver">Hoe hierdie TV verskyn, en wie daarna kan weerspieël.</string>
+    <string name="settings_intro_devices">Toestelle wat die PIN een keer ingevoer het. Net \'n gekoppelde toestel kan geblokkeer word.</string>
+    <string name="settings_intro_playback">Wat hierdie TV aan die toestel bied, en hoe klank by die beeld aansluit.</string>
+    <string name="settings_intro_system">Die kassie waarop hierdie ontvanger loop.</string>
+    <string name="settings_intro_about">Moonie AirCast is vrye sagteware.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Naam in AirPlay</string>
+    <string name="settings_name_hint">Standaard die naam van hierdie TV</string>
+    <string name="settings_access_label">Toegang</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Vra</string>
+    <string name="settings_access_open">Oop</string>
+    <string name="settings_access_pin_hint">\'n Nuwe toestel tik die kode op die TV in</string>
+    <string name="settings_access_ask_hint">Die TV vra u om elke nuwe toestel toe te laat</string>
+    <string name="settings_access_open_hint">Enigiemand op hierdie netwerk kan weerspieël</string>
+    <string name="settings_boot_label">Begin by aanskakel</string>
+    <string name="settings_boot_hint">Begin die ontvanger wanneer die kassie aanskakel</string>
+    <string name="settings_show_label">Wys by koppel</string>
+    <string name="settings_show_hint">Bring die stroom na vore wanneer \'n toestel koppel</string>
+    <string name="settings_takeover_label">Nuwe verbinding neem oor</string>
+    <string name="settings_takeover_on_hint">\'n Nuwe toestel vervang die een wat stroom</string>
+    <string name="settings_takeover_off_hint">\'n Nuwe toestel wag tot die huidige een stop</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Gekoppelde toestelle</string>
+    <string name="settings_paired_hint">Verwyder of blokkeer \'n toestel</string>
+    <string name="settings_pairing_label">Koppeling duur</string>
+    <string name="settings_pairing_hint">\'n Toestel wat so lank ongebruik is, moet die PIN weer invoer</string>
+    <string name="settings_pairing_1">1 dag</string>
+    <string name="settings_pairing_7">7 dae</string>
+    <string name="settings_pairing_14">14 dae</string>
+    <string name="settings_pairing_30">30 dae</string>
+    <string name="settings_pairing_90">90 dae</string>
+    <string name="settings_pairing_forever">Altyd</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Resolusie</string>
+    <string name="settings_resolution_hint">Die toestel stuur hoogstens hierdie grootte</string>
+    <string name="settings_resolution_match">Pas by skerm</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Raamtempo</string>
+    <string name="settings_fps_hint">Rame per sekonde wat die toestel mag stuur</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Beter beeld teen dieselfde bistempo, as die kassie dit dekodeer</string>
+    <string name="settings_border_label">Skermrand</string>
+    <string name="settings_border_hint">Krimp die beeld as die TV sy rande afsny</string>
+    <string name="settings_border_value">%1$s%%</string>
+    <string name="settings_sync_label">A/V-sinchronisasie</string>
+    <string name="settings_sync_later_hint">Klank speel %1$d ms na die beeld</string>
+    <string name="settings_sync_earlier_hint">Beeld verskyn %1$d ms na die klank</string>
+    <string name="settings_sync_zero_hint">Beeld en klank speel saam</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Wys omslagkuns</string>
+    <string name="settings_cover_hint">Wys die albumomslag terwyl \'n toestel net klank speel</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Netwerk</string>
+    <string name="settings_network_hint">Die adres wat u toestelle bereik</string>
+    <string name="settings_network_none">Geen netwerk</string>
+    <string name="settings_nerd_label">Nerd-modus</string>
+    <string name="settings_nerd_hint">Wys regstreekse stroomstatistiek oor die beeld: FPS, bistempo, kodek, verlore rame</string>
+    <string name="settings_diagnostics_label">Diagnostiek</string>
+    <string name="settings_diagnostics_hint">Kassie, kodeks en onlangse logs, om \'n probleem aan te meld</string>
+    <string name="settings_reset_label">Stel terug</string>
+    <string name="settings_reset_hint">Vee elke instelling en elke gekoppelde toestel uit</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Weergawe</string>
+    <string name="settings_version_hint">Die bou wat op hierdie kassie geïnstalleer is</string>
+    <string name="settings_source_label">Bronkode</string>
+    <string name="settings_source_hint">Maak \'n QR-kode na die bewaarplek oop</string>
+    <string name="settings_licence_label">Lisensie</string>
+    <string name="settings_licence_hint">En die lisensies van ingeboude sagteware</string>
+    <string name="settings_credits_label">Erkennings</string>
+    <string name="settings_credits_hint">Die projekte waarop hierdie toep gebou is</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Instellings</string>
+    <string name="settings_rename_title">Naam in AirPlay</string>
+    <string name="settings_rename_body">Dit is die naam wat u iPhone, iPad en Mac in Screen Mirroring wys. Standaard volg dit die naam van hierdie TV.</string>
+    <string name="settings_rename_field">Naam van ontvanger</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">TV-naam: %1$s · tot %2$d karakters · die stelselsleutelbord maak oop</string>
+    <string name="settings_rename_empty">Tik \'n naam: die ontvanger het een nodig om in AirPlay te verskyn</string>
+    <string name="settings_rename_too_long">Te lank: AirPlay neem tot %1$d karakters</string>
+    <string name="settings_rename_invalid">Verwyder die versteekte of beheerkarakters: AirPlay kan hulle nie wys nie</string>
+    <string name="settings_rename_save">Stoor</string>
+    <string name="settings_rename_use_tv">Gebruik die TV se naam</string>
+    <string name="settings_rename_cancel">Kanselleer</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Instellings</string>
+    <string name="settings_devices_title">Gekoppelde toestelle</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">\'n Toestel wat %1$d dag ongebruik is, moet die PIN weer invoer. Verwyder dit om nou te vra; blokkeer dit om dit vir altyd te weier.</item>
+        <item quantity="other">\'n Toestel wat %1$d dae ongebruik is, moet die PIN weer invoer. Verwyder dit om nou te vra; blokkeer dit om dit vir altyd te weier.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">\'n Gekoppelde toestel hoef nooit weer die PIN in te voer nie. Verwyder dit om nou te vra; blokkeer dit om dit vir altyd te weier.</string>
+    <string name="settings_devices_empty">Geen gekoppelde toestel nie. \'n Toestel wat die PIN invoer, verskyn hier.</string>
+    <string name="settings_device_remove">Verwyder</string>
+    <string name="settings_device_unnamed">Naamlose toestel</string>
+    <string name="settings_device_block">Blokkeer</string>
+    <string name="settings_device_unblock">Deblokkeer</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Laas vandag gebruik</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Laas %1$d dag gelede gebruik</item>
+        <item quantity="other">Laas %1$d dae gelede gebruik</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN weer oor %1$d dag</item>
+        <item quantity="other">PIN weer oor %1$d dae</item>
+    </plurals>
+    <string name="settings_device_never_expires">Vra nooit weer vir die PIN nie</string>
+    <string name="settings_device_expired">Verval · moet die PIN weer invoer</string>
+    <string name="settings_device_blocked">Geblokkeer · sonder vra geweier</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Moonie AirCast terugstel?</string>
+    <string name="settings_reset_body">Dit vee elke instelling uit en vergeet elke gekoppelde en geblokkeerde toestel. Elke toestel sal weer die PIN nodig hê.</string>
+    <string name="settings_reset_cancel">Kanselleer</string>
+    <string name="settings_reset_confirm">Stel terug</string>
+</resources>

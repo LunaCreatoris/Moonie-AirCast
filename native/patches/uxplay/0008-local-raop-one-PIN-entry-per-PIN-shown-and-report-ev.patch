@@ -1,0 +1,56 @@
+From 6eb0b232fc10d9a40e801111d297d20a9bbc223e Mon Sep 17 00:00:00 2001
+From: CestMoiRoma <80180703+CestMoiRoma@users.noreply.github.com>
+Date: Wed, 16 Dec 2026 01:47:23 +0100
+Subject: [PATCH] local: raop: one PIN entry per PIN shown, and report every
+ wrong one
+
+lib/ forgot its PIN after a pair-setup-pin step 1 only when it had drawn the PIN itself (below 10000). A PIN
+given through raop_set_plist("pin", 10000 + code) stayed, so one code on screen took any number of guesses,
+and a wrong proof reached no callback: nothing could count wrong entries or brake them.
+
+Step 1 now always takes the PIN away, so each PIN shown allows one step 1 and one proof (patch 0006); the next
+try needs a new pair-pin-start. A proof checked and found wrong calls the new pin_entry_failed callback.
+---
+ lib/raop.h          | 2 ++
+ lib/raop_handlers.h | 8 +++++---
+ 2 files changed, 7 insertions(+), 3 deletions(-)
+
+diff --git a/lib/raop.h b/lib/raop.h
+index d654d0f..87aaa11 100644
+--- a/lib/raop.h
++++ b/lib/raop.h
+@@ -110,6 +110,8 @@ struct raop_callbacks_s {
+     void  (*on_video_stop) (void *cls);
+     void  (*on_video_acquire_playback_info) (void *cls, playback_info_t *playback_video);
+     float  (*on_video_playlist_remove) (void *cls);
++    /* a pair-setup-pin proof was checked and was wrong (one call per wrong PIN entered) */
++    void  (*pin_entry_failed) (void *cls);
+ };
+ 
+ typedef struct raop_callbacks_s raop_callbacks_t;
+diff --git a/lib/raop_handlers.h b/lib/raop_handlers.h
+index 7026705..b55bce5 100644
+--- a/lib/raop_handlers.h
++++ b/lib/raop_handlers.h
+@@ -334,9 +334,8 @@ raop_handler_pairsetup_pin(raop_conn_t *conn,
+         plist_get_string_val(req_user_node, &user);
+         logger_log(raop->logger, LOGGER_INFO, "pair-setup-pin:  device_id = %s", user);
+         snprintf(pin, 6, "%04u", raop->pin % 10000);
+-        if (raop->pin < 10000) {
+-            raop->pin = 0;
+-        }
++        /* one step 1, so one proof, per PIN shown, whoever chose it: the next try needs a new pair-pin-start */
++        raop->pin = 0;
+         int ret = srp_new_user(conn->session, raop->pairing, (const char *) user,
+                                (const char *) pin, &salt, &len_salt, &pk, &len_pk);
+         plist_mem_free(user);
+@@ -387,6 +386,9 @@ raop_handler_pairsetup_pin(raop_conn_t *conn,
+         }
+         if (ret < 0) {
+             logger_log(raop->logger, LOGGER_ERR, "Client Authentication Failure (client proof not validated)");
++            if (raop->callbacks.pin_entry_failed) {
++                raop->callbacks.pin_entry_failed(raop->callbacks.cls);
++            }
+             goto authentication_failed;
+         }
+         if (logger_debug) {

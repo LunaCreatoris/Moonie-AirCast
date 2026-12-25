@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the optional update check: the first-start question, its settings rows, the Home sign and the new version's screen. -->
+<resources>
+    <!-- The question asked once, over Home, before any check. -->
+    <string name="update_question_title">Check for updates automatically?</string>
+    <string name="update_question_body">Moonie AirCast can ask GitHub once a day whether a newer version is published. It sends only its version number, and it never downloads or installs anything. You can change this choice in the settings at any time.</string>
+    <string name="update_question_yes">Check automatically</string>
+    <string name="update_question_no">Do not check</string>
+
+    <!-- Settings, About section. -->
+    <string name="settings_update_label">Check for updates automatically</string>
+    <string name="settings_update_on_hint">Asks GitHub once a day, sending only the version number</string>
+    <string name="settings_update_off_hint">The app does not contact GitHub on its own</string>
+    <string name="settings_check_label">Check now</string>
+    <string name="settings_check_hint">Ask GitHub now whether a newer version is published</string>
+    <string name="settings_check_checking">Checking for a newer version…</string>
+    <string name="settings_check_newer">Version %1$s is available</string>
+    <string name="settings_check_latest">This is the latest version</string>
+    <string name="settings_check_failed">The check failed; try again later</string>
+    <string name="settings_new_version_label">New version</string>
+    <string name="settings_new_version_hint">See where to get it</string>
+
+    <!-- The Home sign and the new version's screen. -->
+    <string name="update_available">Version %1$s is available</string>
+    <string name="update_release_body">Scan the code with a phone, or type the address on another device, to see what it brings and how to install it. The app never downloads or installs anything.</string>
+    <string name="update_release_qr">QR code of %1$s</string>
+    <string name="update_release_done">Done</string>
+</resources>

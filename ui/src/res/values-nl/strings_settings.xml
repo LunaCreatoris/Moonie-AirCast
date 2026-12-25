@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Instellingen</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Ontvanger</string>
+    <string name="settings_section_devices">Apparaten</string>
+    <string name="settings_section_playback">Beeld en geluid</string>
+    <string name="settings_section_system">Systeem</string>
+    <string name="settings_section_about">Over</string>
+    <string name="settings_intro_receiver">Hoe deze tv zichtbaar is, en wie ernaar mag spiegelen.</string>
+    <string name="settings_intro_devices">Apparaten die eenmaal de pincode hebben ingevoerd. Alleen een gekoppeld apparaat kan worden geblokkeerd.</string>
+    <string name="settings_intro_playback">Wat deze tv het apparaat aanbiedt, en hoe geluid en beeld gelijklopen.</string>
+    <string name="settings_intro_system">De box waarop deze ontvanger draait.</string>
+    <string name="settings_intro_about">Moonie AirCast is vrije software.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Naam in AirPlay</string>
+    <string name="settings_name_hint">Standaard de naam van deze tv</string>
+    <string name="settings_access_label">Toegang</string>
+    <string name="settings_access_pin">Pincode</string>
+    <string name="settings_access_ask">Vragen</string>
+    <string name="settings_access_open">Open</string>
+    <string name="settings_access_pin_hint">Een nieuw apparaat typt de code die op de tv staat</string>
+    <string name="settings_access_ask_hint">De tv vraagt u elk nieuw apparaat toe te staan</string>
+    <string name="settings_access_open_hint">Iedereen op dit netwerk kan spiegelen</string>
+    <string name="settings_boot_label">Starten bij opstarten</string>
+    <string name="settings_boot_hint">Start de ontvanger als de box aangaat</string>
+    <string name="settings_show_label">Tonen bij verbinden</string>
+    <string name="settings_show_hint">Breng de stream naar voren als een apparaat verbinding maakt</string>
+    <string name="settings_takeover_label">Nieuwe verbinding neemt over</string>
+    <string name="settings_takeover_on_hint">Een nieuw apparaat vervangt het apparaat dat nu streamt</string>
+    <string name="settings_takeover_off_hint">Een nieuw apparaat wacht tot het huidige stopt</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Gekoppelde apparaten</string>
+    <string name="settings_paired_hint">Een apparaat verwijderen of blokkeren</string>
+    <string name="settings_pairing_label">Koppeling geldig</string>
+    <string name="settings_pairing_hint">Een apparaat dat zo lang niet is gebruikt, moet de pincode opnieuw invoeren</string>
+    <string name="settings_pairing_1">1 dag</string>
+    <string name="settings_pairing_7">7 dagen</string>
+    <string name="settings_pairing_14">14 dagen</string>
+    <string name="settings_pairing_30">30 dagen</string>
+    <string name="settings_pairing_90">90 dagen</string>
+    <string name="settings_pairing_forever">Altijd</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Resolutie</string>
+    <string name="settings_resolution_hint">Het apparaat stuurt maximaal dit formaat</string>
+    <string name="settings_resolution_match">Zoals scherm</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Framerate</string>
+    <string name="settings_fps_hint">Beelden per seconde die het apparaat mag sturen</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Beter beeld bij dezelfde bitrate, als de box het kan decoderen</string>
+    <string name="settings_border_label">Schermrand</string>
+    <string name="settings_border_hint">Verkleint het beeld als de tv de randen afsnijdt</string>
+    <string name="settings_border_value">%1$s%%</string>
+    <string name="settings_sync_label">A/V-synchronisatie</string>
+    <string name="settings_sync_later_hint">Geluid komt %1$d ms na het beeld</string>
+    <string name="settings_sync_earlier_hint">Beeld komt %1$d ms na het geluid</string>
+    <string name="settings_sync_zero_hint">Beeld en geluid lopen gelijk</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Albumhoes tonen</string>
+    <string name="settings_cover_hint">Toon de albumhoes als een apparaat alleen audio afspeelt</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Netwerk</string>
+    <string name="settings_network_hint">Het adres dat uw apparaten bereiken</string>
+    <string name="settings_network_none">Geen netwerk</string>
+    <string name="settings_nerd_label">Nerdmodus</string>
+    <string name="settings_nerd_hint">Toon live streamstatistieken over het beeld: fps, bitrate, codec, drops</string>
+    <string name="settings_diagnostics_label">Diagnose</string>
+    <string name="settings_diagnostics_hint">Box, codecs en recente logs, om een probleem te melden</string>
+    <string name="settings_reset_label">Resetten</string>
+    <string name="settings_reset_hint">Wis alle instellingen en alle gekoppelde apparaten</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Versie</string>
+    <string name="settings_version_hint">De build die op deze box staat</string>
+    <string name="settings_source_label">Broncode</string>
+    <string name="settings_source_hint">Opent een QR-code naar de repository</string>
+    <string name="settings_licence_label">Licentie</string>
+    <string name="settings_licence_hint">En de licenties van meegeleverde software</string>
+    <string name="settings_credits_label">Met dank aan</string>
+    <string name="settings_credits_hint">De projecten waarop deze app is gebouwd</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Instellingen</string>
+    <string name="settings_rename_title">Naam in AirPlay</string>
+    <string name="settings_rename_body">Dit is de naam die uw iPhone, iPad en Mac tonen bij Synchrone weergave. Standaard volgt deze de naam van deze tv.</string>
+    <string name="settings_rename_field">Naam ontvanger</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Tv-naam: %1$s · max. %2$d tekens · het systeemtoetsenbord opent</string>
+    <string name="settings_rename_empty">Typ een naam: de ontvanger heeft er een nodig om in AirPlay te verschijnen</string>
+    <string name="settings_rename_too_long">Te lang: AirPlay accepteert max. %1$d tekens</string>
+    <string name="settings_rename_invalid">Verwijder de verborgen of besturingstekens: AirPlay kan ze niet tonen</string>
+    <string name="settings_rename_save">Opslaan</string>
+    <string name="settings_rename_use_tv">Naam van de tv gebruiken</string>
+    <string name="settings_rename_cancel">Annuleren</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Instellingen</string>
+    <string name="settings_devices_title">Gekoppelde apparaten</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">Een apparaat dat %1$d dag niet is gebruikt, moet de pincode opnieuw invoeren. Verwijder het om het nu te vragen; blokkeer het om het voorgoed te weigeren.</item>
+        <item quantity="other">Een apparaat dat %1$d dagen niet is gebruikt, moet de pincode opnieuw invoeren. Verwijder het om het nu te vragen; blokkeer het om het voorgoed te weigeren.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Een gekoppeld apparaat hoeft de pincode nooit opnieuw in te voeren. Verwijder het om het nu te vragen; blokkeer het om het voorgoed te weigeren.</string>
+    <string name="settings_devices_empty">Geen gekoppeld apparaat. Een apparaat dat de pincode invoert, verschijnt hier.</string>
+    <string name="settings_device_remove">Verwijderen</string>
+    <string name="settings_device_unnamed">Naamloos apparaat</string>
+    <string name="settings_device_block">Blokkeren</string>
+    <string name="settings_device_unblock">Deblokkeren</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Vandaag voor het laatst gebruikt</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">%1$d dag geleden voor het laatst gebruikt</item>
+        <item quantity="other">%1$d dagen geleden voor het laatst gebruikt</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">Pincode opnieuw over %1$d dag</item>
+        <item quantity="other">Pincode opnieuw over %1$d dagen</item>
+    </plurals>
+    <string name="settings_device_never_expires">Vraagt nooit meer om de pincode</string>
+    <string name="settings_device_expired">Verlopen · moet de pincode opnieuw invoeren</string>
+    <string name="settings_device_blocked">Geblokkeerd · geweigerd zonder te vragen</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Moonie AirCast resetten?</string>
+    <string name="settings_reset_body">Hiermee worden alle instellingen gewist en alle gekoppelde en geblokkeerde apparaten vergeten. Elk apparaat heeft dan opnieuw de pincode nodig.</string>
+    <string name="settings_reset_cancel">Annuleren</string>
+    <string name="settings_reset_confirm">Resetten</string>
+</resources>

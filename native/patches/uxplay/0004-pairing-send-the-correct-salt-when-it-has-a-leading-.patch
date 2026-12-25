@@ -1,0 +1,28 @@
+From 9c7af37f01393ce28e659a76a4bf1c5a3ae2ac0a Mon Sep 17 00:00:00 2001
+From: paydos <49252213+paydos@users.noreply.github.com>
+Date: Wed, 25 Nov 2026 15:55:22 +0000
+Subject: [PATCH] pairing: send the correct salt when it has a leading zero
+ byte
+
+srp_new_user() puts a short salt at the end of the 16-byte buffer, but
+sends the client the bytes from the start of the buffer. The client gets a
+zero byte and a truncated salt, so a correct PIN fails.
+
+Send the bytes that start at s_offset.
+---
+ lib/pairing.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/lib/pairing.c b/lib/pairing.c
+index 158d11d..151168b 100644
+--- a/lib/pairing.c
++++ b/lib/pairing.c
+@@ -550,7 +550,7 @@ srp_new_user(pairing_session_t *session, pairing_t *pairing, const char *device_
+         memset(session->srp->verifier, 0, v_offset);
+     }
+ 
+-    *salt = (char *) session->srp->salt;
++    *salt = (char *) session->srp->salt + s_offset;
+     *len_salt = len_s;
+ 
+     srp_create_server_ephemeral_key(SRP_SHA, SRP_NG,

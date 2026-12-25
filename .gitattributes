@@ -1,0 +1,13 @@
+* text=auto eol=lf
+# Binary assets and archives: never touch their bytes.
+*.png binary
+*.jpg binary
+*.webp binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.jar binary
+*.zip binary
+*.apk binary
+*.so binary
+*.a binary

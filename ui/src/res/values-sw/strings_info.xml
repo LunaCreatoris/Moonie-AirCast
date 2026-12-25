@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Mipangilio</string>
+    <string name="info_back_licence">Leseni</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Uchunguzi</string>
+    <string name="info_diagnostics_app">Programu</string>
+    <string name="info_diagnostics_box">Kisanduku</string>
+    <string name="info_diagnostics_network">Mtandao</string>
+    <string name="info_diagnostics_discovery">Ugunduzi</string>
+    <string name="info_diagnostics_overlay">Kuonyesha juu</string>
+    <string name="info_diagnostics_pair">%1$s · %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">Haijulikani</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">Wi-Fi</string>
+    <string name="info_diagnostics_no_network">Hakuna mtandao</string>
+    <string name="info_diagnostics_announced">Imetangazwa kwenye mtandao</string>
+    <string name="info_diagnostics_no_multicast">Imetangazwa, kufuli ya multicast haipo</string>
+    <string name="info_diagnostics_not_announced">Haijatangazwa</string>
+    <string name="info_diagnostics_overlay_granted">Imeruhusiwa</string>
+    <string name="info_diagnostics_overlay_missing">Haijaruhusiwa</string>
+    <string name="info_diagnostics_decoders">Visimbuzi kwenye kisanduku hiki</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">hw</string>
+    <string name="info_diagnostics_sw">sw</string>
+    <string name="info_diagnostics_bundled">imejumuishwa</string>
+    <string name="info_diagnostics_no_decoder">Hakuna kisimbuzi kilichopatikana</string>
+    <string name="info_diagnostics_logs">Kumbukumbu za karibuni</string>
+    <string name="info_diagnostics_logs_hint">Mpya zaidi mwishoni · juu/chini kusogeza</string>
+    <string name="info_diagnostics_no_logs">Bado hakuna kumbukumbu.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Msimbo chanzo</string>
+    <string name="info_source_body">Changanua kwa simu yako ili kufungua hazina. Kila kitu ambacho programu hii inaendesha kimo humo.</string>
+    <string name="info_source_qr">Msimbo wa QR wa %1$s</string>
+    <string name="info_source_done">Tayari</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Leseni</string>
+    <string name="info_licence_free">Moonie AirCast ni programu huria. Unaweza kuitumia, kuichunguza, kuishiriki na kuibadilisha. Ukishiriki toleo lililobadilishwa, lazima libaki chini ya leseni hiyo hiyo, pamoja na msimbo wake chanzo.</string>
+    <string name="info_licence_warranty">Haina dhamana yoyote.</string>
+    <string name="info_licence_read_full">Soma maandishi kamili</string>
+    <string name="info_licence_bundled">Programu zilizojumuishwa</string>
+    <string name="info_licence_component">Kipengele</string>
+    <string name="info_licence_licence">Leseni</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Shukrani</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Imetengenezwa na Luna Creatoris</string>
+    <string name="info_credits_intro">Kipokezi huria cha AirPlay kwa Android TV, kilichojengwa juu ya kazi ya watu walioorodheshwa hapa.</string>
+    <string name="info_credits_built_on">Imejengwa juu ya</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">Itifaki ya AirPlay, kuoanisha na PIN. FDH2 na wachangiaji; ilianzishwa na antimof.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">Miradi ambayo UxPlay ilitokana nayo.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Usimbaji fiche, orodha za sifa za Apple, sauti ya Apple Lossless, na uchanganuzi wa HTTP.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Aikoni za programu.</string>
+    <string name="info_credits_fonts_body">Fonti, chini ya SIL Open Font License.</string>
+    <string name="info_credits_moon_body">Picha ya Mwezi iliyo nyuma ya skrini ya kwanza.</string>
+</resources>

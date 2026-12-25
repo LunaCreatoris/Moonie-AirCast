@@ -1,0 +1,21 @@
+// Init script for scripts/gradle-verification.sh check: a task in every project that resolves the files of every
+// resolvable configuration the project declares, the ones of the release build included, so that Gradle downloads or
+// reads each artifact and, with strict verification, checks it against gradle/verification-metadata.xml. It writes
+// nothing. Configurations a plugin creates on its own, outside project.configurations (the detached one through
+// which the Android plugin loads the lint tool of the release build's lint analysis), are not seen here.
+allprojects {
+    tasks.register("aircastResolveAll") {
+        notCompatibleWithConfigurationCache("it walks the project's configurations when it runs")
+        doLast {
+            project.configurations.findAll { it.canBeResolved }.each { configuration ->
+                // External modules only: the build's own projects are not in the file, and their variants are picked
+                // by the task that uses them (asking for all of them fails on test-only configurations).
+                def view = configuration.incoming.artifactView {
+                    componentFilter { it instanceof org.gradle.api.artifacts.component.ModuleComponentIdentifier }
+                }
+                def count = view.artifacts.artifactFiles.files.size()
+                println "aircast-resolved ${project.path} ${configuration.name} ${count}"
+            }
+        }
+    }
+}

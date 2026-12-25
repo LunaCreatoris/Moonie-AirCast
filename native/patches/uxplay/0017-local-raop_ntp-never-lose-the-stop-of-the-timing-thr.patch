@@ -1,0 +1,76 @@
+From a4b39cde1a9edffebbf750a645efab1e9972ab76 Mon Sep 17 00:00:00 2001
+From: CestMoiRoma <80180703+CestMoiRoma@users.noreply.github.com>
+Date: Wed, 23 Dec 2026 00:30:00 +0100
+Subject: [PATCH] local: raop_ntp: never lose the stop of the timing thread
+
+The timing thread asks the client for its time (a 300 ms receive
+timeout), then sleeps 3 s on wait_cond. raop_ntp_stop only signalled that
+condition: a stop that came while the thread was still in its receive was
+lost, the thread slept its full 3 s, and the join in raop_ntp_stop waited
+with it, on the HTTP server's thread when a session's connection closed.
+Every connection of the receiver then went unanswered for 3 s, so any
+client allowed to SETUP could freeze it by closing at once.
+
+The stop is now a flag set under wait_mutex and checked as the wait's
+predicate (cleared again when the thread starts), so it is never lost and
+a spurious wakeup no longer ends the sleep early.
+---
+ lib/raop_ntp.c | 14 +++++++++++++-
+ 1 file changed, 13 insertions(+), 1 deletion(-)
+
+diff --git a/lib/raop_ntp.c b/lib/raop_ntp.c
+index 7da009d..71ea3c5 100644
+--- a/lib/raop_ntp.c
++++ b/lib/raop_ntp.c
+@@ -63,6 +63,7 @@ struct raop_ntp_s {
+ 
+     mutex_handle_t wait_mutex;
+     cond_handle_t wait_cond;
++    bool stop_requested; /* guarded by wait_mutex: the thread's sleep ends at once once it is set */
+ 
+     raop_ntp_data_t data[RAOP_NTP_DATA_COUNT];
+     int data_index;
+@@ -173,6 +174,7 @@ raop_ntp_t *raop_ntp_init(logger_t *logger, raop_callbacks_t *callbacks, const c
+ 
+     raop_ntp->running = 0;
+     raop_ntp->joined = 1;
++    raop_ntp->stop_requested = false;
+ 
+     uint64_t time = raop_ntp_get_local_time();
+ 
+@@ -388,7 +390,13 @@ raop_ntp_thread(void *arg)
+         MUTEX_LOCK(raop_ntp->wait_mutex);
+         clock_gettime(CLOCK_REALTIME, &wait_time);
+         wait_time.tv_sec += 3;
+-        pthread_cond_timedwait(&raop_ntp->wait_cond, &raop_ntp->wait_mutex, &wait_time);
++        /* The stop is a predicate, not only a signal: one sent before this wait began (while the time request was
++           out) is not lost, and a spurious wakeup does not end the sleep early. */
++        while (!raop_ntp->stop_requested) {
++            if (pthread_cond_timedwait(&raop_ntp->wait_cond, &raop_ntp->wait_mutex, &wait_time) == ETIMEDOUT) {
++                break;
++            }
++        }
+         MUTEX_UNLOCK(raop_ntp->wait_mutex);
+     }
+ 
+@@ -433,6 +441,9 @@ raop_ntp_start(raop_ntp_t *raop_ntp, unsigned short *timing_lport)
+     /* Create the thread and initialize running values */
+     raop_ntp->running = 1;
+     raop_ntp->joined = 0;
++    MUTEX_LOCK(raop_ntp->wait_mutex);
++    raop_ntp->stop_requested = false;
++    MUTEX_UNLOCK(raop_ntp->wait_mutex);
+     
+     THREAD_CREATE(raop_ntp->thread, raop_ntp_thread, raop_ntp);
+     MUTEX_UNLOCK(raop_ntp->run_mutex);
+@@ -456,6 +467,7 @@ raop_ntp_stop(raop_ntp_t *raop_ntp)
+     logger_log(raop_ntp->logger, LOGGER_DEBUG, "raop_ntp stopping time thread");
+ 
+     MUTEX_LOCK(raop_ntp->wait_mutex);
++    raop_ntp->stop_requested = true;
+     COND_SIGNAL(raop_ntp->wait_cond);
+     MUTEX_UNLOCK(raop_ntp->wait_mutex);
+ 
+-- 
+2.54.0
+

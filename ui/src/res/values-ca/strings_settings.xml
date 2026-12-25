@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Configuració</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Receptor</string>
+    <string name="settings_section_devices">Dispositius</string>
+    <string name="settings_section_playback">Vídeo i àudio</string>
+    <string name="settings_section_system">Sistema</string>
+    <string name="settings_section_about">Informació</string>
+    <string name="settings_intro_receiver">Com apareix aquest televisor i qui hi pot duplicar la pantalla.</string>
+    <string name="settings_intro_devices">Dispositius que ja han introduït el PIN. Només es pot bloquejar un dispositiu emparellat.</string>
+    <string name="settings_intro_playback">Què ofereix aquest televisor al dispositiu i com s\'alinea el so amb la imatge.</string>
+    <string name="settings_intro_system">L\'aparell on funciona aquest receptor.</string>
+    <string name="settings_intro_about">Moonie AirCast és programari lliure.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Nom a AirPlay</string>
+    <string name="settings_name_hint">Per defecte, el nom d’aquest televisor</string>
+    <string name="settings_access_label">Accés</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Preguntar</string>
+    <string name="settings_access_open">Obert</string>
+    <string name="settings_access_pin_hint">Un dispositiu nou escriu el codi que es mostra al televisor</string>
+    <string name="settings_access_ask_hint">El televisor demana permís per a cada dispositiu nou</string>
+    <string name="settings_access_open_hint">Qualsevol persona d\'aquesta xarxa pot duplicar la pantalla</string>
+    <string name="settings_boot_label">Iniciar en engegar</string>
+    <string name="settings_boot_hint">Inicia el receptor quan s\'engega l\'aparell</string>
+    <string name="settings_show_label">Mostrar en connectar</string>
+    <string name="settings_show_hint">Porta la transmissió al davant quan es connecta un dispositiu</string>
+    <string name="settings_takeover_label">La connexió nova té prioritat</string>
+    <string name="settings_takeover_on_hint">Un dispositiu nou substitueix el que està transmetent</string>
+    <string name="settings_takeover_off_hint">Un dispositiu nou espera que l\'actual s\'aturi</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Dispositius emparellats</string>
+    <string name="settings_paired_hint">Eliminar o bloquejar un dispositiu</string>
+    <string name="settings_pairing_label">L\'emparellament dura</string>
+    <string name="settings_pairing_hint">Un dispositiu sense ús durant aquest temps ha de tornar a introduir el PIN</string>
+    <string name="settings_pairing_1">1 dia</string>
+    <string name="settings_pairing_7">7 dies</string>
+    <string name="settings_pairing_14">14 dies</string>
+    <string name="settings_pairing_30">30 dies</string>
+    <string name="settings_pairing_90">90 dies</string>
+    <string name="settings_pairing_forever">Per sempre</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Resolució</string>
+    <string name="settings_resolution_hint">El dispositiu envia com a màxim aquesta mida</string>
+    <string name="settings_resolution_match">Igual que la pantalla</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Fotogrames per segon</string>
+    <string name="settings_fps_hint">Fotogrames per segon que pot enviar el dispositiu</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Més qualitat d\'imatge amb la mateixa taxa de bits, si l\'aparell el descodifica</string>
+    <string name="settings_border_label">Marge de la pantalla</string>
+    <string name="settings_border_hint">Redueix la imatge quan el televisor en retalla les vores</string>
+    <string name="settings_border_value">%1$s&#160;%%</string>
+    <string name="settings_sync_label">Sincronització A/V</string>
+    <string name="settings_sync_later_hint">El so sona %1$d ms després de la imatge</string>
+    <string name="settings_sync_earlier_hint">La imatge apareix %1$d ms després del so</string>
+    <string name="settings_sync_zero_hint">La imatge i el so van alhora</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Mostrar la caràtula</string>
+    <string name="settings_cover_hint">Mostra la caràtula de l\'àlbum mentre un dispositiu reprodueix només àudio</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Xarxa</string>
+    <string name="settings_network_hint">L\'adreça a què es connecten els dispositius</string>
+    <string name="settings_network_none">Sense xarxa</string>
+    <string name="settings_nerd_label">Mode nerd</string>
+    <string name="settings_nerd_hint">Mostra estadístiques en directe sobre la imatge: FPS, taxa de bits, còdec, pèrdues</string>
+    <string name="settings_diagnostics_label">Diagnòstic</string>
+    <string name="settings_diagnostics_hint">Aparell, còdecs i registres recents, per informar d\'un problema</string>
+    <string name="settings_reset_label">Restablir</string>
+    <string name="settings_reset_hint">Esborra tots els ajustos i tots els dispositius emparellats</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Versió</string>
+    <string name="settings_version_hint">La compilació instal·lada en aquest aparell</string>
+    <string name="settings_source_label">Codi font</string>
+    <string name="settings_source_hint">Obre un codi QR cap al repositori</string>
+    <string name="settings_licence_label">Llicència</string>
+    <string name="settings_licence_hint">I les llicències del programari inclòs</string>
+    <string name="settings_credits_label">Crèdits</string>
+    <string name="settings_credits_hint">Els projectes en què es basa aquesta app</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Configuració</string>
+    <string name="settings_rename_title">Nom a AirPlay</string>
+    <string name="settings_rename_body">Aquest és el nom que mostren l\'iPhone, l\'iPad i el Mac a Duplicació de pantalla. Per defecte, segueix el nom d\'aquest televisor.</string>
+    <string name="settings_rename_field">Nom del receptor</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Nom del televisor: %1$s · fins a %2$d caràcters · s\'obre el teclat del sistema</string>
+    <string name="settings_rename_empty">Escrigui un nom: el receptor en necessita un per aparèixer a AirPlay</string>
+    <string name="settings_rename_too_long">Massa llarg: AirPlay admet fins a %1$d caràcters</string>
+    <string name="settings_rename_invalid">Elimini els caràcters ocults o de control: AirPlay no els pot mostrar</string>
+    <string name="settings_rename_save">Desar</string>
+    <string name="settings_rename_use_tv">Usar el nom del televisor</string>
+    <string name="settings_rename_cancel">Cancel·lar</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Configuració</string>
+    <string name="settings_devices_title">Dispositius emparellats</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">Un dispositiu sense ús durant %1$d dia ha de tornar a introduir el PIN. Elimini\'l per demanar-lo ara; bloquegi\'l per rebutjar-lo per sempre.</item>
+        <item quantity="many">Un dispositiu sense ús durant %1$d dies ha de tornar a introduir el PIN. Elimini\'l per demanar-lo ara; bloquegi\'l per rebutjar-lo per sempre.</item>
+        <item quantity="other">Un dispositiu sense ús durant %1$d dies ha de tornar a introduir el PIN. Elimini\'l per demanar-lo ara; bloquegi\'l per rebutjar-lo per sempre.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Un dispositiu emparellat no ha de tornar a introduir mai el PIN. Elimini\'l per demanar-lo ara; bloquegi\'l per rebutjar-lo per sempre.</string>
+    <string name="settings_devices_empty">Cap dispositiu emparellat. Aquí apareix qualsevol dispositiu que introdueixi el PIN.</string>
+    <string name="settings_device_remove">Eliminar</string>
+    <string name="settings_device_unnamed">Dispositiu sense nom</string>
+    <string name="settings_device_block">Bloquejar</string>
+    <string name="settings_device_unblock">Desbloquejar</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Últim ús: avui</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Últim ús fa %1$d dia</item>
+        <item quantity="many">Últim ús fa %1$d dies</item>
+        <item quantity="other">Últim ús fa %1$d dies</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN de nou d\'aquí a %1$d dia</item>
+        <item quantity="many">PIN de nou d\'aquí a %1$d dies</item>
+        <item quantity="other">PIN de nou d\'aquí a %1$d dies</item>
+    </plurals>
+    <string name="settings_device_never_expires">No tornarà a demanar mai el PIN</string>
+    <string name="settings_device_expired">Caducat · ha de tornar a introduir el PIN</string>
+    <string name="settings_device_blocked">Bloquejat · es rebutja sense preguntar</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Vol restablir Moonie AirCast?</string>
+    <string name="settings_reset_body">Això esborra tots els ajustos i oblida tots els dispositius emparellats i bloquejats. Cada dispositiu haurà de tornar a introduir el PIN.</string>
+    <string name="settings_reset_cancel">Cancel·lar</string>
+    <string name="settings_reset_confirm">Restablir</string>
+</resources>

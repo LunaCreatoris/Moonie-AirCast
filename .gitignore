@@ -1,0 +1,17 @@
+build/
+.gradle/
+.kotlin/
+local.properties
+*.apk
+.DS_Store
+._*
+.smbdelete*
+.worktrees/
+.coordination/
+DECISIONS.md
+decisions/
+.private-names
+__pycache__/
+
+# Agent rules, copied from their single source, never committed
+/CLAUDE.md

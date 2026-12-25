@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Configurações</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Receptor</string>
+    <string name="settings_section_devices">Dispositivos</string>
+    <string name="settings_section_playback">Vídeo e áudio</string>
+    <string name="settings_section_system">Sistema</string>
+    <string name="settings_section_about">Sobre</string>
+    <string name="settings_intro_receiver">Como esta TV aparece e quem pode espelhar nela.</string>
+    <string name="settings_intro_devices">Dispositivos que digitaram o PIN uma vez. Só um dispositivo pareado pode ser bloqueado.</string>
+    <string name="settings_intro_playback">O que esta TV oferece ao dispositivo e como o som se alinha à imagem.</string>
+    <string name="settings_intro_system">O aparelho em que este receptor roda.</string>
+    <string name="settings_intro_about">Moonie AirCast é software livre.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Nome no AirPlay</string>
+    <string name="settings_name_hint">Por padrão, o nome desta TV</string>
+    <string name="settings_access_label">Acesso</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Perguntar</string>
+    <string name="settings_access_open">Aberto</string>
+    <string name="settings_access_pin_hint">Um novo dispositivo digita o código mostrado na TV</string>
+    <string name="settings_access_ask_hint">A TV pede que você autorize cada novo dispositivo</string>
+    <string name="settings_access_open_hint">Qualquer pessoa nesta rede pode espelhar</string>
+    <string name="settings_boot_label">Iniciar ao ligar</string>
+    <string name="settings_boot_hint">Inicia o receptor quando o aparelho é ligado</string>
+    <string name="settings_show_label">Mostrar ao conectar</string>
+    <string name="settings_show_hint">Traz a transmissão para a frente quando um dispositivo se conecta</string>
+    <string name="settings_takeover_label">Nova conexão tem prioridade</string>
+    <string name="settings_takeover_on_hint">Um novo dispositivo substitui o que está transmitindo</string>
+    <string name="settings_takeover_off_hint">Um novo dispositivo espera o atual parar</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Dispositivos pareados</string>
+    <string name="settings_paired_hint">Remover ou bloquear um dispositivo</string>
+    <string name="settings_pairing_label">Duração do pareamento</string>
+    <string name="settings_pairing_hint">Um dispositivo sem uso por esse tempo deve digitar o PIN de novo</string>
+    <string name="settings_pairing_1">1 dia</string>
+    <string name="settings_pairing_7">7 dias</string>
+    <string name="settings_pairing_14">14 dias</string>
+    <string name="settings_pairing_30">30 dias</string>
+    <string name="settings_pairing_90">90 dias</string>
+    <string name="settings_pairing_forever">Para sempre</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Resolução</string>
+    <string name="settings_resolution_hint">O dispositivo envia no máximo este tamanho</string>
+    <string name="settings_resolution_match">Igual à tela</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Taxa de quadros</string>
+    <string name="settings_fps_hint">Quadros por segundo que o dispositivo pode enviar</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Imagem melhor com a mesma taxa de bits, se o aparelho decodificar</string>
+    <string name="settings_border_label">Borda da tela</string>
+    <string name="settings_border_hint">Reduz a imagem quando a TV corta suas bordas</string>
+    <string name="settings_border_value">%1$s%%</string>
+    <string name="settings_sync_label">Sincronia A/V</string>
+    <string name="settings_sync_later_hint">O som toca %1$d ms depois da imagem</string>
+    <string name="settings_sync_earlier_hint">A imagem aparece %1$d ms depois do som</string>
+    <string name="settings_sync_zero_hint">Imagem e som juntos</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Mostrar capa</string>
+    <string name="settings_cover_hint">Mostra a capa do álbum enquanto um dispositivo toca só áudio</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Rede</string>
+    <string name="settings_network_hint">O endereço que seus dispositivos acessam</string>
+    <string name="settings_network_none">Sem rede</string>
+    <string name="settings_nerd_label">Modo nerd</string>
+    <string name="settings_nerd_hint">Mostra estatísticas ao vivo sobre a imagem: FPS, taxa de bits, codec, perdas</string>
+    <string name="settings_diagnostics_label">Diagnóstico</string>
+    <string name="settings_diagnostics_hint">Aparelho, codecs e registros recentes, para relatar um problema</string>
+    <string name="settings_reset_label">Redefinir</string>
+    <string name="settings_reset_hint">Apaga todas as configurações e todos os dispositivos pareados</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Versão</string>
+    <string name="settings_version_hint">A versão instalada neste aparelho</string>
+    <string name="settings_source_label">Código-fonte</string>
+    <string name="settings_source_hint">Abre um QR code para o repositório</string>
+    <string name="settings_licence_label">Licença</string>
+    <string name="settings_licence_hint">E as licenças do software incluído</string>
+    <string name="settings_credits_label">Créditos</string>
+    <string name="settings_credits_hint">Os projetos em que este app se baseia</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Configurações</string>
+    <string name="settings_rename_title">Nome no AirPlay</string>
+    <string name="settings_rename_body">É o nome que seu iPhone, iPad e Mac mostram em Espelhamento de Tela. Por padrão, ele segue o nome desta TV.</string>
+    <string name="settings_rename_field">Nome do receptor</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Nome da TV: %1$s · até %2$d caracteres · o teclado do sistema abre</string>
+    <string name="settings_rename_empty">Digite um nome: o receptor precisa de um para aparecer no AirPlay</string>
+    <string name="settings_rename_too_long">Muito longo: o AirPlay aceita até %1$d caracteres</string>
+    <string name="settings_rename_invalid">Remova os caracteres ocultos ou de controle: o AirPlay não consegue mostrá-los</string>
+    <string name="settings_rename_save">Salvar</string>
+    <string name="settings_rename_use_tv">Usar o nome da TV</string>
+    <string name="settings_rename_cancel">Cancelar</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Configurações</string>
+    <string name="settings_devices_title">Dispositivos pareados</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">Um dispositivo sem uso por %1$d dia deve digitar o PIN de novo. Remova-o para pedir agora; bloqueie-o para recusá-lo de vez.</item>
+        <item quantity="many">Um dispositivo sem uso por %1$d dias deve digitar o PIN de novo. Remova-o para pedir agora; bloqueie-o para recusá-lo de vez.</item>
+        <item quantity="other">Um dispositivo sem uso por %1$d dias deve digitar o PIN de novo. Remova-o para pedir agora; bloqueie-o para recusá-lo de vez.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Um dispositivo pareado nunca precisa digitar o PIN de novo. Remova-o para pedir agora; bloqueie-o para recusá-lo de vez.</string>
+    <string name="settings_devices_empty">Nenhum dispositivo pareado. Um dispositivo que digitar o PIN aparece aqui.</string>
+    <string name="settings_device_remove">Remover</string>
+    <string name="settings_device_unnamed">Dispositivo sem nome</string>
+    <string name="settings_device_block">Bloquear</string>
+    <string name="settings_device_unblock">Desbloquear</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Último uso hoje</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Último uso há %1$d dia</item>
+        <item quantity="many">Último uso há %1$d dias</item>
+        <item quantity="other">Último uso há %1$d dias</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN de novo em %1$d dia</item>
+        <item quantity="many">PIN de novo em %1$d dias</item>
+        <item quantity="other">PIN de novo em %1$d dias</item>
+    </plurals>
+    <string name="settings_device_never_expires">Nunca pede o PIN de novo</string>
+    <string name="settings_device_expired">Expirado · deve digitar o PIN de novo</string>
+    <string name="settings_device_blocked">Bloqueado · recusado sem perguntar</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Redefinir o Moonie AirCast?</string>
+    <string name="settings_reset_body">Isso apaga todas as configurações e esquece todos os dispositivos pareados e bloqueados. Cada dispositivo vai precisar do PIN de novo.</string>
+    <string name="settings_reset_cancel">Cancelar</string>
+    <string name="settings_reset_confirm">Redefinir</string>
+</resources>

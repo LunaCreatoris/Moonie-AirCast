@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Réglages</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Récepteur</string>
+    <string name="settings_section_devices">Appareils</string>
+    <string name="settings_section_playback">Vidéo et audio</string>
+    <string name="settings_section_system">Système</string>
+    <string name="settings_section_about">À propos</string>
+    <string name="settings_intro_receiver">Comment ce téléviseur apparaît, et qui peut y recopier son écran.</string>
+    <string name="settings_intro_devices">Les appareils qui ont saisi le code PIN une fois. Seul un appareil appairé peut être bloqué.</string>
+    <string name="settings_intro_playback">Ce que ce téléviseur propose à l’appareil, et comment le son se cale sur l’image.</string>
+    <string name="settings_intro_system">Le boîtier sur lequel tourne ce récepteur.</string>
+    <string name="settings_intro_about">Moonie AirCast est un logiciel libre.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Nom dans AirPlay</string>
+    <string name="settings_name_hint">Par défaut, le nom de ce téléviseur</string>
+    <string name="settings_access_label">Accès</string>
+    <string name="settings_access_pin">Code PIN</string>
+    <string name="settings_access_ask">Demander</string>
+    <string name="settings_access_open">Ouvert</string>
+    <string name="settings_access_pin_hint">Un nouvel appareil saisit le code affiché sur le téléviseur</string>
+    <string name="settings_access_ask_hint">Le téléviseur vous demande d’autoriser chaque nouvel appareil</string>
+    <string name="settings_access_open_hint">Tout appareil de ce réseau peut recopier son écran</string>
+    <string name="settings_boot_label">Lancer au démarrage</string>
+    <string name="settings_boot_hint">Lancer le récepteur quand le boîtier s’allume</string>
+    <string name="settings_show_label">Afficher à la connexion</string>
+    <string name="settings_show_hint">Passer le flux au premier plan quand un appareil se connecte</string>
+    <string name="settings_takeover_label">Nouvelle connexion prioritaire</string>
+    <string name="settings_takeover_on_hint">Un nouvel appareil remplace celui qui diffuse</string>
+    <string name="settings_takeover_off_hint">Un nouvel appareil attend que l’appareil en cours s’arrête</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Appareils appairés</string>
+    <string name="settings_paired_hint">Retirer ou bloquer un appareil</string>
+    <string name="settings_pairing_label">Durée de l’appairage</string>
+    <string name="settings_pairing_hint">Un appareil inutilisé pendant cette durée doit ressaisir le code PIN</string>
+    <string name="settings_pairing_1">1 jour</string>
+    <string name="settings_pairing_7">7 jours</string>
+    <string name="settings_pairing_14">14 jours</string>
+    <string name="settings_pairing_30">30 jours</string>
+    <string name="settings_pairing_90">90 jours</string>
+    <string name="settings_pairing_forever">Illimitée</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Résolution</string>
+    <string name="settings_resolution_hint">La taille maximale que l’appareil envoie</string>
+    <string name="settings_resolution_match">Comme l’écran</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Fréquence d’images</string>
+    <string name="settings_fps_hint">Images par seconde que l’appareil peut envoyer</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Meilleure image au même débit, si le boîtier sait le décoder</string>
+    <string name="settings_border_label">Bordure d’écran</string>
+    <string name="settings_border_hint">Réduit l’image quand le téléviseur coupe ses bords</string>
+    <string name="settings_border_value">%1$s %%</string>
+    <string name="settings_sync_label">Synchro A/V</string>
+    <string name="settings_sync_later_hint">Le son est joué %1$d ms après l’image</string>
+    <string name="settings_sync_earlier_hint">L’image s’affiche %1$d ms après le son</string>
+    <string name="settings_sync_zero_hint">L’image et le son sont simultanés</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Afficher la pochette</string>
+    <string name="settings_cover_hint">Afficher la pochette de l’album pendant la lecture audio seule</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Réseau</string>
+    <string name="settings_network_hint">L’adresse que joignent vos appareils</string>
+    <string name="settings_network_none">Aucun réseau</string>
+    <string name="settings_nerd_label">Mode geek</string>
+    <string name="settings_nerd_hint">Afficher sur l’image les stats du flux en direct : fps, débit, codec, images perdues</string>
+    <string name="settings_diagnostics_label">Diagnostic</string>
+    <string name="settings_diagnostics_hint">Boîtier, codecs et journaux récents, pour signaler un problème</string>
+    <string name="settings_reset_label">Réinitialiser</string>
+    <string name="settings_reset_hint">Effacer tous les réglages et tous les appareils appairés</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Version</string>
+    <string name="settings_version_hint">La version installée sur ce boîtier</string>
+    <string name="settings_source_label">Code source</string>
+    <string name="settings_source_hint">Ouvre un QR code vers le dépôt</string>
+    <string name="settings_licence_label">Licence</string>
+    <string name="settings_licence_hint">Et les licences des logiciels intégrés</string>
+    <string name="settings_credits_label">Remerciements</string>
+    <string name="settings_credits_hint">Les projets sur lesquels repose cette appli</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Réglages</string>
+    <string name="settings_rename_title">Nom dans AirPlay</string>
+    <string name="settings_rename_body">C’est le nom qu’affichent votre iPhone, votre iPad et votre Mac dans Recopie de l’écran. Par défaut, il suit le nom de ce téléviseur.</string>
+    <string name="settings_rename_field">Nom du récepteur</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Nom du téléviseur : %1$s · jusqu’à %2$d caractères · le clavier du système s’ouvre</string>
+    <string name="settings_rename_empty">Saisissez un nom : le récepteur en a besoin pour apparaître dans AirPlay</string>
+    <string name="settings_rename_too_long">Trop long : AirPlay accepte jusqu’à %1$d caractères</string>
+    <string name="settings_rename_invalid">Retirez les caractères invisibles ou de contrôle : AirPlay ne peut pas les afficher</string>
+    <string name="settings_rename_save">Enregistrer</string>
+    <string name="settings_rename_use_tv">Utiliser le nom du téléviseur</string>
+    <string name="settings_rename_cancel">Annuler</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Réglages</string>
+    <string name="settings_devices_title">Appareils appairés</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">Un appareil inutilisé depuis %1$d jour doit ressaisir le code PIN. Retirez-le pour le redemander tout de suite ; bloquez-le pour le refuser définitivement.</item>
+        <item quantity="many">Un appareil inutilisé depuis %1$d de jours doit ressaisir le code PIN. Retirez-le pour le redemander tout de suite ; bloquez-le pour le refuser définitivement.</item>
+        <item quantity="other">Un appareil inutilisé depuis %1$d jours doit ressaisir le code PIN. Retirez-le pour le redemander tout de suite ; bloquez-le pour le refuser définitivement.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Un appareil appairé n’a jamais à ressaisir le code PIN. Retirez-le pour le redemander tout de suite ; bloquez-le pour le refuser définitivement.</string>
+    <string name="settings_devices_empty">Aucun appareil appairé. Un appareil qui saisit le code PIN apparaît ici.</string>
+    <string name="settings_device_remove">Retirer</string>
+    <string name="settings_device_unnamed">Appareil sans nom</string>
+    <string name="settings_device_block">Bloquer</string>
+    <string name="settings_device_unblock">Débloquer</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Utilisé aujourd’hui</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Utilisé il y a %1$d jour</item>
+        <item quantity="many">Utilisé il y a %1$d de jours</item>
+        <item quantity="other">Utilisé il y a %1$d jours</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">Code PIN redemandé dans %1$d jour</item>
+        <item quantity="many">Code PIN redemandé dans %1$d de jours</item>
+        <item quantity="other">Code PIN redemandé dans %1$d jours</item>
+    </plurals>
+    <string name="settings_device_never_expires">Ne redemande jamais le code PIN</string>
+    <string name="settings_device_expired">Expiré · doit ressaisir le code PIN</string>
+    <string name="settings_device_blocked">Bloqué · refusé sans demander</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Réinitialiser Moonie AirCast ?</string>
+    <string name="settings_reset_body">Tous les réglages seront effacés, et tous les appareils appairés ou bloqués oubliés. Chaque appareil devra ressaisir le code PIN.</string>
+    <string name="settings_reset_cancel">Annuler</string>
+    <string name="settings_reset_confirm">Réinitialiser</string>
+</resources>

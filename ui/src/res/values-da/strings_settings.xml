@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Indstillinger</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Modtager</string>
+    <string name="settings_section_devices">Enheder</string>
+    <string name="settings_section_playback">Video og lyd</string>
+    <string name="settings_section_system">System</string>
+    <string name="settings_section_about">Om</string>
+    <string name="settings_intro_receiver">Hvordan dette tv vises, og hvem der kan dublere til det.</string>
+    <string name="settings_intro_devices">Enheder, der har indtastet PIN-koden én gang. Kun en parret enhed kan blokeres.</string>
+    <string name="settings_intro_playback">Hvad dette tv tilbyder enheden, og hvordan lyden passer med billedet.</string>
+    <string name="settings_intro_system">Boksen, som denne modtager kører på.</string>
+    <string name="settings_intro_about">Moonie AirCast er fri software.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Navn i AirPlay</string>
+    <string name="settings_name_hint">Som standard tv\'ets navn</string>
+    <string name="settings_access_label">Adgang</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Spørg</string>
+    <string name="settings_access_open">Åben</string>
+    <string name="settings_access_pin_hint">En ny enhed indtaster koden, der vises på tv\'et</string>
+    <string name="settings_access_ask_hint">Tv\'et beder dig godkende hver ny enhed</string>
+    <string name="settings_access_open_hint">Alle på dette netværk kan dublere</string>
+    <string name="settings_boot_label">Start ved opstart</string>
+    <string name="settings_boot_hint">Start modtageren, når boksen tændes</string>
+    <string name="settings_show_label">Vis ved forbindelse</string>
+    <string name="settings_show_hint">Vis streamen forrest, når en enhed opretter forbindelse</string>
+    <string name="settings_takeover_label">Ny forbindelse overtager</string>
+    <string name="settings_takeover_on_hint">En ny enhed erstatter den, der streamer</string>
+    <string name="settings_takeover_off_hint">En ny enhed venter, til den nuværende stopper</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Parrede enheder</string>
+    <string name="settings_paired_hint">Fjern eller bloker en enhed</string>
+    <string name="settings_pairing_label">Parring varer</string>
+    <string name="settings_pairing_hint">En enhed, der ikke er brugt så længe, skal indtaste PIN-koden igen</string>
+    <string name="settings_pairing_1">1 dag</string>
+    <string name="settings_pairing_7">7 dage</string>
+    <string name="settings_pairing_14">14 dage</string>
+    <string name="settings_pairing_30">30 dage</string>
+    <string name="settings_pairing_90">90 dage</string>
+    <string name="settings_pairing_forever">Altid</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Opløsning</string>
+    <string name="settings_resolution_hint">Enheden sender højst denne størrelse</string>
+    <string name="settings_resolution_match">Som skærmen</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Billedhastighed</string>
+    <string name="settings_fps_hint">Billeder pr. sekund, enheden må sende</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Bedre billede ved samme bithastighed, hvis boksen kan afkode det</string>
+    <string name="settings_border_label">Skærmkant</string>
+    <string name="settings_border_hint">Formindsker billedet, når tv\'et skærer kanterne af</string>
+    <string name="settings_border_value">%1$s&#160;%%</string>
+    <string name="settings_sync_label">A/V-synk</string>
+    <string name="settings_sync_later_hint">Lyden spiller %1$d ms efter billedet</string>
+    <string name="settings_sync_earlier_hint">Billedet vises %1$d ms efter lyden</string>
+    <string name="settings_sync_zero_hint">Billede og lyd spiller samtidig</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Vis albumcover</string>
+    <string name="settings_cover_hint">Vis albumcoveret, mens en enhed kun afspiller lyd</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Netværk</string>
+    <string name="settings_network_hint">Adressen, dine enheder forbinder til</string>
+    <string name="settings_network_none">Intet netværk</string>
+    <string name="settings_nerd_label">Nørdtilstand</string>
+    <string name="settings_nerd_hint">Vis live-statistik oven på billedet: FPS, bithastighed, codec, tab</string>
+    <string name="settings_diagnostics_label">Diagnostik</string>
+    <string name="settings_diagnostics_hint">Boks, codecs og seneste logge til at rapportere et problem</string>
+    <string name="settings_reset_label">Nulstil</string>
+    <string name="settings_reset_hint">Slet alle indstillinger og alle parrede enheder</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Version</string>
+    <string name="settings_version_hint">Den udgave, der er installeret på denne boks</string>
+    <string name="settings_source_label">Kildekode</string>
+    <string name="settings_source_hint">Viser en QR-kode til kodelageret</string>
+    <string name="settings_licence_label">Licens</string>
+    <string name="settings_licence_hint">Og licenserne for medfølgende software</string>
+    <string name="settings_credits_label">Tak til</string>
+    <string name="settings_credits_hint">Projekterne, som denne app bygger på</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Indstillinger</string>
+    <string name="settings_rename_title">Navn i AirPlay</string>
+    <string name="settings_rename_body">Det er navnet, din iPhone, iPad og Mac viser under Skærmdublering. Som standard følger det navnet på dette tv.</string>
+    <string name="settings_rename_field">Modtagerens navn</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Tv-navn: %1$s · op til %2$d tegn · systemets tastatur åbner</string>
+    <string name="settings_rename_empty">Skriv et navn: modtageren skal have et for at blive vist i AirPlay</string>
+    <string name="settings_rename_too_long">For langt: AirPlay tillader op til %1$d tegn</string>
+    <string name="settings_rename_invalid">Fjern de skjulte tegn eller kontroltegn: AirPlay kan ikke vise dem</string>
+    <string name="settings_rename_save">Gem</string>
+    <string name="settings_rename_use_tv">Brug tv\'ets navn</string>
+    <string name="settings_rename_cancel">Annuller</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Indstillinger</string>
+    <string name="settings_devices_title">Parrede enheder</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">En enhed, der ikke er brugt i %1$d dag, skal indtaste PIN-koden igen. Fjern den for at spørge nu; bloker den for at afvise den for altid.</item>
+        <item quantity="other">En enhed, der ikke er brugt i %1$d dage, skal indtaste PIN-koden igen. Fjern den for at spørge nu; bloker den for at afvise den for altid.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">En parret enhed skal aldrig indtaste PIN-koden igen. Fjern den for at spørge nu; bloker den for at afvise den for altid.</string>
+    <string name="settings_devices_empty">Ingen parrede enheder. En enhed, der indtaster PIN-koden, vises her.</string>
+    <string name="settings_device_remove">Fjern</string>
+    <string name="settings_device_unnamed">Unavngiven enhed</string>
+    <string name="settings_device_block">Bloker</string>
+    <string name="settings_device_unblock">Fjern blokering</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Sidst brugt i dag</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Sidst brugt for %1$d dag siden</item>
+        <item quantity="other">Sidst brugt for %1$d dage siden</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN igen om %1$d dag</item>
+        <item quantity="other">PIN igen om %1$d dage</item>
+    </plurals>
+    <string name="settings_device_never_expires">Beder aldrig om PIN-koden igen</string>
+    <string name="settings_device_expired">Udløbet · skal indtaste PIN-koden igen</string>
+    <string name="settings_device_blocked">Blokeret · afvises uden at spørge</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Nulstil Moonie AirCast?</string>
+    <string name="settings_reset_body">Det sletter alle indstillinger og glemmer alle parrede og blokerede enheder. Hver enhed skal bruge PIN-koden igen.</string>
+    <string name="settings_reset_cancel">Annuller</string>
+    <string name="settings_reset_confirm">Nulstil</string>
+</resources>

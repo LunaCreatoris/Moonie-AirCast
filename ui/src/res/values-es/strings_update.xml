@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the optional update check: the first-start question, its settings rows, the Home sign and the new version's screen. -->
+<resources>
+    <!-- The question asked once, over Home, before any check. -->
+    <string name="update_question_title">¿Buscar actualizaciones automáticamente?</string>
+    <string name="update_question_body">Moonie AirCast puede consultar a GitHub una vez al día si se ha publicado una versión más reciente. Solo envía su número de versión y nunca descarga ni instala nada. Puede cambiar esta elección en los ajustes en cualquier momento.</string>
+    <string name="update_question_yes">Buscar automáticamente</string>
+    <string name="update_question_no">No buscar</string>
+
+    <!-- Settings, About section. -->
+    <string name="settings_update_label">Buscar actualizaciones automáticamente</string>
+    <string name="settings_update_on_hint">Consulta a GitHub una vez al día y solo envía el número de versión</string>
+    <string name="settings_update_off_hint">La app no contacta con GitHub por su cuenta</string>
+    <string name="settings_check_label">Buscar ahora</string>
+    <string name="settings_check_hint">Consultar ahora a GitHub si se ha publicado una versión más reciente</string>
+    <string name="settings_check_checking">Buscando una versión más reciente…</string>
+    <string name="settings_check_newer">La versión %1$s está disponible</string>
+    <string name="settings_check_latest">Esta es la versión más reciente</string>
+    <string name="settings_check_failed">No se ha podido comprobar; inténtelo de nuevo más tarde</string>
+    <string name="settings_new_version_label">Nueva versión</string>
+    <string name="settings_new_version_hint">Ver dónde conseguirla</string>
+
+    <!-- The Home sign and the new version's screen. -->
+    <string name="update_available">Versión %1$s disponible</string>
+    <string name="update_release_body">Escanee el código con un teléfono o escriba la dirección en otro dispositivo para ver qué novedades trae y cómo instalarla. La app nunca descarga ni instala nada.</string>
+    <string name="update_release_qr">Código QR de %1$s</string>
+    <string name="update_release_done">Hecho</string>
+</resources>

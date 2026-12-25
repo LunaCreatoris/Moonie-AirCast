@@ -1,0 +1,30 @@
+# The merge gate on GitHub: `just ci`, the same command as on a workstation. It runs on linux/amd64, the platform of
+# the build image (there is no stable linux-arm64 Android NDK or aapt2), so the Android build runs natively instead
+# of under emulation. The workflow only installs just; every step is a recipe, `just ci` fetches the UxPlay submodule
+# itself. The release workflow calls it too, so a tag is published only once its commit passes the gate.
+# The timeout is generous: a fresh runner has no cache, so the gate builds the build image (Android SDK, NDK, JDK),
+# OpenSSL and libplist for every ABI, downloads every Gradle dependency, and runs the native suites under ASan and
+# TSan beside the Gradle build, on a 4-core runner.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: extractions/setup-just@53165ef7e734c5c07cb06b3c8e7b647c5aa16db3 # v4.0.0
+        with:
+          just-version: 1.58.0
+      - run: just ci

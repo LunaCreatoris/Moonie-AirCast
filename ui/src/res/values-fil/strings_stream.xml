@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Handa nang tumanggap</string>
+    <string name="stream_home_failed">Hindi makatanggap · error %1$d</string>
+    <string name="stream_home_hint">Sa iPhone, iPad o Mac mo, buksan ang %1$s at piliin ang %2$s.</string>
+    <string name="stream_home_screen_mirroring">Screen Mirroring</string>
+    <string name="stream_home_settings">Mga Setting</string>
+    <string name="stream_access_pin">Pribado · kailangan ng PIN</string>
+    <string name="stream_access_ask">Pribado · Tanungin ang bawat bagong device</string>
+    <string name="stream_access_open">Bukas · puwedeng mag-mirror ang kahit sino</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">May device na gustong kumonekta</string>
+    <string name="stream_pin_body">Ilagay ang code na ito sa iPhone, iPad o Mac mo.</string>
+    <string name="stream_pin_countdown">Bagong code sa %1$d s kung hindi mailagay</string>
+    <string name="stream_pin_wrong">Mali ang code. Ilagay ang bagong ito.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Isang beses itatanong bawat device, at muli pagkatapos ng %1$d araw na hindi ginamit. Pamahalaan ang mga device sa Mga Setting, Mga Device.</item>
+        <item quantity="other">Isang beses itatanong bawat device, at muli pagkatapos ng %1$d araw na hindi ginamit. Pamahalaan ang mga device sa Mga Setting, Mga Device.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Isang beses itatanong bawat device. Pamahalaan ang mga device sa Mga Setting, Mga Device.</string>
+    <string name="stream_pin_cancel">Kanselahin</string>
+    <string name="stream_pin_braked_title">Masyadong maraming maling code</string>
+    <string name="stream_pin_braked_body">Saglit na naka-pause ang pairing. Subukan ulit mula sa iPhone, iPad o Mac mo maya-maya.</string>
+    <string name="stream_pin_close">Isara</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Payagan ang %1$s?</string>
+    <string name="stream_ask_title_unnamed">Payagan ang device na ito?</string>
+    <string name="stream_ask_body">Gusto nitong mag-mirror sa TV na ito. Natatandaan ang mga pinayagang device.</string>
+    <string name="stream_ask_allow">Payagan</string>
+    <string name="stream_ask_deny">Tanggihan</string>
+    <string name="stream_ask_countdown">Awtomatikong tatanggihan sa %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Nawala ang koneksyon</string>
+    <string name="stream_lost_body">Huminto sa pagpapadala ang %1$s. Mag-mirror ulit mula sa device para ituloy kung saan ka huminto.</string>
+    <string name="stream_lost_body_unnamed">Huminto sa pagpapadala ang device. Mag-mirror ulit mula sa device para ituloy kung saan ka huminto.</string>
+    <string name="stream_lost_countdown">Babalik sa home sa %1$d s</string>
+    <string name="stream_lost_home">Bumalik sa home</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Wala pang larawan</string>
+    <string name="stream_no_picture_body">Nakakonekta ang %1$s, pero walang dumarating na larawan. I-restart ang receiver: muling kokonekta ang device at magpapadala ng bagong larawan.</string>
+    <string name="stream_no_picture_body_unnamed">May nakakonektang device, pero walang dumarating na larawan. I-restart ang receiver: muling kokonekta ang device at magpapadala ng bagong larawan.</string>
+    <string name="stream_no_picture_restart">I-restart</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">AirPlay audio · mula sa %1$s</string>
+    <string name="stream_audio_source_unnamed">AirPlay audio</string>
+    <string name="stream_audio_unknown_title">Hindi kilalang track</string>
+    <string name="stream_audio_cover_description">Cover art</string>
+    <string name="stream_audio_no_cover_description">Walang cover art</string>
+    <string name="stream_audio_remote_note">Sa device kinokontrol ang playback</string>
+    <string name="stream_audio_paused">Naka-pause</string>
+</resources>

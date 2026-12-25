@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Mga Setting</string>
+    <string name="info_back_licence">Lisensya</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Diagnostics</string>
+    <string name="info_diagnostics_app">App</string>
+    <string name="info_diagnostics_box">Box</string>
+    <string name="info_diagnostics_network">Network</string>
+    <string name="info_diagnostics_discovery">Discovery</string>
+    <string name="info_diagnostics_overlay">Overlay</string>
+    <string name="info_diagnostics_pair">%1$s · %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">Hindi alam</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">Wi-Fi</string>
+    <string name="info_diagnostics_no_network">Walang network</string>
+    <string name="info_diagnostics_announced">Naka-announce sa network</string>
+    <string name="info_diagnostics_no_multicast">Naka-announce, walang multicast lock</string>
+    <string name="info_diagnostics_not_announced">Hindi naka-announce</string>
+    <string name="info_diagnostics_overlay_granted">Pinayagan</string>
+    <string name="info_diagnostics_overlay_missing">Hindi pinayagan</string>
+    <string name="info_diagnostics_decoders">Mga decoder sa box na ito</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">hw</string>
+    <string name="info_diagnostics_sw">sw</string>
+    <string name="info_diagnostics_bundled">kasama</string>
+    <string name="info_diagnostics_no_decoder">Walang nakitang decoder</string>
+    <string name="info_diagnostics_logs">Mga bagong log</string>
+    <string name="info_diagnostics_logs_hint">Pinakabago sa dulo · taas/baba para mag-scroll</string>
+    <string name="info_diagnostics_no_logs">Wala pang naka-log.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Source code</string>
+    <string name="info_source_body">I-scan gamit ang phone mo para buksan ang repository. Nandoon ang lahat ng pinapatakbo ng app na ito.</string>
+    <string name="info_source_qr">QR code papunta sa %1$s</string>
+    <string name="info_source_done">Tapos na</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Lisensya</string>
+    <string name="info_licence_free">Libreng software ang Moonie AirCast. Puwede mo itong gamitin, pag-aralan, ibahagi at baguhin. Kung magbabahagi ka ng binagong bersyon, dapat nasa parehong lisensya pa rin ito, kasama ang source code nito.</string>
+    <string name="info_licence_warranty">Wala itong kasamang warranty.</string>
+    <string name="info_licence_read_full">Basahin ang buong teksto</string>
+    <string name="info_licence_bundled">Kasamang software</string>
+    <string name="info_licence_component">Bahagi</string>
+    <string name="info_licence_licence">Lisensya</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Credits</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Gawa ng Luna Creatoris</string>
+    <string name="info_credits_intro">Isang open na AirPlay receiver para sa Android TV, na binuo sa gawa ng mga taong nakalista rito.</string>
+    <string name="info_credits_built_on">Binuo sa</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">Ang AirPlay protocol, pairing at PIN. FDH2 at mga kontribyutor; sinimulan ni antimof.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">Ang mga proyektong pinagmulan ng UxPlay.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Cryptography, Apple property list, Apple Lossless na audio, at HTTP parsing.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Ang mga icon ng app.</string>
+    <string name="info_credits_fonts_body">Mga typeface, sa ilalim ng SIL Open Font License.</string>
+    <string name="info_credits_moon_body">Ang larawan ng Buwan sa likod ng home screen.</string>
+</resources>

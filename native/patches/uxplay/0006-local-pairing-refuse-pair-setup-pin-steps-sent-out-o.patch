@@ -1,0 +1,104 @@
+From 57884e0184c69e5442ecc2553a413b3f328bdbf6 Mon Sep 17 00:00:00 2001
+From: CestMoiRoma <80180703+CestMoiRoma@users.noreply.github.com>
+Date: Wed, 16 Dec 2026 01:35:37 +0100
+Subject: [PATCH] local: pairing: refuse pair-setup-pin steps sent out of order
+
+Steps 2 and 3 of pair-setup-pin used the SRP state of step 1 without checking that it exists: a step 2 or 3
+sent first, or after a refused step 2, dereferenced a NULL session->srp and crashed the receiver. Step 3 also
+ran after a step 1 alone, against a session key of zeros that anyone can derive, which paired any key without
+the PIN.
+
+Now step 2 needs the state of a step 1 and checks one proof per step 1 (a proof of the wrong size uses the state
+up too), and step 3 needs a verified step 2. Each refusal answers 470 and frees what is left.
+---
+ lib/pairing.c       | 25 +++++++++++++++++++++++++
+ lib/raop_handlers.h | 12 +++++++++---
+ 2 files changed, 34 insertions(+), 3 deletions(-)
+
+diff --git a/lib/pairing.c b/lib/pairing.c
+index a48384e..22c7f9a 100644
+--- a/lib/pairing.c
++++ b/lib/pairing.c
+@@ -34,6 +34,7 @@ typedef struct srp_s {
+     unsigned char verifier[SRP_VERIFIER_SIZE];
+     unsigned char session_key[SRP_SESSION_KEY_SIZE];
+     unsigned char private_key[SRP_PRIVATE_KEY_SIZE];
++    bool proof_verified; /* step 2 checked the client's proof: session_key is set, step 3 may run */
+ } srp_t;
+ 
+ struct pairing_s {
+@@ -571,6 +572,16 @@ srp_validate_proof(pairing_session_t *session, pairing_t *pairing, const unsigne
+                    int len_A, unsigned char *proof, int proof_len) {
+     int authenticated  = 0;
+     const unsigned char *B =  NULL;
++    if (!session->srp) {
++        /* no step 1 on this session, or its state is already used up: nothing to check */
++        return -3;
++    }
++    if (proof_len != SRP_PROOF_SIZE || session->srp->proof_verified) {
++        /* one proof per step 1: a malformed or second proof uses the state up */
++        free (session->srp);
++        session->srp = NULL;
++        return -1;
++    }
+     const unsigned char *b = session->srp->private_key;
+     int len_b = SRP_PRIVATE_KEY_SIZE;
+     int len_B = 0;
+@@ -596,10 +607,14 @@ srp_validate_proof(pairing_session_t *session, pairing_t *pairing, const unsigne
+     }
+     session_key = srp_verifier_get_session_key(verifier, &len_K);
+     if (len_K != SRP_SESSION_KEY_SIZE) {
++        srp_verifier_delete(verifier);
++        free (session->srp);
++        session->srp = NULL;
+         return -2;
+     }
+     memcpy(session->srp->session_key, session_key, len_K);
+     memcpy(proof, M2, proof_len);
++    session->srp->proof_verified = true;
+     srp_verifier_delete(verifier);
+     return 0;
+ }
+@@ -611,6 +626,16 @@ srp_confirm_pair_setup(pairing_session_t *session, pairing_t *pairing,
+     unsigned char pk[ED25519_KEY_SIZE] = {0};
+     /* decrypt client epk to get client pk, authenticate with auth_tag*/ 
+ 
++    if (!session->srp || !session->srp->proof_verified) {
++        /* step 3 needs the session key of a verified step 2: without it the key is all zeros, which anyone can
++         * use to seal a key of their own */
++        if (session->srp) {
++            free(session->srp);
++            session->srp = NULL;
++        }
++        return -3;
++    }
++
+     const char *salt = "Pair-Setup-AES-Key";
+     sha_ctx_t *ctx = sha_init();
+     sha_update(ctx, (const unsigned char *) salt, strlen(salt));
+diff --git a/lib/raop_handlers.h b/lib/raop_handlers.h
+index 8dad859..bf8fadd 100644
+--- a/lib/raop_handlers.h
++++ b/lib/raop_handlers.h
+@@ -373,12 +373,18 @@ raop_handler_pairsetup_pin(raop_conn_t *conn,
+         int ret = -1;
+         if (client_proof_len == SRP_PROOF_SIZE) {
+             memcpy(proof, client_proof, sizeof(proof));
+-            ret = srp_validate_proof(conn->session, raop->pairing, (const unsigned char *) client_pk,
+-                                     (int) client_pk_len, proof, (int) sizeof(proof));
+-        }   
++        }
++        /* a proof of the wrong size still uses up the state of step 1 (srp_validate_proof checks the size) */
++        ret = srp_validate_proof(conn->session, raop->pairing, (const unsigned char *) client_pk,
++                                 (int) client_pk_len, proof,
++                                 client_proof_len == SRP_PROOF_SIZE ? (int) sizeof(proof) : -1);
+         plist_mem_free (client_proof);
+         plist_mem_free (client_pk);
+         plist_free(req_root_node);
++        if (ret == -3) {
++            logger_log(raop->logger, LOGGER_ERR, "pair-setup-pin step 2 refused: no step 1 on this connection");
++            goto authentication_failed;
++        }
+         if (ret < 0) {
+             logger_log(raop->logger, LOGGER_ERR, "Client Authentication Failure (client proof not validated)");
+             goto authentication_failed;

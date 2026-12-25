@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings shared by the UI components. Each screen adds its own strings in its own file. -->
+<resources>
+    <string name="aircast_on">Päällä</string>
+    <string name="aircast_off">Pois</string>
+    <string name="aircast_back">Takaisin</string>
+    <string name="aircast_step_down">Vähennä</string>
+    <string name="aircast_step_up">Lisää</string>
+    <!-- Shown at the bottom right while a selector is in edit mode. -->
+    <string name="aircast_edit_hint">Lopeta painamalla Takaisin</string>
+
+    <!-- In-stream controls: the nerd strip and the quick menu. -->
+    <string name="controls_fps">%1$s fps</string>
+    <string name="controls_video_format">%1$dp %2$s hw</string>
+    <string name="controls_codec_h264">H.264</string>
+    <string name="controls_codec_h265">H.265</string>
+    <string name="controls_bitrate">%1$s Mb/s</string>
+    <plurals name="controls_drops">
+        <item quantity="one">%1$d pudonnut</item>
+        <item quantity="other">%1$d pudonnutta</item>
+    </plurals>
+    <string name="controls_decode">dek %1$s ms</string>
+    <string name="controls_av_short">A/V %1$s</string>
+    <string name="controls_disconnect">Katkaise</string>
+    <string name="controls_restart">Käynnistä uudelleen</string>
+    <string name="controls_nerd">Nörttitila</string>
+    <string name="controls_mute">Mykistä</string>
+    <string name="controls_unmute">Poista mykistys</string>
+    <string name="controls_av">A/V</string>
+    <string name="controls_av_value">%1$s ms</string>
+    <string name="controls_sound_later">Ääni myöhemmin</string>
+    <string name="controls_picture_later">Kuva myöhemmin</string>
+    <string name="controls_in_sync">Tahdissa</string>
+    <string name="controls_hint">%1$s · OK, sitten vasen / oikea säätää heti · Takaisin tai 5 s tauko sulkee</string>
+    <string name="controls_sync_error">tahdistus %1$s ms</string>
+    <plurals name="controls_underruns">
+        <item quantity="one">%1$d alivuoto</item>
+        <item quantity="other">%1$d alivuotoa</item>
+    </plurals>
+</resources>

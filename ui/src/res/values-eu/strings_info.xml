@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Ezarpenak</string>
+    <string name="info_back_licence">Lizentzia</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Diagnostikoa</string>
+    <string name="info_diagnostics_app">Aplikazioa</string>
+    <string name="info_diagnostics_box">TB kutxa</string>
+    <string name="info_diagnostics_network">Sarea</string>
+    <string name="info_diagnostics_discovery">Aurkikuntza</string>
+    <string name="info_diagnostics_overlay">Gainjartzea</string>
+    <string name="info_diagnostics_pair">%1$s · %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">Ezezaguna</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">Wi-Fi</string>
+    <string name="info_diagnostics_no_network">Sarerik ez</string>
+    <string name="info_diagnostics_announced">Sarean iragarrita</string>
+    <string name="info_diagnostics_no_multicast">Iragarrita, multicast blokeoa falta da</string>
+    <string name="info_diagnostics_not_announced">Iragarri gabe</string>
+    <string name="info_diagnostics_overlay_granted">Emanda</string>
+    <string name="info_diagnostics_overlay_missing">Eman gabe</string>
+    <string name="info_diagnostics_decoders">Kutxa honetako deskodetzaileak</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">hw</string>
+    <string name="info_diagnostics_sw">sw</string>
+    <string name="info_diagnostics_bundled">barnekoa</string>
+    <string name="info_diagnostics_no_decoder">Ez da deskodetzailerik aurkitu</string>
+    <string name="info_diagnostics_logs">Azken erregistroak</string>
+    <string name="info_diagnostics_logs_hint">Berrienak amaieran · gora/behera korritzeko</string>
+    <string name="info_diagnostics_no_logs">Ez dago erregistrorik oraindik.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Iturburu-kodea</string>
+    <string name="info_source_body">Eskaneatu telefonoarekin biltegia irekitzeko. Aplikazio honek exekutatzen duen guztia bertan dago.</string>
+    <string name="info_source_qr">QR kodea: %1$s</string>
+    <string name="info_source_done">Eginda</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Lizentzia</string>
+    <string name="info_licence_free">Moonie AirCast software librea da. Erabili, aztertu, partekatu eta alda dezakezu. Bertsio aldatu bat partekatzen baduzu, lizentzia berarekin egon behar du, bere iturburu-kodearekin batera.</string>
+    <string name="info_licence_warranty">Ez du inolako bermerik.</string>
+    <string name="info_licence_read_full">Irakurri testu osoa</string>
+    <string name="info_licence_bundled">Barneko softwarea</string>
+    <string name="info_licence_component">Osagaia</string>
+    <string name="info_licence_licence">Lizentzia</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Kredituak</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Egilea: Luna Creatoris</string>
+    <string name="info_credits_intro">Android TV gailuetarako AirPlay hargailu irekia, hemen zerrendatutako pertsonen lanaren gainean eraikia.</string>
+    <string name="info_credits_built_on">Oinarria</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">AirPlay protokoloa, parekatzea eta PINa. FDH2 eta laguntzaileak; sortzailea: antimof.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">UxPlay sortu zeneko proiektuak.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Kriptografia, Apple propietate-zerrendak, Apple Lossless audioa eta HTTP analisia.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Aplikazioaren ikonoak.</string>
+    <string name="info_credits_fonts_body">Letra-tipoak, SIL Open Font License lizentziapean.</string>
+    <string name="info_credits_moon_body">Hasierako pantailaren atzean dagoen Ilargiaren argazkia.</string>
+</resources>

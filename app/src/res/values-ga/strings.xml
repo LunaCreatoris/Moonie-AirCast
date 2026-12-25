@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moonie AirCast</string>
+    <string name="notification_channel">Glacadóir</string>
+    <string name="notification_title">Glacadóir AirPlay ar siúl</string>
+    <string name="notification_text">Ag fanacht le gléas ar an líonra</string>
+</resources>

@@ -1,0 +1,5 @@
+# Android ABIs built and shipped, one per line. This is the only list: Gradle (abiFilters), the native
+# dependency builder and the APK check all read it. Lines starting with # and blank lines are ignored.
+arm64-v8a
+armeabi-v7a
+x86_64

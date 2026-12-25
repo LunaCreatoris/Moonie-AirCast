@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Configuració</string>
+    <string name="info_back_licence">Llicència</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Diagnòstic</string>
+    <string name="info_diagnostics_app">App</string>
+    <string name="info_diagnostics_box">Aparell</string>
+    <string name="info_diagnostics_network">Xarxa</string>
+    <string name="info_diagnostics_discovery">Detecció</string>
+    <string name="info_diagnostics_overlay">Superposició</string>
+    <string name="info_diagnostics_pair">%1$s · %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">Desconegut</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">Wi-Fi</string>
+    <string name="info_diagnostics_no_network">Sense xarxa</string>
+    <string name="info_diagnostics_announced">Anunciat a la xarxa</string>
+    <string name="info_diagnostics_no_multicast">Anunciat, falta el bloqueig multicast</string>
+    <string name="info_diagnostics_not_announced">No anunciat</string>
+    <string name="info_diagnostics_overlay_granted">Concedit</string>
+    <string name="info_diagnostics_overlay_missing">No concedit</string>
+    <string name="info_diagnostics_decoders">Descodificadors d\'aquest aparell</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">hw</string>
+    <string name="info_diagnostics_sw">sw</string>
+    <string name="info_diagnostics_bundled">inclòs</string>
+    <string name="info_diagnostics_no_decoder">No s\'ha trobat cap descodificador</string>
+    <string name="info_diagnostics_logs">Registres recents</string>
+    <string name="info_diagnostics_logs_hint">Els més nous al final · amunt/avall per desplaçar</string>
+    <string name="info_diagnostics_no_logs">Encara no hi ha cap registre.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Codi font</string>
+    <string name="info_source_body">Escanegi-ho amb el mòbil per obrir el repositori. Tot el que executa aquesta app hi és.</string>
+    <string name="info_source_qr">Codi QR cap a %1$s</string>
+    <string name="info_source_done">Fet</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Llicència</string>
+    <string name="info_licence_free">Moonie AirCast és programari lliure. El pot fer servir, estudiar, compartir i modificar. Si en comparteix una versió modificada, ha de mantenir la mateixa llicència, amb el seu codi font.</string>
+    <string name="info_licence_warranty">No té cap garantia.</string>
+    <string name="info_licence_read_full">Llegir el text complet</string>
+    <string name="info_licence_bundled">Programari inclòs</string>
+    <string name="info_licence_component">Component</string>
+    <string name="info_licence_licence">Llicència</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Crèdits</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Creat per Luna Creatoris</string>
+    <string name="info_credits_intro">Un receptor AirPlay obert per a Android TV, fet a partir de la feina de les persones que apareixen aquí.</string>
+    <string name="info_credits_built_on">Basat en</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">El protocol AirPlay, l\'emparellament i el PIN. FDH2 i col·laboradors; iniciat per antimof.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">Els projectes dels quals va néixer UxPlay.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Criptografia, llistes de propietats d\'Apple, àudio Apple Lossless i anàlisi HTTP.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Les icones de l\'aplicació.</string>
+    <string name="info_credits_fonts_body">Tipus de lletra, sota la SIL Open Font License.</string>
+    <string name="info_credits_moon_body">La fotografia de la Lluna del fons de la pantalla d\'inici.</string>
+</resources>

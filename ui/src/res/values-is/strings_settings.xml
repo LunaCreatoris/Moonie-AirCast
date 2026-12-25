@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Stillingar</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Móttakari</string>
+    <string name="settings_section_devices">Tæki</string>
+    <string name="settings_section_playback">Mynd og hljóð</string>
+    <string name="settings_section_system">Kerfi</string>
+    <string name="settings_section_about">Um forritið</string>
+    <string name="settings_intro_receiver">Hvernig þetta sjónvarp birtist og hver má spegla á það.</string>
+    <string name="settings_intro_devices">Tæki sem hafa slegið inn PIN einu sinni. Aðeins er hægt að loka á parað tæki.</string>
+    <string name="settings_intro_playback">Hvað þetta sjónvarp býður tækinu og hvernig hljóð og mynd haldast í takt.</string>
+    <string name="settings_intro_system">Tækið sem þessi móttakari keyrir á.</string>
+    <string name="settings_intro_about">Moonie AirCast er frjáls hugbúnaður.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Nafn í AirPlay</string>
+    <string name="settings_name_hint">Sjálfgefið: nafn þessa sjónvarps</string>
+    <string name="settings_access_label">Aðgangur</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Spyrja</string>
+    <string name="settings_access_open">Opið</string>
+    <string name="settings_access_pin_hint">Nýtt tæki slær inn kóðann sem birtist á sjónvarpinu</string>
+    <string name="settings_access_ask_hint">Sjónvarpið biður þig að leyfa hvert nýtt tæki</string>
+    <string name="settings_access_open_hint">Hver sem er á þessu neti getur speglað</string>
+    <string name="settings_boot_label">Ræsa sjálfkrafa</string>
+    <string name="settings_boot_hint">Ræsa móttakarann þegar kveikt er á tækinu</string>
+    <string name="settings_show_label">Sýna við tengingu</string>
+    <string name="settings_show_hint">Setja strauminn fremst þegar tæki tengist</string>
+    <string name="settings_takeover_label">Ný tenging tekur yfir</string>
+    <string name="settings_takeover_on_hint">Nýtt tæki tekur við af því sem streymir</string>
+    <string name="settings_takeover_off_hint">Nýtt tæki bíður þar til núverandi tæki hættir</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Pöruð tæki</string>
+    <string name="settings_paired_hint">Fjarlægja eða loka á tæki</string>
+    <string name="settings_pairing_label">Pörun gildir</string>
+    <string name="settings_pairing_hint">Tæki sem er ónotað svona lengi þarf að slá inn PIN aftur</string>
+    <string name="settings_pairing_1">1 dagur</string>
+    <string name="settings_pairing_7">7 dagar</string>
+    <string name="settings_pairing_14">14 dagar</string>
+    <string name="settings_pairing_30">30 dagar</string>
+    <string name="settings_pairing_90">90 dagar</string>
+    <string name="settings_pairing_forever">Alltaf</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Upplausn</string>
+    <string name="settings_resolution_hint">Tækið sendir í mesta lagi þessa stærð</string>
+    <string name="settings_resolution_match">Eins og skjárinn</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Rammatíðni</string>
+    <string name="settings_fps_hint">Rammar á sekúndu sem tækið má senda</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Betri mynd við sama bitahraða, ef tækið getur afkóðað það</string>
+    <string name="settings_border_label">Jaðar skjás</string>
+    <string name="settings_border_hint">Minnkar myndina þegar sjónvarpið sker brúnirnar af</string>
+    <string name="settings_border_value">%1$s&#160;%%</string>
+    <string name="settings_sync_label">A/V-samstilling</string>
+    <string name="settings_sync_later_hint">Hljóðið kemur %1$d ms á eftir myndinni</string>
+    <string name="settings_sync_earlier_hint">Myndin kemur %1$d ms á eftir hljóðinu</string>
+    <string name="settings_sync_zero_hint">Mynd og hljóð spilast saman</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Sýna plötuumslag</string>
+    <string name="settings_cover_hint">Sýna plötuumslagið þegar tæki spilar aðeins hljóð</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Net</string>
+    <string name="settings_network_hint">Vistfangið sem tækin þín tengjast</string>
+    <string name="settings_network_none">Ekkert net</string>
+    <string name="settings_nerd_label">Nördahamur</string>
+    <string name="settings_nerd_hint">Sýna lifandi tölur straumsins yfir myndinni: FPS, bitahraða, kóðun, fallna ramma</string>
+    <string name="settings_diagnostics_label">Greining</string>
+    <string name="settings_diagnostics_hint">Tæki, kóðarar og nýleg atvikaskrá, til að tilkynna vandamál</string>
+    <string name="settings_reset_label">Endurstilla</string>
+    <string name="settings_reset_hint">Eyða öllum stillingum og öllum pöruðum tækjum</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Útgáfa</string>
+    <string name="settings_version_hint">Útgáfan sem er uppsett á þessu tæki</string>
+    <string name="settings_source_label">Frumkóði</string>
+    <string name="settings_source_hint">Opnar QR-kóða á kóðasafnið</string>
+    <string name="settings_licence_label">Leyfi</string>
+    <string name="settings_licence_hint">Og leyfi innbyggðs hugbúnaðar</string>
+    <string name="settings_credits_label">Þakkir</string>
+    <string name="settings_credits_hint">Verkefnin sem þetta forrit byggir á</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Stillingar</string>
+    <string name="settings_rename_title">Nafn í AirPlay</string>
+    <string name="settings_rename_body">Þetta er nafnið sem iPhone, iPad og Mac sýna í Screen Mirroring. Sjálfgefið fylgir það nafni þessa sjónvarps.</string>
+    <string name="settings_rename_field">Nafn móttakara</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Nafn sjónvarps: %1$s · allt að %2$d stafir · lyklaborð kerfisins opnast</string>
+    <string name="settings_rename_empty">Sláðu inn nafn: móttakarinn þarf nafn til að birtast í AirPlay</string>
+    <string name="settings_rename_too_long">Of langt: AirPlay leyfir allt að %1$d stafi</string>
+    <string name="settings_rename_invalid">Fjarlægðu falda stafi og stýristafi: AirPlay getur ekki sýnt þá</string>
+    <string name="settings_rename_save">Vista</string>
+    <string name="settings_rename_use_tv">Nota nafn sjónvarpsins</string>
+    <string name="settings_rename_cancel">Hætta við</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Stillingar</string>
+    <string name="settings_devices_title">Pöruð tæki</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="one">Tæki sem er ónotað í %1$d dag þarf að slá inn PIN aftur. Fjarlægðu það til að spyrja strax; lokaðu á það til að hafna því fyrir fullt og allt.</item>
+        <item quantity="other">Tæki sem er ónotað í %1$d daga þarf að slá inn PIN aftur. Fjarlægðu það til að spyrja strax; lokaðu á það til að hafna því fyrir fullt og allt.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Parað tæki þarf aldrei að slá inn PIN aftur. Fjarlægðu það til að spyrja strax; lokaðu á það til að hafna því fyrir fullt og allt.</string>
+    <string name="settings_devices_empty">Ekkert parað tæki. Tæki sem slær inn PIN birtist hér.</string>
+    <string name="settings_device_remove">Fjarlægja</string>
+    <string name="settings_device_unnamed">Ónefnt tæki</string>
+    <string name="settings_device_block">Loka á</string>
+    <string name="settings_device_unblock">Opna á</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Síðast notað í dag</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="one">Síðast notað fyrir %1$d degi</item>
+        <item quantity="other">Síðast notað fyrir %1$d dögum</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="one">PIN aftur eftir %1$d dag</item>
+        <item quantity="other">PIN aftur eftir %1$d daga</item>
+    </plurals>
+    <string name="settings_device_never_expires">Biður aldrei aftur um PIN</string>
+    <string name="settings_device_expired">Útrunnið · þarf að slá inn PIN aftur</string>
+    <string name="settings_device_blocked">Lokað á · hafnað án þess að spyrja</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Endurstilla Moonie AirCast?</string>
+    <string name="settings_reset_body">Þetta eyðir öllum stillingum og gleymir öllum pöruðum og útilokuðum tækjum. Hvert tæki þarf PIN aftur.</string>
+    <string name="settings_reset_cancel">Hætta við</string>
+    <string name="settings_reset_confirm">Endurstilla</string>
+</resources>

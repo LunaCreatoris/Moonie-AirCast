@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moonie AirCast</string>
+    <string name="notification_channel">Marrësi</string>
+    <string name="notification_title">Marrësi AirPlay aktiv</string>
+    <string name="notification_text">Në pritje të një pajisjeje në rrjet</string>
+</resources>

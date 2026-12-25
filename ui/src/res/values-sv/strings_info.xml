@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the info screens: Diagnostics, Source code, Licence and its full text, Credits. -->
+<resources>
+    <string name="info_back_settings">Inställningar</string>
+    <string name="info_back_licence">Licens</string>
+
+    <!-- Diagnostics -->
+    <string name="info_diagnostics_title">Diagnostik</string>
+    <string name="info_diagnostics_app">App</string>
+    <string name="info_diagnostics_box">Box</string>
+    <string name="info_diagnostics_network">Nätverk</string>
+    <string name="info_diagnostics_discovery">Upptäckt</string>
+    <string name="info_diagnostics_overlay">Överlägg</string>
+    <string name="info_diagnostics_pair">%1$s · %2$s</string>
+    <string name="info_diagnostics_android">Android %1$s</string>
+    <string name="info_diagnostics_unknown">Okänd</string>
+    <string name="info_diagnostics_ethernet">Ethernet</string>
+    <string name="info_diagnostics_wifi">Wi-Fi</string>
+    <string name="info_diagnostics_no_network">Inget nätverk</string>
+    <string name="info_diagnostics_announced">Synlig i nätverket</string>
+    <string name="info_diagnostics_no_multicast">Synlig, multicast-lås saknas</string>
+    <string name="info_diagnostics_not_announced">Inte synlig</string>
+    <string name="info_diagnostics_overlay_granted">Tillåtet</string>
+    <string name="info_diagnostics_overlay_missing">Inte tillåtet</string>
+    <string name="info_diagnostics_decoders">Avkodare i den här boxen</string>
+    <string name="info_diagnostics_decoder">%1$s %2$s</string>
+    <string name="info_diagnostics_hw">hw</string>
+    <string name="info_diagnostics_sw">sw</string>
+    <string name="info_diagnostics_bundled">medföljande</string>
+    <string name="info_diagnostics_no_decoder">Ingen avkodare hittades</string>
+    <string name="info_diagnostics_logs">Senaste loggar</string>
+    <string name="info_diagnostics_logs_hint">Nyaste sist · upp/ned för att rulla</string>
+    <string name="info_diagnostics_no_logs">Inget loggat än.</string>
+
+    <!-- Source code -->
+    <string name="info_source_title">Källkod</string>
+    <string name="info_source_body">Skanna med telefonen för att öppna kodförrådet. Allt som appen kör finns där.</string>
+    <string name="info_source_qr">QR-kod till %1$s</string>
+    <string name="info_source_done">Klar</string>
+
+    <!-- Licence -->
+    <string name="info_licence_title">Licens</string>
+    <string name="info_licence_free">Moonie AirCast är fri programvara. Du får använda, studera, dela och ändra den. Om du delar en ändrad version måste den ha samma licens och följas av sin källkod.</string>
+    <string name="info_licence_warranty">Den levereras utan garanti.</string>
+    <string name="info_licence_read_full">Läs hela texten</string>
+    <string name="info_licence_bundled">Medföljande programvara</string>
+    <string name="info_licence_component">Komponent</string>
+    <string name="info_licence_licence">Licens</string>
+
+    <!-- Credits -->
+    <string name="info_credits_title">Tack till</string>
+    <string name="info_credits_app">Moonie AirCast</string>
+    <string name="info_credits_maker">Skapad av Luna Creatoris</string>
+    <string name="info_credits_intro">En öppen AirPlay-mottagare för Android TV, byggd på arbetet av personerna här.</string>
+    <string name="info_credits_built_on">Bygger på</string>
+    <string name="info_credits_uxplay">UxPlay</string>
+    <string name="info_credits_uxplay_body">AirPlay-protokollet, parkoppling och PIN. FDH2 med bidragsgivare; startat av antimof.</string>
+    <string name="info_credits_origins">RPiPlay, shairplay, playfair</string>
+    <string name="info_credits_origins_body">Projekten som UxPlay växte fram ur.</string>
+    <string name="info_credits_libraries">OpenSSL, libplist, Apple ALAC, llhttp</string>
+    <string name="info_credits_libraries_body">Kryptografi, Apples egenskapslistor, Apple Lossless-ljud och HTTP-tolkning.</string>
+    <string name="info_credits_media">Material Symbols</string>
+    <string name="info_credits_media_body">Appens ikoner.</string>
+    <string name="info_credits_fonts_body">Typsnitt, under SIL Open Font License.</string>
+    <string name="info_credits_moon_body">Månfotografiet bakom startskärmen.</string>
+</resources>

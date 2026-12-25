@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Jasotzeko prest</string>
+    <string name="stream_home_failed">Ezin da jaso · errore-kodea: %1$d</string>
+    <string name="stream_home_hint">Zure iPhone, iPad edo Mac gailuan, ireki %1$s eta aukeratu %2$s.</string>
+    <string name="stream_home_screen_mirroring">Duplicar pantalla</string>
+    <string name="stream_home_settings">Ezarpenak</string>
+    <string name="stream_access_pin">Pribatua · PINa behar da</string>
+    <string name="stream_access_ask">Pribatua · Gailu berri bakoitzari galdetzen zaio</string>
+    <string name="stream_access_open">Irekia · edonork bikoiztu dezake pantaila</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">Gailu bat konektatu nahi da</string>
+    <string name="stream_pin_body">Sartu kode hau zure iPhone, iPad edo Mac gailuan.</string>
+    <string name="stream_pin_countdown">Kode berria %1$d s barru, sartzen ez bada</string>
+    <string name="stream_pin_wrong">Kode okerra. Sartu kode berri hau.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Gailu bakoitzari behin eskatzen zaio, eta berriro %1$d egunez erabili gabe egon ondoren. Kudeatu gailuak Ezarpenak, Gailuak atalean.</item>
+        <item quantity="other">Gailu bakoitzari behin eskatzen zaio, eta berriro %1$d egunez erabili gabe egon ondoren. Kudeatu gailuak Ezarpenak, Gailuak atalean.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Gailu bakoitzari behin eskatzen zaio. Kudeatu gailuak Ezarpenak, Gailuak atalean.</string>
+    <string name="stream_pin_cancel">Utzi</string>
+    <string name="stream_pin_braked_title">Kode oker gehiegi</string>
+    <string name="stream_pin_braked_body">Parekatzea une batez etenda dago. Saiatu berriro zure iPhone, iPad edo Mac gailutik geroxeago.</string>
+    <string name="stream_pin_close">Itxi</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Baimendu %1$s?</string>
+    <string name="stream_ask_title_unnamed">Baimendu gailu hau?</string>
+    <string name="stream_ask_body">Telebista honetan pantaila bikoiztu nahi du. Baimendutako gailuak gogoratu egiten dira.</string>
+    <string name="stream_ask_allow">Baimendu</string>
+    <string name="stream_ask_deny">Ukatu</string>
+    <string name="stream_ask_countdown">Automatikoki ukatuko da %1$d s barru</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Konexioa galdu da</string>
+    <string name="stream_lost_body">%1$s gailuak bidaltzeari utzi dio. Bikoiztu berriro gailutik, utzi zenuen tokitik jarraitzeko.</string>
+    <string name="stream_lost_body_unnamed">Gailuak bidaltzeari utzi dio. Bikoiztu berriro gailutik, utzi zenuen tokitik jarraitzeko.</string>
+    <string name="stream_lost_countdown">Hasierara %1$d s barru</string>
+    <string name="stream_lost_home">Itzuli hasierara</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Irudirik ez oraindik</string>
+    <string name="stream_no_picture_body">%1$s gailua konektatuta dago, baina ez da irudirik iritsi. Berrabiarazi hargailua: gailua berriro konektatuko da eta irudi berria bidaliko du.</string>
+    <string name="stream_no_picture_body_unnamed">Gailu bat konektatuta dago, baina ez da irudirik iritsi. Berrabiarazi hargailua: gailua berriro konektatuko da eta irudi berria bidaliko du.</string>
+    <string name="stream_no_picture_restart">Berrabiarazi</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">AirPlay audioa · iturria: %1$s</string>
+    <string name="stream_audio_source_unnamed">AirPlay audioa</string>
+    <string name="stream_audio_unknown_title">Pista ezezaguna</string>
+    <string name="stream_audio_cover_description">Azala</string>
+    <string name="stream_audio_no_cover_description">Azalik ez</string>
+    <string name="stream_audio_remote_note">Erreprodukzioa gailutik kontrolatzen da</string>
+    <string name="stream_audio_paused">Pausatuta</string>
+</resources>

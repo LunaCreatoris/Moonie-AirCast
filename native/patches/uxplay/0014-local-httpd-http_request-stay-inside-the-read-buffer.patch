@@ -1,0 +1,75 @@
+From 098d75db5ae81a9025ac03691796235d82191eee Mon Sep 17 00:00:00 2001
+From: CestMoiRoma <80180703+CestMoiRoma@users.noreply.github.com>
+Date: Tue, 22 Dec 2026 19:35:53 +0100
+Subject: [PATCH] local: httpd, http_request: stay inside the read buffer
+
+lib/'s HTTP server reads each connection into one 1024-byte buffer on its
+stack, and two paths went past its end, from anyone on the network before
+any pairing. A connection starting with "HTTP/1.1" or "EVENT/1.0" is taken
+for a reverse-HTTP answer: at the debug log level, a read that filled the
+buffer had its terminating NUL written one byte past it; the bytes are
+now printed with their length and nothing is written. on_url copied the 8
+bytes after the URL and its space as the protocol: a URL ending where a
+read ends made it read up to 9 bytes past the buffer; it now copies only
+the bytes the read holds (a protocol cut by the read is left short, and
+the request matches no route).
+---
+ lib/http_request.c | 9 ++++++++-
+ lib/httpd.c        | 4 ++--
+ 2 files changed, 10 insertions(+), 3 deletions(-)
+
+diff --git a/lib/http_request.c b/lib/http_request.c
+index c9c0a83..ee24d4b 100644
+--- a/lib/http_request.c
++++ b/lib/http_request.c
+@@ -31,6 +31,7 @@ struct http_request_s {
+     const char *method;
+     char *url;
+     char protocol[9];
++    const char *data_end; /* the end of the bytes llhttp_execute is parsing, for on_url */
+ 
+     char **headers;
+     int headers_size;
+@@ -55,7 +56,11 @@ on_url(llhttp_t *parser, const char *at, size_t length)
+     request->url[urllen] = '\0';
+     strncat(request->url, at, length);
+ 
+-    strncpy(request->protocol, at + length + 1, 8);
++    /* The protocol follows the URL and a space, in the same read only if that read holds it: never past its end. */
++    const char *protocol = at + length + 1;
++    size_t available = request->data_end > protocol ? (size_t) (request->data_end - protocol) : 0;
++    memset(request->protocol, 0, sizeof(request->protocol));
++    memcpy(request->protocol, protocol, available < 8 ? available : 8);
+ 
+     return 0;
+ }
+@@ -204,7 +209,9 @@ http_request_add_data(http_request_t *request, const char *data, int datalen)
+ {
+     assert(request);
+ 
++    request->data_end = data + datalen;
+     int ret = llhttp_execute(&request->parser, data, datalen);
++    request->data_end = NULL;
+ 
+     /* support for "Upgrade" to reverse http ("PTTH/1.0") protocol */
+     llhttp_resume_after_upgrade(&request->parser);
+diff --git a/lib/httpd.c b/lib/httpd.c
+index 1432418..e700399 100644
+--- a/lib/httpd.c
++++ b/lib/httpd.c
+@@ -557,10 +557,10 @@ httpd_thread(void *arg)
+                 /* this is a response from the client to a
+                  * GET /event reverse HTTP request from the server */
+                 if (recv_datalen && logger_debug) {
+-                    buffer[recv_datalen] = '\0';
++                    /* the read may fill the buffer: print its bytes, never a NUL written past them */
+                     logger_log(httpd->logger, LOGGER_INFO, "<<<< received response from client"
+                                " (reversed HTTP = \"PTTH/1.0\") connection"
+-                               " on socket %d:\n%s\n", connection->socket_fd, buffer);
++                               " on socket %d:\n%.*s\n", connection->socket_fd, recv_datalen, buffer);
+                 }
+                 if (recv_datalen == 0) {
+                     httpd_remove_connection(httpd, connection, 0);
+-- 
+2.54.0
+

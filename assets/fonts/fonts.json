@@ -1,0 +1,38 @@
+[
+  {
+    "file": "ms-madi-regular.woff2",
+    "family": "Ms Madi",
+    "version": "1.010",
+    "license": "OFL-1.1",
+    "licenseFile": "OFL-Ms-Madi.txt",
+    "source": "https://github.com/googlefonts/ms-madi",
+    "sha256": "565de063a4c8a34dc018ad66d8442e639d2812e5b45ec8c15c2d428f7ab20c79"
+  },
+  {
+    "file": "bricolage-grotesque-variable.woff2",
+    "family": "Bricolage Grotesque",
+    "version": "1.001",
+    "license": "OFL-1.1",
+    "licenseFile": "OFL-Bricolage-Grotesque.txt",
+    "source": "https://github.com/ateliertriay/bricolage",
+    "sha256": "a79fdb52d4a5c76552452f69202add96e287401fff03d3e8c0e38b4dcb5a99cd"
+  },
+  {
+    "file": "nunito-sans-variable.woff2",
+    "family": "Nunito Sans",
+    "version": "3.101",
+    "license": "OFL-1.1",
+    "licenseFile": "OFL-Nunito-Sans.txt",
+    "source": "https://github.com/Fonthausen/NunitoSans",
+    "sha256": "29e3890496844a9ea81975c52771c587c872b4eb317026422d1995b88d21b57d"
+  },
+  {
+    "file": "ibm-plex-mono-latin-500-normal.woff2",
+    "family": "IBM Plex Mono",
+    "version": "2.3",
+    "license": "OFL-1.1",
+    "licenseFile": "OFL-IBM-Plex-Mono.txt",
+    "source": "https://github.com/IBM/plex",
+    "sha256": "756026ff72eb76fd971ac4b7504cec55eef62109d2684c2cad8da32170b80b37"
+  }
+]

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the stream screens: Home, the PIN and Ask overlays, Connection lost and AirPlay audio. -->
+<resources>
+    <string name="stream_app_name">Moonie AirCast</string>
+    <string name="stream_version">v%1$s · %2$s</string>
+
+    <!-- Home -->
+    <string name="stream_home_ready">Klar til at modtage</string>
+    <string name="stream_home_failed">Kan ikke modtage · fejl %1$d</string>
+    <string name="stream_home_hint">Åbn %1$s på din iPhone, iPad eller Mac, og vælg %2$s.</string>
+    <string name="stream_home_screen_mirroring">Skærmdublering</string>
+    <string name="stream_home_settings">Indstillinger</string>
+    <string name="stream_access_pin">Privat · PIN kræves</string>
+    <string name="stream_access_ask">Privat · Spørg ved hver ny enhed</string>
+    <string name="stream_access_open">Åben · alle kan dublere</string>
+
+    <!-- PIN overlay -->
+    <string name="stream_pin_title">En enhed vil oprette forbindelse</string>
+    <string name="stream_pin_body">Indtast denne kode på din iPhone, iPad eller Mac.</string>
+    <string name="stream_pin_countdown">Ny kode om %1$d s, hvis den ikke indtastes</string>
+    <string name="stream_pin_wrong">Forkert kode. Indtast denne nye.</string>
+    <plurals name="stream_pin_note">
+        <item quantity="one">Spørges én gang pr. enhed og igen efter %1$d dag uden brug. Administrer enheder i Indstillinger, Enheder.</item>
+        <item quantity="other">Spørges én gang pr. enhed og igen efter %1$d dage uden brug. Administrer enheder i Indstillinger, Enheder.</item>
+    </plurals>
+    <string name="stream_pin_note_forever">Spørges én gang pr. enhed. Administrer enheder i Indstillinger, Enheder.</string>
+    <string name="stream_pin_cancel">Annuller</string>
+    <string name="stream_pin_braked_title">For mange forkerte koder</string>
+    <string name="stream_pin_braked_body">Parring er sat på pause et øjeblik. Prøv igen fra din iPhone, iPad eller Mac om lidt.</string>
+    <string name="stream_pin_close">Luk</string>
+
+    <!-- Ask overlay -->
+    <string name="stream_ask_title">Tillad %1$s?</string>
+    <string name="stream_ask_title_unnamed">Tillad denne enhed?</string>
+    <string name="stream_ask_body">Den vil dublere til dette tv. Tilladte enheder huskes.</string>
+    <string name="stream_ask_allow">Tillad</string>
+    <string name="stream_ask_deny">Afvis</string>
+    <string name="stream_ask_countdown">Afvises automatisk om %1$d s</string>
+
+    <!-- Connection lost -->
+    <string name="stream_lost_title">Forbindelsen blev afbrudt</string>
+    <string name="stream_lost_body">%1$s stoppede med at sende. Dubler igen fra enheden for at fortsætte, hvor du slap.</string>
+    <string name="stream_lost_body_unnamed">Enheden stoppede med at sende. Dubler igen fra enheden for at fortsætte, hvor du slap.</string>
+    <string name="stream_lost_countdown">Tilbage til start om %1$d s</string>
+    <string name="stream_lost_home">Tilbage til start</string>
+
+    <!-- No picture yet: a client is connected but no frame has been shown -->
+    <string name="stream_no_picture_title">Intet billede endnu</string>
+    <string name="stream_no_picture_body">%1$s er forbundet, men der er ikke kommet noget billede. Genstart modtageren: enheden forbinder igen og sender et nyt billede.</string>
+    <string name="stream_no_picture_body_unnamed">En enhed er forbundet, men der er ikke kommet noget billede. Genstart modtageren: enheden forbinder igen og sender et nyt billede.</string>
+    <string name="stream_no_picture_restart">Genstart</string>
+
+    <!-- AirPlay audio -->
+    <string name="stream_audio_source">AirPlay-lyd · fra %1$s</string>
+    <string name="stream_audio_source_unnamed">AirPlay-lyd</string>
+    <string name="stream_audio_unknown_title">Ukendt nummer</string>
+    <string name="stream_audio_cover_description">Albumcover</string>
+    <string name="stream_audio_no_cover_description">Intet albumcover</string>
+    <string name="stream_audio_remote_note">Afspilningen styres fra enheden</string>
+    <string name="stream_audio_paused">Sat på pause</string>
+</resources>

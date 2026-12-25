@@ -1,0 +1,110 @@
+# The device checklist, asked one item at a time by `just device-checklist`.
+# One item per line: a stable id, a bar, then the question. The indented lines under an item are its steps,
+# printed before the question: how to check it by hand.
+iphone-sees-box | An iPhone on the same network lists the box as an AirPlay screen.
+    On the iPhone, open Control Centre, Screen Mirroring: the box is listed under its name.
+mac-sees-box | A Mac on the same network lists the box as an AirPlay screen.
+    On the Mac, open Control Centre, Screen Mirroring: the box is listed under its name.
+pin-shown | Choosing the box shows a PIN on the TV, and the same PIN appears in just device-logs.
+    With access by PIN, choose the box on the iPhone: the TV shows a PIN, and the same PIN appears in just
+    device-logs.
+pairing | Typing that PIN on the iPhone or Mac starts the mirroring.
+    Type that PIN on the iPhone (or the Mac): the mirroring starts.
+paired-skips-pin | Disconnecting, then mirroring again from the same device, needs no PIN.
+    Stop the mirroring, then mirror again from the same device: it starts with no PIN.
+fullscreen-rotation | The mirrored screen fills the TV, and rotating the iPhone follows on the TV.
+    The mirrored screen fills the TV. Rotate the iPhone: the TV follows the new orientation.
+drop-goes-black | Stopping the mirroring, or turning the phone's Wi-Fi off, turns the TV black within 15 seconds.
+    Stop the mirroring from the iPhone: the TV turns black within 15 seconds. Start again, then turn the iPhone's
+    Wi-Fi off: the TV turns black within 15 seconds as well, instead of freezing on the last image.
+visible-while-asleep | With the box asleep, it is still listed as an AirPlay screen.
+    Put the box to sleep, wait a minute, then look for it on the iPhone: answer whether it is still listed.
+primary-abi | just device-probe passes: primaryCpuAbi is arm64-v8a on a 64-bit ARM box.
+    just device-probe passes: on a 64-bit ARM box, primaryCpuAbi is arm64-v8a.
+screens-reachable | Every screen of the app can be reached with the TV remote.
+    With the TV remote only, reach every screen of the app and come back with Back: Home, then Settings and each of
+    its five sections (Receiver, Devices, Video & audio, System, About), Rename, Paired devices, Reset (cancel it),
+    Diagnostics, Source code, Licence and its full text, and Credits. Back from Home leaves the app.
+launcher-entry | The app is on the TV home screen with its banner, and opens on Home with the receiver's name and address.
+    On the TV home screen, the app shows with its banner (the mark and "Moonie AirCast"). Opening it shows Home with
+    the receiver's name and the box address.
+show-on-connect | With another app in front, choosing the box on the iPhone brings the app up with the PIN.
+    Leave the app with Home on the remote and open another app. Choose the box on the iPhone: the app comes to the
+    front with the PIN. This needs just device-grant; Diagnostics shows the permission as Granted.
+pin-cancel | Cancel on the PIN card closes it, and the iPhone stops waiting for a code.
+    Choose the box on an iPhone that was never paired, then press Cancel on the PIN card: the card closes and the
+    iPhone stops waiting for a code.
+pin-braked | Three wrong codes in a row show "Too many wrong codes" on the TV; Close puts it away.
+    Type a wrong code three times in a row: the TV shows Too many wrong codes and no PIN. Close puts the card away;
+    after a short wait a new attempt shows a PIN again.
+connection-lost | Turning the phone's Wi-Fi off mid-stream shows Connection lost, then Home on its own.
+    While mirroring, turn the phone's Wi-Fi off: the TV shows Connection lost, then goes back to Home on its own
+    after a few seconds (or at once with Back to home).
+quick-menu | While mirroring, OK opens the quick menu; Nerd mode shows the strip, Disconnect ends the stream, Restart makes the device reconnect.
+    While mirroring, press OK: the quick menu opens at the bottom. Nerd mode shows the strip of live figures at the
+    top left; Disconnect ends the stream. Open the menu again and choose Restart: the receiver stops and starts
+    again, and the device reconnects on its own (choose the box again if it does not). Back, or five seconds without
+    a key, closes the menu. Mute and A/V sync are checked by mute and av-sync-live.
+no-picture | A session with no picture for 6 seconds shows No picture yet; Restart there makes the device reconnect.
+    Open a session that shows no picture: a device connects (mirroring from the Mac, for example) and the TV stays
+    black, as when the stream's first frame is lost on the network. Six seconds after the device connected with no
+    frame shown, the TV shows No picture yet, with Restart focused. Press OK on Restart: the card goes away, the
+    receiver stops and starts again, and the device reconnects with a fresh picture. Back instead closes the card
+    for that session only. The card never shows over a PIN or Ask prompt or AirPlay audio.
+settings-survive-restart | A changed setting is still set after force-stopping and reopening the app.
+    Change a setting (the name, for example), force-stop the app from the box settings, open it again: the setting
+    is still set, and the iPhone lists the box under the new name.
+ask-works | In Ask mode, a new device asks on the TV, and both Allow and Deny do what they say.
+    Set access to Ask, then mirror from a device that was never paired: the TV asks. Allow starts the mirroring,
+    Deny refuses it.
+music-track | Apple Music from the iPhone plays its sound on the TV, with the title, artist, album and cover shown.
+    On the iPhone, open Apple Music, choose the box as the AirPlay output and play a track. The sound comes from the
+    TV, and the TV shows the track's title, artist and album with its cover. On a Mac, Music does the same.
+music-progress | The progress bar follows the track, and skipping to the next track updates the title, cover and bar.
+    The bar under the track moves on with the music and the times match the iPhone's. Skip to the next track: the
+    title, the cover and the bar change to the new track.
+music-pause | Pausing Apple Music shows Paused with the position frozen; playing again resumes, even after 2 minutes paused.
+    Pause on the iPhone: the TV shows Paused and the position stops. Wait 2 minutes, then play again: the music and
+    the bar go on from where they stopped, and the receiver did not go back to Home meanwhile.
+mirror-sound | Mirroring a video with sound plays the sound on the TV, in step with the picture (lips, a clap).
+    Mirror the iPhone and play a video with sound (a clapperboard or someone speaking): the sound comes from the TV
+    and matches the picture. With Nerd mode on, the strip shows the audio codec and a small sync error.
+av-sync-live | Moving A/V sync in the quick menu to -500, then +500, then 0 shifts the sound within about a second, without clicks.
+    While mirroring with sound, open the quick menu and move A/V sync to -500 ms: the sound moves against the
+    picture within about a second. Then +500 ms, then back to 0. No click or gap at each step.
+mute | Mute in the quick menu silences the stream at once, unmute brings it back, and the next connection starts with sound.
+    While sound plays, choose Mute in the quick menu: the sound stops at once. Choose it again: the sound comes
+    back. Disconnect and connect again: the new session starts with sound. The iPhone's own volume still sets the
+    level.
+aac-decoder | While mirroring with sound, just device-logs shows AAC-ELD on c2.android.aac.decoder or OMX.google.aac.decoder.
+    While mirroring with sound, just device-logs shows a line audio: AAC-ELD 44100 Hz 2 ch on followed by
+    c2.android.aac.decoder or OMX.google.aac.decoder (the software decoders that handle AAC-ELD), never an error no
+    AAC decoder.
+hdmi-avr-sound | Through the TV's HDMI or an AV receiver, the sound plays and stays in step with the picture.
+    With the box connected to the TV over HDMI, then through an AV receiver if there is one, the sound plays from
+    the TV or the receiver and stays in step with the picture (check with mirror-sound's video).
+route-change | Switching the sound output mid-stream (AV receiver on or off) brings the sound back after a short gap, still in step.
+    While sound plays, switch the AV receiver off or on (or change the TV's sound output): after a short gap the
+    sound comes back on its own, still in step, and just device-logs shows AAudio stream restarted.
+youtube-mirrors | A YouTube video in full screen while mirroring stays mirrored, with its sound; the box never takes the video over.
+    Mirror the iPhone, open the YouTube app and play a video in full screen: the TV keeps showing the mirrored
+    screen, with the sound, and the receiver never takes the video over (no loading screen, no player of its own).
+    The AirPlay button inside the YouTube app offers no way to send the video to the box on its own.
+protected-video | A protected video (Apple TV app) while mirroring leaves the receiver running: a black picture, or the app refuses it.
+    Mirror the iPhone and play a film from the Apple TV app (protected video): the receiver keeps running. The
+    picture of the film may be black, or the app may refuse to play it, as the wiki's Troubleshooting page says.
+wifi-off-audio | Turning the phone's Wi-Fi off during audio only (Apple Music) clears it from the TV within 15 seconds.
+    Play Apple Music to the box (audio only, the track screen showing), then turn the iPhone's Wi-Fi off: within 15
+    seconds the sound stops and the TV goes back to Home.
+long-mirror-sync | After 30 minutes of mirroring with sound, the Nerd mode strip still shows a small sync error, and lips still match.
+    Mirror a video with sound for 30 minutes, with Nerd mode on. At the end, the strip's sync error is still small
+    (a few tens of milliseconds, as at the start) and lips still match the sound.
+audio-join-hold | Starting sound while mirroring holds the picture once, briefly, and never again for that sound.
+    Mirror a silent screen (the home screen), then start a video with sound: the picture may hold once, briefly,
+    while the sound starts, then plays on in step. It does not hold again for the rest of that sound.
+resume-after-home | While mirroring, Home or the box Settings on the remote and then back to the app shows the picture again in under 1 second.
+    While mirroring, press Home on the remote, or open the box Settings, then come back to the app: the mirrored
+    picture is back in under 1 second, with no No picture yet and no new PIN.
+still-then-motion | Mirroring a still screen for 20 seconds, then moving it, shows the motion at once, with no No picture yet or Connection lost.
+    Mirror a screen that does not move for 20 seconds (a still page), then scroll or open an app: the TV shows the
+    motion at once. No picture yet and Connection lost never show meanwhile.

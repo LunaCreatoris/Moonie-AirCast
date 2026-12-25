@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the settings screens: Settings and its five sections, Rename, Paired devices and Reset. -->
+<resources>
+    <!-- Settings: the frame and the section nav. -->
+    <string name="settings_title">Tetapan</string>
+    <string name="settings_app_name">Moonie AirCast</string>
+    <string name="settings_version">%1$s · %2$s</string>
+    <string name="settings_section_receiver">Penerima</string>
+    <string name="settings_section_devices">Peranti</string>
+    <string name="settings_section_playback">Video &amp; audio</string>
+    <string name="settings_section_system">Sistem</string>
+    <string name="settings_section_about">Perihal</string>
+    <string name="settings_intro_receiver">Cara TV ini dipaparkan, dan siapa boleh mencerminkan skrin kepadanya.</string>
+    <string name="settings_intro_devices">Peranti yang pernah memasukkan PIN. Hanya peranti berpasangan boleh disekat.</string>
+    <string name="settings_intro_playback">Apa yang TV ini tawarkan kepada peranti, dan cara bunyi diselaraskan dengan gambar.</string>
+    <string name="settings_intro_system">Kotak tempat penerima ini berjalan.</string>
+    <string name="settings_intro_about">Moonie AirCast ialah perisian bebas.</string>
+
+    <!-- Receiver. -->
+    <string name="settings_name_label">Nama dalam AirPlay</string>
+    <string name="settings_name_hint">Lalai: nama TV ini</string>
+    <string name="settings_access_label">Akses</string>
+    <string name="settings_access_pin">PIN</string>
+    <string name="settings_access_ask">Tanya</string>
+    <string name="settings_access_open">Terbuka</string>
+    <string name="settings_access_pin_hint">Peranti baharu menaip kod yang dipaparkan pada TV</string>
+    <string name="settings_access_ask_hint">TV meminta anda membenarkan setiap peranti baharu</string>
+    <string name="settings_access_open_hint">Sesiapa pada rangkaian ini boleh mencerminkan skrin</string>
+    <string name="settings_boot_label">Mula semasa but</string>
+    <string name="settings_boot_hint">Mulakan penerima apabila kotak dihidupkan</string>
+    <string name="settings_show_label">Papar semasa bersambung</string>
+    <string name="settings_show_hint">Bawa strim ke hadapan apabila peranti bersambung</string>
+    <string name="settings_takeover_label">Sambungan baharu mengambil alih</string>
+    <string name="settings_takeover_on_hint">Peranti baharu menggantikan peranti yang sedang menstrim</string>
+    <string name="settings_takeover_off_hint">Peranti baharu menunggu sehingga peranti semasa berhenti</string>
+
+    <!-- Devices. -->
+    <string name="settings_paired_label">Peranti berpasangan</string>
+    <string name="settings_paired_hint">Alih keluar atau sekat peranti</string>
+    <string name="settings_pairing_label">Tempoh pasangan</string>
+    <string name="settings_pairing_hint">Peranti yang tidak digunakan selama ini mesti memasukkan PIN semula</string>
+    <string name="settings_pairing_1">1 hari</string>
+    <string name="settings_pairing_7">7 hari</string>
+    <string name="settings_pairing_14">14 hari</string>
+    <string name="settings_pairing_30">30 hari</string>
+    <string name="settings_pairing_90">90 hari</string>
+    <string name="settings_pairing_forever">Selamanya</string>
+
+    <!-- Video & audio. -->
+    <string name="settings_resolution_label">Resolusi</string>
+    <string name="settings_resolution_hint">Peranti menghantar paling besar saiz ini</string>
+    <string name="settings_resolution_match">Ikut skrin</string>
+    <string name="settings_resolution_size">%1$d × %2$d</string>
+    <string name="settings_fps_label">Kadar bingkai</string>
+    <string name="settings_fps_hint">Bingkai sesaat yang boleh dihantar oleh peranti</string>
+    <string name="settings_fps_value">%1$d fps</string>
+    <string name="settings_hevc_label">H.265 (HEVC)</string>
+    <string name="settings_hevc_hint">Gambar lebih baik pada kadar bit yang sama, jika kotak boleh menyahkodnya</string>
+    <string name="settings_border_label">Sempadan skrin</string>
+    <string name="settings_border_hint">Mengecilkan gambar apabila TV memotong tepinya</string>
+    <string name="settings_border_value">%1$s%%</string>
+    <string name="settings_sync_label">Penyelarasan A/V</string>
+    <string name="settings_sync_later_hint">Bunyi dimainkan %1$d ms selepas gambar</string>
+    <string name="settings_sync_earlier_hint">Gambar dipaparkan %1$d ms selepas bunyi</string>
+    <string name="settings_sync_zero_hint">Gambar dan bunyi dimainkan serentak</string>
+    <string name="settings_sync_positive">+%1$d ms</string>
+    <string name="settings_sync_negative">−%1$d ms</string>
+    <string name="settings_sync_zero">0 ms</string>
+    <string name="settings_cover_label">Papar kulit album</string>
+    <string name="settings_cover_hint">Papar kulit album semasa peranti memainkan audio sahaja</string>
+
+    <!-- System. -->
+    <string name="settings_network_label">Rangkaian</string>
+    <string name="settings_network_hint">Alamat yang dicapai oleh peranti anda</string>
+    <string name="settings_network_none">Tiada rangkaian</string>
+    <string name="settings_nerd_label">Mod nerd</string>
+    <string name="settings_nerd_hint">Papar statistik strim secara langsung di atas gambar: FPS, kadar bit, codec, drop</string>
+    <string name="settings_diagnostics_label">Diagnostik</string>
+    <string name="settings_diagnostics_hint">Kotak, codec dan log terkini, untuk melaporkan masalah</string>
+    <string name="settings_reset_label">Tetapkan semula</string>
+    <string name="settings_reset_hint">Padam semua tetapan dan semua peranti berpasangan</string>
+
+    <!-- About. -->
+    <string name="settings_version_label">Versi</string>
+    <string name="settings_version_hint">Binaan yang dipasang pada kotak ini</string>
+    <string name="settings_source_label">Kod sumber</string>
+    <string name="settings_source_hint">Membuka kod QR ke repositori</string>
+    <string name="settings_licence_label">Lesen</string>
+    <string name="settings_licence_hint">Serta lesen perisian yang disertakan</string>
+    <string name="settings_credits_label">Penghargaan</string>
+    <string name="settings_credits_hint">Projek yang menjadi asas apl ini</string>
+
+    <!-- Rename. -->
+    <string name="settings_rename_back">Tetapan</string>
+    <string name="settings_rename_title">Nama dalam AirPlay</string>
+    <string name="settings_rename_body">Ini ialah nama yang dipaparkan oleh iPhone, iPad dan Mac anda dalam Pencerminan Skrin. Secara lalai, ia mengikut nama TV ini.</string>
+    <string name="settings_rename_field">Nama penerima</string>
+    <!-- %1$s, the TV's name, is drawn bold. -->
+    <string name="settings_rename_hint">Nama TV: %1$s · hingga %2$d aksara · papan kekunci sistem dibuka</string>
+    <string name="settings_rename_empty">Taip nama: penerima memerlukan nama untuk dipaparkan dalam AirPlay</string>
+    <string name="settings_rename_too_long">Terlalu panjang: AirPlay menerima hingga %1$d aksara</string>
+    <string name="settings_rename_invalid">Buang aksara tersembunyi atau aksara kawalan: AirPlay tidak dapat memaparkannya</string>
+    <string name="settings_rename_save">Simpan</string>
+    <string name="settings_rename_use_tv">Guna nama TV</string>
+    <string name="settings_rename_cancel">Batal</string>
+
+    <!-- Paired devices. -->
+    <string name="settings_devices_back">Tetapan</string>
+    <string name="settings_devices_title">Peranti berpasangan</string>
+    <plurals name="settings_devices_intro">
+        <item quantity="other">Peranti yang tidak digunakan selama %1$d hari mesti memasukkan PIN semula. Alih keluar untuk meminta PIN sekarang; sekat untuk menolaknya buat selamanya.</item>
+    </plurals>
+    <string name="settings_devices_intro_forever">Peranti berpasangan tidak perlu memasukkan PIN lagi. Alih keluar untuk meminta PIN sekarang; sekat untuk menolaknya buat selamanya.</string>
+    <string name="settings_devices_empty">Tiada peranti berpasangan. Peranti yang memasukkan PIN akan dipaparkan di sini.</string>
+    <string name="settings_device_remove">Alih keluar</string>
+    <string name="settings_device_unnamed">Peranti tanpa nama</string>
+    <string name="settings_device_block">Sekat</string>
+    <string name="settings_device_unblock">Nyahsekat</string>
+    <string name="settings_device_join">%1$s · %2$s</string>
+    <string name="settings_device_used_today">Kali terakhir digunakan hari ini</string>
+    <plurals name="settings_device_used_days">
+        <item quantity="other">Kali terakhir digunakan %1$d hari lalu</item>
+    </plurals>
+    <plurals name="settings_device_pin_again">
+        <item quantity="other">PIN semula dalam %1$d hari</item>
+    </plurals>
+    <string name="settings_device_never_expires">Tidak akan meminta PIN lagi</string>
+    <string name="settings_device_expired">Tamat tempoh · mesti memasukkan PIN semula</string>
+    <string name="settings_device_blocked">Disekat · ditolak tanpa bertanya</string>
+
+    <!-- Reset. -->
+    <string name="settings_reset_title">Tetapkan semula Moonie AirCast?</string>
+    <string name="settings_reset_body">Ini memadamkan semua tetapan dan melupakan semua peranti berpasangan dan yang disekat. Setiap peranti akan memerlukan PIN semula.</string>
+    <string name="settings_reset_cancel">Batal</string>
+    <string name="settings_reset_confirm">Tetapkan semula</string>
+</resources>

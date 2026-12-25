@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings shared by the UI components. Each screen adds its own strings in its own file. -->
+<resources>
+    <string name="aircast_on">Ar siúl</string>
+    <string name="aircast_off">Múchta</string>
+    <string name="aircast_back">Siar</string>
+    <string name="aircast_step_down">Laghdaigh</string>
+    <string name="aircast_step_up">Méadaigh</string>
+    <!-- Shown at the bottom right while a selector is in edit mode. -->
+    <string name="aircast_edit_hint">Brúigh Siar chun scoir</string>
+
+    <!-- In-stream controls: the nerd strip and the quick menu. -->
+    <string name="controls_fps">%1$s fps</string>
+    <string name="controls_video_format">%1$dp %2$s hw</string>
+    <string name="controls_codec_h264">H.264</string>
+    <string name="controls_codec_h265">H.265</string>
+    <string name="controls_bitrate">%1$s Mb/s</string>
+    <plurals name="controls_drops">
+        <item quantity="one">%1$d titim</item>
+        <item quantity="two">%1$d thitim</item>
+        <item quantity="few">%1$d thitim</item>
+        <item quantity="many">%1$d dtitim</item>
+        <item quantity="other">%1$d titim</item>
+    </plurals>
+    <string name="controls_decode">díchód. %1$s ms</string>
+    <string name="controls_av_short">A/V %1$s</string>
+    <string name="controls_disconnect">Dícheangail</string>
+    <string name="controls_restart">Atosaigh</string>
+    <string name="controls_nerd">Mód teicniúil</string>
+    <string name="controls_mute">Balbhaigh</string>
+    <string name="controls_unmute">Díbhalbhaigh</string>
+    <string name="controls_av">A/V</string>
+    <string name="controls_av_value">%1$s ms</string>
+    <string name="controls_sound_later">Fuaim níos moille</string>
+    <string name="controls_picture_later">Pictiúr níos moille</string>
+    <string name="controls_in_sync">I gcomhthráth</string>
+    <string name="controls_hint">%1$s · OK, ansin athraíonn clé / deas beo · dúnann Siar nó 5 s díomhaoin</string>
+    <string name="controls_sync_error">sionc %1$s ms</string>
+    <plurals name="controls_underruns">
+        <item quantity="one">%1$d bearna</item>
+        <item quantity="two">%1$d bhearna</item>
+        <item quantity="few">%1$d bhearna</item>
+        <item quantity="many">%1$d mbearna</item>
+        <item quantity="other">%1$d bearna</item>
+    </plurals>
+</resources>
